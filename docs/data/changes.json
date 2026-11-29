@@ -1,6 +1,78 @@
 {
   "events": [
     {
+      "cc": "in",
+      "kind": "new-plan",
+      "name": "Minecraft Store Item 1",
+      "old": null,
+      "new": 119,
+      "currency": "INR",
+      "pct": null,
+      "appId": "479516143",
+      "appName": "Minecraft",
+      "date": "2026-11-29"
+    },
+    {
+      "cc": "in",
+      "kind": "removed-plan",
+      "name": "Minecraft Store Item 5",
+      "old": 569,
+      "new": null,
+      "currency": "INR",
+      "pct": null,
+      "appId": "479516143",
+      "appName": "Minecraft",
+      "date": "2026-11-29"
+    },
+    {
+      "cc": "tw",
+      "kind": "new-plan",
+      "name": "Nitro + 5 Boosts (Monthly)",
+      "old": null,
+      "new": 840,
+      "currency": "TWD",
+      "pct": null,
+      "appId": "985746746",
+      "appName": "Discord - 聊天、玩遊戲、消磨時間",
+      "date": "2026-11-29"
+    },
+    {
+      "cc": "tw",
+      "kind": "removed-plan",
+      "name": "Nitro + 3 Boosts (Monthly)",
+      "old": 620,
+      "new": null,
+      "currency": "TWD",
+      "pct": null,
+      "appId": "985746746",
+      "appName": "Discord - 聊天、玩遊戲、消磨時間",
+      "date": "2026-11-29"
+    },
+    {
+      "cc": "tr",
+      "kind": "removed-plan",
+      "name": "RainViewer Premium: Yearly",
+      "old": 399.99,
+      "new": null,
+      "currency": "TRY",
+      "pct": null,
+      "appId": "980123924",
+      "appName": "Rain Radar Live RainViewer",
+      "date": "2026-11-29"
+    },
+    {
+      "cc": "in",
+      "kind": "removed-plan",
+      "name": "RainViewer Premium: Monthly",
+      "old": 399,
+      "new": null,
+      "currency": "INR",
+      "pct": null,
+      "appId": "980123924",
+      "appName": "Rain Radar Live RainViewer",
+      "date": "2026-11-29"
+    },
+    {
       "cc": "tw",
       "kind": "new-plan",
       "name": "Nitro + 3 Boosts (Monthly)",
@@ -3527,79 +3599,7 @@
       "appId": "544007664",
       "appName": "YouTube",
       "date": "2026-11-14"
-    },
-    {
-      "cc": "tr",
-      "kind": "new-plan",
-      "name": "Aslan Paketi",
-      "old": null,
-      "new": 39.99,
-      "currency": "TRY",
-      "pct": null,
-      "appId": "544007664",
-      "appName": "YouTube",
-      "date": "2026-11-14"
-    },
-    {
-      "cc": "tr",
-      "kind": "removed-plan",
-      "name": "King Gorilla!!!",
-      "old": 159.99,
-      "new": null,
-      "currency": "TRY",
-      "pct": null,
-      "appId": "544007664",
-      "appName": "YouTube",
-      "date": "2026-11-14"
-    },
-    {
-      "cc": "tr",
-      "kind": "removed-plan",
-      "name": "Professional Monkey!",
-      "old": 49.99,
-      "new": null,
-      "currency": "TRY",
-      "pct": null,
-      "appId": "544007664",
-      "appName": "YouTube",
-      "date": "2026-11-14"
-    },
-    {
-      "cc": "tr",
-      "kind": "removed-plan",
-      "name": "Amateur Monkey!",
-      "old": 9.99,
-      "new": null,
-      "currency": "TRY",
-      "pct": null,
-      "appId": "544007664",
-      "appName": "YouTube",
-      "date": "2026-11-14"
-    },
-    {
-      "cc": "tr",
-      "kind": "removed-plan",
-      "name": "人生学校名誉",
-      "old": 64.99,
-      "new": null,
-      "currency": "TRY",
-      "pct": null,
-      "appId": "544007664",
-      "appName": "YouTube",
-      "date": "2026-11-14"
-    },
-    {
-      "cc": "tr",
-      "kind": "removed-plan",
-      "name": "Pase de Diamante",
-      "old": 79.99,
-      "new": null,
-      "currency": "TRY",
-      "pct": null,
-      "appId": "544007664",
-      "appName": "YouTube",
-      "date": "2026-11-14"
     }
   ],
-  "updatedAt": "2026-11-28T01:51:04.049Z"
+  "updatedAt": "2026-11-29T00:19:39.990Z"
 }

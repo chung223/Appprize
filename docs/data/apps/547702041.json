@@ -3,7 +3,7 @@
   "name": "Tinder - 配對、交友、聊天",
   "developer": "Tinder LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/55/f6/bb55f671-9355-98a1-bcd4-8c29839515d3/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-11-28T01:49:44.462Z",
+  "fetchedAt": "2026-11-29T00:18:04.396Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -191,18 +191,18 @@
           "period": null
         },
         {
-          "name": "Tinder Gold",
-          "offerName": null,
-          "price": 319,
-          "priceFormatted": "₹ 319",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Tinder Plus",
           "offerName": null,
           "price": 99,
           "priceFormatted": "₹ 99",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Tinder Gold",
+          "offerName": null,
+          "price": 319,
+          "priceFormatted": "₹ 319",
           "currency": "INR",
           "period": null
         },
