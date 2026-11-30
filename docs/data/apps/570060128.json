@@ -3,7 +3,7 @@
   "name": "多鄰國 - 極速學外語",
   "developer": "Duolingo, Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/be/a6/42bea631-8a39-4095-f70e-63fe0f196745/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-11-29T00:17:08.316Z",
+  "fetchedAt": "2026-11-30T01:11:12.626Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -47,6 +47,14 @@
           "offerName": null,
           "price": 150,
           "priceFormatted": "$150.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo - Family Plan",
+          "offerName": null,
+          "price": 3590,
+          "priceFormatted": "$3,590.00",
           "currency": "TWD",
           "period": null
         }
@@ -163,6 +171,14 @@
           "offerName": null,
           "price": 199,
           "priceFormatted": "₹ 199",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo - Family Plan",
+          "offerName": null,
+          "price": 2150,
+          "priceFormatted": "₹ 2,150",
           "currency": "INR",
           "period": null
         }

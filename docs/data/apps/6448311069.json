@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/e2/52/0ee25280-743a-7edc-0dfb-fba12094ef31/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-11-29T00:16:49.135Z",
+  "fetchedAt": "2026-11-30T01:10:53.644Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -105,18 +105,18 @@
           "period": null
         },
         {
-          "name": "ChatGPT Plus",
-          "offerName": null,
-          "price": 9999.99,
-          "priceFormatted": "₺9.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "ChatGPT Pro 500",
           "offerName": null,
           "price": 26499,
           "priceFormatted": "₺26.499,00",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "ChatGPT Plus",
+          "offerName": null,
+          "price": 9999.99,
+          "priceFormatted": "₺9.999,99",
           "currency": "TRY",
           "period": null
         }
