@@ -3,7 +3,7 @@
   "name": "LINE",
   "developer": "LY Corporation",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/3b/e3/133be33d-39ce-9ea3-8bd7-a9d91f608121/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-11-30T01:11:49.927Z",
+  "fetchedAt": "2026-12-01T08:53:07.193Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -263,10 +263,10 @@
           "period": null
         },
         {
-          "name": "120 LINE Coin",
+          "name": "1600 LINE Coin",
           "offerName": null,
-          "price": 215,
-          "priceFormatted": "₹ 215",
+          "price": 1999,
+          "priceFormatted": "₹ 1,999",
           "currency": "INR",
           "period": null
         }

@@ -2,8 +2,8 @@
   "appId": "333903271",
   "name": "X（前身為Twitter）",
   "developer": "X Corp.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/0a/a2/d90aa25f-bfc2-409f-ef81-8f79d87d5596/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-11-30T01:12:23.497Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/01/0f/ff010fbd-2172-978a-e2f8-bfd731dae30b/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-01T08:53:38.436Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -83,10 +83,10 @@
           "period": null
         },
         {
-          "name": "@proudfox7788 Subscription",
+          "name": "@WholeMarsBlog Subscription",
           "offerName": null,
-          "price": 150,
-          "priceFormatted": "$150.00",
+          "price": 90,
+          "priceFormatted": "$90.00",
           "currency": "TWD",
           "period": null
         }
