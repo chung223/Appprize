@@ -2,8 +2,8 @@
   "appId": "333903271",
   "name": "X（前身為Twitter）",
   "developer": "X Corp.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/01/0f/ff010fbd-2172-978a-e2f8-bfd731dae30b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-01T08:53:38.436Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/6f/dd/8d6fdd4c-2b71-ac84-2f0f-6eec9fd2def9/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-02T15:32:09.991Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -75,18 +75,18 @@
           "period": null
         },
         {
-          "name": "Grok $5 Usage Credits",
+          "name": "@proudfox7788 Subscription",
           "offerName": null,
-          "price": 220,
-          "priceFormatted": "$220.00",
+          "price": 150,
+          "priceFormatted": "$150.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "@WholeMarsBlog Subscription",
+          "name": "Grok $5 Usage Credits",
           "offerName": null,
-          "price": 90,
-          "priceFormatted": "$90.00",
+          "price": 220,
+          "priceFormatted": "$220.00",
           "currency": "TWD",
           "period": null
         }
@@ -341,14 +341,6 @@
           "period": null
         },
         {
-          "name": "@FatKidDeals Subscription",
-          "offerName": null,
-          "price": 1,
-          "priceFormatted": "$1.00",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "X Premium Basic (Annual)",
           "offerName": null,
           "price": 42,
@@ -357,10 +349,10 @@
           "period": "yearly"
         },
         {
-          "name": "Promote Post for $50",
+          "name": "@FatKidDeals Subscription",
           "offerName": null,
-          "price": 50,
-          "priceFormatted": "$50.00",
+          "price": 1,
+          "priceFormatted": "$1.00",
           "currency": "USD",
           "period": null
         },
@@ -371,6 +363,14 @@
           "priceFormatted": "$490.00",
           "currency": "USD",
           "period": "yearly"
+        },
+        {
+          "name": "Promote Post for $50",
+          "offerName": null,
+          "price": 50,
+          "priceFormatted": "$50.00",
+          "currency": "USD",
+          "period": null
         }
       ],
       "appPrice": {
@@ -459,10 +459,10 @@
           "period": null
         },
         {
-          "name": "@hazuma Subscription",
+          "name": "投稿を15,000円でプロモーションする",
           "offerName": null,
-          "price": 700,
-          "priceFormatted": "¥700",
+          "price": 15000,
+          "priceFormatted": "¥15,000",
           "currency": "JPY",
           "period": null
         }

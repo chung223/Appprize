@@ -2,8 +2,8 @@
   "appId": "6473753684",
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/e5/92/57e5929d-6ff7-0060-f385-cdc2a9893f29/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-01T08:52:38.800Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/cf/39/a3cf39de-51d0-76c6-57d4-652dc68ecfc3/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-02T15:31:14.104Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -145,18 +145,18 @@
           "period": null
         },
         {
-          "name": "Usage Credits (100)",
-          "offerName": null,
-          "price": 4999.99,
-          "priceFormatted": "₺4.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "Usage Credits (250)",
           "offerName": null,
           "price": 9999.99,
           "priceFormatted": "₺9.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Usage Credits (100)",
+          "offerName": null,
+          "price": 4999.99,
+          "priceFormatted": "₺4.999,99",
           "currency": "TRY",
           "period": null
         },

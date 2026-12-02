@@ -2,8 +2,8 @@
   "appId": "686449807",
   "name": "Telegram Messenger",
   "developer": "Telegram FZ-LLC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/09/fb/e809fb1a-c118-2aed-a5c4-0c9f2e344640/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-01T08:53:28.588Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/11/f0/3011f033-d2d3-1dab-47a5-c39ac4228207/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-02T15:32:01.492Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,14 +67,6 @@
           "period": null
         },
         {
-          "name": "1x Premium (3 Months)",
-          "offerName": null,
-          "price": 490,
-          "priceFormatted": "$490.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
           "name": "750 Telegram Stars",
           "offerName": null,
           "price": 530,
@@ -83,10 +75,18 @@
           "period": null
         },
         {
-          "name": "2500 Telegram Stars",
+          "name": "1x Premium (3 Months)",
           "offerName": null,
-          "price": 1770,
-          "priceFormatted": "$1,770.00",
+          "price": 490,
+          "priceFormatted": "$490.00",
+          "currency": "TWD",
+          "period": "monthly"
+        },
+        {
+          "name": "150 Telegram Stars",
+          "offerName": null,
+          "price": 110,
+          "priceFormatted": "$110.00",
           "currency": "TWD",
           "period": null
         }

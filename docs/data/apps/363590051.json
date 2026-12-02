@@ -2,8 +2,8 @@
   "appId": "363590051",
   "name": "Netflix",
   "developer": "Netflix, Inc.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/18/87/0418879e-4e96-1092-7d3d-a213d0234579/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-01T08:52:43.721Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/79/41/cb7941fa-82d3-a1e8-9515-5d3e73f34017/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-02T15:31:19.120Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -75,48 +75,48 @@
         {
           "name": "Netflix Basic",
           "offerName": null,
-          "price": 189.99,
-          "priceFormatted": "₺189,99",
+          "price": 259.99,
+          "priceFormatted": "₺259,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Netflix Standard",
           "offerName": null,
-          "price": 289.99,
-          "priceFormatted": "₺289,99",
+          "price": 389.99,
+          "priceFormatted": "₺389,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Netflix Premium",
           "offerName": null,
-          "price": 379.99,
-          "priceFormatted": "₺379,99",
+          "price": 499.99,
+          "priceFormatted": "₺499,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Netflix 2 Screens - Unlimited Streaming",
           "offerName": null,
-          "price": 289.99,
-          "priceFormatted": "₺289,99",
+          "price": 389.99,
+          "priceFormatted": "₺389,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Netflix 1 Screen - Unlimited Streaming",
           "offerName": null,
-          "price": 189.99,
-          "priceFormatted": "₺189,99",
+          "price": 259.99,
+          "priceFormatted": "₺259,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Netflix 4 Screens - Unlimited Streaming",
           "offerName": null,
-          "price": 379.99,
-          "priceFormatted": "₺379,99",
+          "price": 499.99,
+          "priceFormatted": "₺499,99",
           "currency": "TRY",
           "period": null
         }
@@ -253,56 +253,56 @@
         {
           "name": "Netflix スタンダード",
           "offerName": null,
-          "price": 1590,
-          "priceFormatted": "¥1,590",
+          "price": 1790,
+          "priceFormatted": "¥1,790",
           "currency": "JPY",
           "period": null
         },
         {
           "name": "Netflix 2 画面視聴プラン - 月額見放題のストリーミング配信",
           "offerName": null,
-          "price": 1590,
-          "priceFormatted": "¥1,590",
+          "price": 1790,
+          "priceFormatted": "¥1,790",
           "currency": "JPY",
           "period": "monthly"
         },
         {
           "name": "Netflix 2画面 - 見放題視聴プラン",
           "offerName": null,
-          "price": 1590,
-          "priceFormatted": "¥1,590",
+          "price": 1790,
+          "priceFormatted": "¥1,790",
           "currency": "JPY",
           "period": null
         },
         {
           "name": "Netflix プレミアム",
           "offerName": null,
-          "price": 2290,
-          "priceFormatted": "¥2,290",
+          "price": 2590,
+          "priceFormatted": "¥2,590",
           "currency": "JPY",
           "period": null
         },
         {
           "name": "Netflix 4画面 - 見放題視聴プラン",
           "offerName": null,
-          "price": 2290,
-          "priceFormatted": "¥2,290",
+          "price": 2590,
+          "priceFormatted": "¥2,590",
           "currency": "JPY",
           "period": null
         },
         {
           "name": "Netflix 4 画面視聴プラン - 月額見放題のストリーミング配信",
           "offerName": null,
-          "price": 2290,
-          "priceFormatted": "¥2,290",
+          "price": 2590,
+          "priceFormatted": "¥2,590",
           "currency": "JPY",
           "period": "monthly"
         },
         {
           "name": "Netflix 2S Streaming",
           "offerName": null,
-          "price": 1590,
-          "priceFormatted": "¥1,590",
+          "price": 1790,
+          "priceFormatted": "¥1,790",
           "currency": "JPY",
           "period": null
         },

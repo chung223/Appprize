@@ -3,7 +3,7 @@
   "name": "多鄰國 - 極速學外語",
   "developer": "Duolingo, Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/b3/5a/3db35a61-64a7-9a77-0856-7b36bc600db5/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-01T08:52:33.383Z",
+  "fetchedAt": "2026-12-02T15:31:09.050Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -43,18 +43,18 @@
           "period": null
         },
         {
-          "name": "一桶宝石 (1200)",
-          "offerName": null,
-          "price": 150,
-          "priceFormatted": "$150.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Super Duolingo - Family Plan",
           "offerName": null,
           "price": 3590,
           "priceFormatted": "$3,590.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "一桶宝石 (1200)",
+          "offerName": null,
+          "price": 150,
+          "priceFormatted": "$150.00",
           "currency": "TWD",
           "period": null
         }
@@ -213,18 +213,18 @@
           "period": null
         },
         {
-          "name": "Cart of Gems (3000)",
-          "offerName": null,
-          "price": 9.99,
-          "priceFormatted": "$9.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "Super Duolingo",
           "offerName": null,
           "price": 119.99,
           "priceFormatted": "$119.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Cart of Gems (3000)",
+          "offerName": null,
+          "price": 9.99,
+          "priceFormatted": "$9.99",
           "currency": "USD",
           "period": null
         },

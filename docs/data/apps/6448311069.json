@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/ad/87/5fad8738-ef8b-cd59-c099-192bfa2efb67/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-01T08:52:15.301Z",
+  "fetchedAt": "2026-12-02T15:30:52.517Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -253,6 +253,14 @@
           "period": null
         },
         {
+          "name": "125 Credits",
+          "offerName": null,
+          "price": 5,
+          "priceFormatted": "$5.00",
+          "currency": "USD",
+          "period": null
+        },
+        {
           "name": "500 Credits",
           "offerName": null,
           "price": 20,
@@ -261,10 +269,10 @@
           "period": null
         },
         {
-          "name": "1000 Credits",
+          "name": "1250 Credits",
           "offerName": null,
-          "price": 40,
-          "priceFormatted": "$40.00",
+          "price": 50,
+          "priceFormatted": "$50.00",
           "currency": "USD",
           "period": null
         }
@@ -327,6 +335,38 @@
           "offerName": null,
           "price": 84000,
           "priceFormatted": "¥84,000",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "1250 Credits",
+          "offerName": null,
+          "price": 8580,
+          "priceFormatted": "¥8,580",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "375 Credits",
+          "offerName": null,
+          "price": 2580,
+          "priceFormatted": "¥2,580",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "125 Credits",
+          "offerName": null,
+          "price": 860,
+          "priceFormatted": "¥860",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "2500 Credits",
+          "offerName": null,
+          "price": 15400,
+          "priceFormatted": "¥15,400",
           "currency": "JPY",
           "period": null
         }
