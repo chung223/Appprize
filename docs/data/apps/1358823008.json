@@ -3,7 +3,7 @@
   "name": "Flighty – Live Flight Tracker",
   "developer": "Flighty LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/11/6e/9f116e5b-dbd3-ddaf-d9e3-5ad1ed4c865a/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:32:53.509Z",
+  "fetchedAt": "2026-12-03T20:08:00.094Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -139,16 +139,16 @@
         {
           "name": "Add Family to Lifetime",
           "offerName": null,
-          "price": 9999.99,
-          "priceFormatted": "₺9.999,99",
+          "price": 11999.99,
+          "priceFormatted": "₺11.999,99",
           "currency": "TRY",
           "period": "lifetime"
         },
         {
           "name": "Lifetime (Family)",
           "offerName": null,
-          "price": 24999.99,
-          "priceFormatted": "₺24.999,99",
+          "price": 29999.99,
+          "priceFormatted": "₺29.999,99",
           "currency": "TRY",
           "period": "lifetime"
         }

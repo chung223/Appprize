@@ -3,7 +3,7 @@
   "name": "Telegram Messenger",
   "developer": "Telegram FZ-LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/11/f0/3011f033-d2d3-1dab-47a5-c39ac4228207/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:32:01.492Z",
+  "fetchedAt": "2026-12-03T20:07:02.167Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -147,8 +147,8 @@
         {
           "name": "1x Telegram Premium (One Week)",
           "offerName": null,
-          "price": 59.99,
-          "priceFormatted": "₺59,99",
+          "price": 69.99,
+          "priceFormatted": "₺69,99",
           "currency": "TRY",
           "period": "weekly"
         },
@@ -427,18 +427,18 @@
           "period": null
         },
         {
-          "name": "350 Telegram Stars",
-          "offerName": null,
-          "price": 1100,
-          "priceFormatted": "¥1,100",
-          "currency": "JPY",
-          "period": null
-        },
-        {
           "name": "750 Telegram Stars",
           "offerName": null,
           "price": 2380,
           "priceFormatted": "¥2,380",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "350 Telegram Stars",
+          "offerName": null,
+          "price": 1100,
+          "priceFormatted": "¥1,100",
           "currency": "JPY",
           "period": null
         },

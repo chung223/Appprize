@@ -3,7 +3,7 @@
   "name": "DeepSRT PRO",
   "developer": "Jiayan Lin",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/6e/3e/226e3e0e-0ce6-7b2d-238e-47220627fc94/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:31:37.532Z",
+  "fetchedAt": "2026-12-03T20:06:36.402Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -51,8 +51,8 @@
         {
           "name": "Lifetime",
           "offerName": null,
-          "price": 4999.99,
-          "priceFormatted": "₺4.999,99",
+          "price": 5999.99,
+          "priceFormatted": "₺5.999,99",
           "currency": "TRY",
           "period": "lifetime"
         },

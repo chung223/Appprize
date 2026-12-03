@@ -2,8 +2,8 @@
   "appId": "447188370",
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/28/c0/ba28c06e-c74a-1209-8ce8-5913d7036227/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:32:34.348Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/4e/39/6a4e3973-b88c-1e69-39ee-ba4e74a7dfd2/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-03T20:07:39.362Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -115,8 +115,8 @@
         {
           "name": "Snapstreak Restore",
           "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "₺49,99",
+          "price": 59.99,
+          "priceFormatted": "₺59,99",
           "currency": "TRY",
           "period": null
         },
@@ -155,8 +155,8 @@
         {
           "name": "Bitmoji Fashion",
           "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "₺49,99",
+          "price": 59.99,
+          "priceFormatted": "₺59,99",
           "currency": "TRY",
           "period": null
         }

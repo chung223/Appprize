@@ -3,7 +3,7 @@
   "name": "LINE",
   "developer": "LY Corporation",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/3b/e3/133be33d-39ce-9ea3-8bd7-a9d91f608121/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:31:41.222Z",
+  "fetchedAt": "2026-12-03T20:06:40.496Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -11,82 +11,82 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "50 LINE Coin",
+          "name": "崔弟",
           "offerName": null,
-          "price": 35,
-          "priceFormatted": "$35.00",
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "100 LINE Coin",
+          "name": "天才笨蛋伯",
           "offerName": null,
-          "price": 70,
-          "priceFormatted": "$70.00",
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "月租方案",
+          "name": "蘑菇人方吉",
           "offerName": null,
-          "price": 165,
-          "priceFormatted": "$165.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
-          "name": "500 LINE Coin",
-          "offerName": null,
-          "price": 280,
-          "priceFormatted": "$280.00",
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "150 LINE Coin",
+          "name": "心聲",
           "offerName": null,
-          "price": 105,
-          "priceFormatted": "$105.00",
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "200 LINE Coin",
+          "name": "叢林高校",
           "offerName": null,
-          "price": 140,
-          "priceFormatted": "$140.00",
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "800 LINE Coin",
+          "name": "My Sweet Day",
           "offerName": null,
-          "price": 420,
-          "priceFormatted": "$420.00",
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "月租方案（進階型）LINE 10.21.0+",
+          "name": "Doong Doong",
           "offerName": null,
-          "price": 120,
-          "priceFormatted": "$120.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
-          "name": "70 LINE Coin",
-          "offerName": null,
-          "price": 49,
-          "priceFormatted": "$49.00",
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "學生方案（進階型）LINE 10.21.0+",
+          "name": "光頭老伯",
           "offerName": null,
-          "price": 100,
-          "priceFormatted": "$100.00",
+          "price": 60,
+          "priceFormatted": "$60.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "史努比",
+          "offerName": null,
+          "price": 60,
+          "priceFormatted": "$60.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "地獄三澤（謝罪篇）",
+          "offerName": null,
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         }
@@ -177,10 +177,10 @@
           "period": null
         },
         {
-          "name": "800 LINE Coin",
+          "name": "スタンダード",
           "offerName": null,
-          "price": 559.99,
-          "priceFormatted": "₺559,99",
+          "price": 129.99,
+          "priceFormatted": "₺129,99",
           "currency": "TRY",
           "period": null
         }
@@ -263,10 +263,10 @@
           "period": null
         },
         {
-          "name": "1600 LINE Coin",
+          "name": "スタンダード",
           "offerName": null,
-          "price": 1999,
-          "priceFormatted": "₹ 1,999",
+          "price": 399,
+          "priceFormatted": "₹ 399",
           "currency": "INR",
           "period": null
         }
@@ -341,18 +341,18 @@
           "period": "monthly"
         },
         {
-          "name": "1600 LINE Coin",
-          "offerName": null,
-          "price": 22.99,
-          "priceFormatted": "$22.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "70 LINE Coin",
           "offerName": null,
           "price": 1.39,
           "priceFormatted": "$1.39",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "1600 LINE Coin",
+          "offerName": null,
+          "price": 22.99,
+          "priceFormatted": "$22.99",
           "currency": "USD",
           "period": null
         }

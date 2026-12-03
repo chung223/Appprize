@@ -2,8 +2,8 @@
   "appId": "897446215",
   "name": "Canva: AI設計與創作、照片 編輯、影片 編輯",
   "developer": "Canva Pty Ltd",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/c7/5c/c5c75cf9-3679-9096-043b-573c8f0432e6/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:32:29.413Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/06/63/65066359-d03e-535d-7182-4fbbe1173ba5/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-03T20:07:33.356Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -155,8 +155,8 @@
         {
           "name": "Canva Credit",
           "offerName": null,
-          "price": 99.99,
-          "priceFormatted": "₺99,99",
+          "price": 119.99,
+          "priceFormatted": "₺119,99",
           "currency": "TRY",
           "period": null
         }

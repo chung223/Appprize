@@ -2,8 +2,8 @@
   "appId": "6473753684",
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/cf/39/a3cf39de-51d0-76c6-57d4-652dc68ecfc3/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:31:14.104Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/51/f0/2f51f084-8575-887d-d545-7e423be6a4c6/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-03T20:06:10.411Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -75,18 +75,18 @@
           "period": null
         },
         {
-          "name": "Usage Credits (500)",
+          "name": "1000 Credits",
           "offerName": null,
-          "price": 11000,
-          "priceFormatted": "$11,000.00",
+          "price": 22000,
+          "priceFormatted": "$22,000.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "Usage Credits (1000)",
+          "name": "250 Credits",
           "offerName": null,
-          "price": 22000,
-          "priceFormatted": "$22,000.00",
+          "price": 6990,
+          "priceFormatted": "$6,990.00",
           "currency": "TWD",
           "period": null
         }
@@ -139,48 +139,48 @@
         {
           "name": "Usage Credits (20)",
           "offerName": null,
-          "price": 999.99,
-          "priceFormatted": "₺999,99",
+          "price": 1299.99,
+          "priceFormatted": "₺1.299,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Usage Credits (250)",
           "offerName": null,
-          "price": 9999.99,
-          "priceFormatted": "₺9.999,99",
+          "price": 12999.99,
+          "priceFormatted": "₺12.999,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Usage Credits (100)",
           "offerName": null,
-          "price": 4999.99,
-          "priceFormatted": "₺4.999,99",
+          "price": 5999.99,
+          "priceFormatted": "₺5.999,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Usage Credits (50)",
           "offerName": null,
-          "price": 2499.99,
-          "priceFormatted": "₺2.499,99",
+          "price": 2999.99,
+          "priceFormatted": "₺2.999,99",
           "currency": "TRY",
           "period": null
         },
         {
-          "name": "Usage Credits (500)",
-          "offerName": null,
-          "price": 19999.99,
-          "priceFormatted": "₺19.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Usage Credits (1000)",
+          "name": "1000 Credits",
           "offerName": null,
           "price": 39999.99,
           "priceFormatted": "₺39.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "250 Credits",
+          "offerName": null,
+          "price": 12999.99,
+          "priceFormatted": "₺12.999,99",
           "currency": "TRY",
           "period": null
         }
@@ -255,26 +255,26 @@
           "period": null
         },
         {
-          "name": "Usage Credits (500)",
-          "offerName": null,
-          "price": 34900,
-          "priceFormatted": "₹ 34,900",
-          "currency": "INR",
-          "period": null
-        },
-        {
-          "name": "Usage Credits (100)",
-          "offerName": null,
-          "price": 9900,
-          "priceFormatted": "₹ 9,900",
-          "currency": "INR",
-          "period": null
-        },
-        {
-          "name": "Usage Credits (1000)",
+          "name": "1000 Credits",
           "offerName": null,
           "price": 69900,
           "priceFormatted": "₹ 69,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "250 Credits",
+          "offerName": null,
+          "price": 19900,
+          "priceFormatted": "₹ 19,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "100 Credits",
+          "offerName": null,
+          "price": 9900,
+          "priceFormatted": "₹ 9,900",
           "currency": "INR",
           "period": null
         }

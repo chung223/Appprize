@@ -49,7 +49,15 @@
     "doong doong#0": "Doong Doong",
     "mr baldy#0": "Mr. Baldy",
     "snoopy#0": "Snoopy",
-    "misawa of hell shazaihen series#0": "Misawa of Hell (Shazaihen Series)"
+    "misawa of hell shazaihen series#0": "Misawa of Hell (Shazaihen Series)",
+    "崔弟#0": "崔弟",
+    "天才笨蛋伯#0": "天才笨蛋伯",
+    "蘑菇人方吉#0": "蘑菇人方吉",
+    "心聲#0": "心聲",
+    "叢林高校#0": "叢林高校",
+    "光頭老伯#0": "光頭老伯",
+    "史努比#0": "史努比",
+    "地獄三澤 謝罪篇#0": "地獄三澤（謝罪篇）"
   },
   "entries": [
     {
@@ -7035,6 +7043,84 @@
             "monthly plan#0": 4.99,
             "1600 line coin#0": 22.99,
             "70 line coin#0": 1.39
+          }
+        },
+        "jp": {
+          "app": null,
+          "plans": {
+            "50 line coin#0": 150,
+            "100 line coin#0": 300,
+            "スタンダード#0": 650,
+            "150 line coin#0": 450,
+            "月間プラン ベーシックコース#0": 290,
+            "200 line coin#0": 600,
+            "500 line coin#0": 1200,
+            "月間プラン デラックスコース line10 21 0以降対象#0": 650,
+            "70 line coin#0": 160,
+            "70 line coin#1": 210
+          }
+        }
+      }
+    },
+    {
+      "d": "2026-12-03",
+      "c": {
+        "tw": {
+          "app": null,
+          "plans": {
+            "崔弟#0": 60,
+            "天才笨蛋伯#0": 60,
+            "蘑菇人方吉#0": 60,
+            "心聲#0": 60,
+            "叢林高校#0": 60,
+            "my sweet day#0": 60,
+            "doong doong#0": 60,
+            "光頭老伯#0": 60,
+            "史努比#0": 60,
+            "地獄三澤 謝罪篇#0": 60
+          }
+        },
+        "tr": {
+          "app": null,
+          "plans": {
+            "100 line coin#0": 89.99,
+            "50 line coin#0": 43.99,
+            "200 line coin#0": 179.99,
+            "500 line coin#0": 359.99,
+            "150 line coin#0": 139.99,
+            "monthly deluxe line 10 21 0+#0": 32.99,
+            "student deluxe line 10 21 0+#0": 23.99,
+            "monthly basic#0": 12.99,
+            "70 line coin#0": 61.99,
+            "スタンダード#0": 129.99
+          }
+        },
+        "in": {
+          "app": null,
+          "plans": {
+            "100 line coin#0": 179,
+            "50 line coin#0": 89,
+            "500 line coin#0": 699,
+            "200 line coin#0": 349,
+            "150 line coin#0": 269,
+            "monthly plan#0": 499,
+            "800 line coin#0": 1099,
+            "70 line coin#0": 99,
+            "スタンダード#0": 399
+          }
+        },
+        "us": {
+          "app": null,
+          "plans": {
+            "100 line coin#0": 1.99,
+            "50 line coin#0": 0.99,
+            "500 line coin#0": 7.99,
+            "200 line coin#0": 3.99,
+            "150 line coin#0": 2.99,
+            "800 line coin#0": 11.99,
+            "monthly plan#0": 4.99,
+            "70 line coin#0": 1.39,
+            "1600 line coin#0": 22.99
           }
         },
         "jp": {

@@ -1073,6 +1073,85 @@
           }
         }
       }
+    },
+    {
+      "d": "2026-12-03",
+      "c": {
+        "tw": {
+          "app": null,
+          "plans": {
+            "chatgpt plus#0": 690,
+            "chatgpt plus#1": 6990,
+            "chatgpt go#0": 270,
+            "chatgpt pro 100#0": 3300,
+            "chatgpt pro 200#0": 6990,
+            "chatgpt pro 500#0": 16500,
+            "125 credits#0": 168,
+            "100 credits#0": 135,
+            "1250 credits#0": 1660,
+            "375 credits#0": 499
+          }
+        },
+        "tr": {
+          "app": null,
+          "plans": {
+            "chatgpt plus#0": 999.99,
+            "chatgpt plus#1": 9999.99,
+            "chatgpt go#0": 249.99,
+            "chatgpt pro 100#0": 5299.99,
+            "chatgpt pro 200#0": 9999.99,
+            "chatgpt pro 500#0": 26499,
+            "100 credits#0": 244.99,
+            "125 credits#0": 309,
+            "500 credits#0": 1229.99,
+            "1250 credits#0": 3099
+          }
+        },
+        "in": {
+          "app": null,
+          "plans": {
+            "chatgpt go#0": 399,
+            "chatgpt plus#0": 1999,
+            "chatgpt plus#1": 19900,
+            "chatgpt pro 100#0": 10699,
+            "chatgpt pro 200#0": 19900,
+            "125 credits#0": 509,
+            "chatgpt pro 500#0": 52900,
+            "500 credits#0": 2049,
+            "100 credits#0": 405,
+            "1250 credits#0": 5099
+          }
+        },
+        "us": {
+          "app": null,
+          "plans": {
+            "chatgpt plus#0": 19.99,
+            "chatgpt plus#1": 200,
+            "chatgpt go#0": 8,
+            "chatgpt pro 100#0": 100,
+            "100 credits#0": 4,
+            "chatgpt pro 200#0": 200,
+            "125 credits#0": 5,
+            "chatgpt pro 500#0": 500,
+            "500 credits#0": 20,
+            "2500 credits#0": 90
+          }
+        },
+        "jp": {
+          "app": null,
+          "plans": {
+            "chatgpt plus#0": 3000,
+            "chatgpt plus#1": 30000,
+            "chatgpt go#0": 1400,
+            "chatgpt pro 100#0": 16800,
+            "chatgpt pro 200#0": 30000,
+            "125 credits#0": 860,
+            "chatgpt pro 500#0": 84000,
+            "100 credits#0": 690,
+            "500 credits#0": 3480
+          }
+        }
+      }
     }
   ],
   "name": "ChatGPT"

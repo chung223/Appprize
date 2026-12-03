@@ -3,7 +3,7 @@
   "name": "Mergic",
   "developer": "Jiayan Lin",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/6f/af/076fafce-6b10-25c1-ef2a-23338e2ba551/AppIcon.png/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:31:30.090Z",
+  "fetchedAt": "2026-12-03T20:06:27.336Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -25,7 +25,7 @@
       "unavailable": false,
       "inApps": [],
       "appPrice": {
-        "price": 1499.99,
+        "price": 1999.99,
         "currency": "TRY",
         "priceFormatted": null
       },

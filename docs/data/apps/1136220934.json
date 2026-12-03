@@ -3,7 +3,7 @@
   "name": "Infuse",
   "developer": "Firecore, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/86/f4/ea86f4ed-aae9-737d-d18f-0117d252af70/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:32:25.437Z",
+  "fetchedAt": "2026-12-03T20:07:28.657Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,8 +67,8 @@
         {
           "name": "Infuse Pro - Lifetime",
           "offerName": null,
-          "price": 4999.99,
-          "priceFormatted": "₺4.999,99",
+          "price": 5999.99,
+          "priceFormatted": "₺5.999,99",
           "currency": "TRY",
           "period": "lifetime"
         }

@@ -3,7 +3,7 @@
   "name": "Dazz相機 - 復古拍照軟體和影片後製",
   "developer": "DAZZ PTE. LTD.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/82/41/a5824137-9b2b-220d-2113-3c365b80721a/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-02T15:32:49.274Z",
+  "fetchedAt": "2026-12-03T20:07:55.304Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -123,64 +123,64 @@
         {
           "name": "Dazz Flash Color",
           "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "₺49,99",
+          "price": 59.99,
+          "priceFormatted": "₺59,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Dazz ND Filter",
           "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "₺49,99",
+          "price": 59.99,
+          "priceFormatted": "₺59,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Dazz Exp Camera",
           "offerName": null,
-          "price": 149.99,
-          "priceFormatted": "₺149,99",
+          "price": 199.99,
+          "priceFormatted": "₺199,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Dazz Black Camera",
           "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "₺49,99",
+          "price": 59.99,
+          "priceFormatted": "₺59,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Dazz S Classic",
           "offerName": null,
-          "price": 99.99,
-          "priceFormatted": "₺99,99",
+          "price": 119.99,
+          "priceFormatted": "₺119,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Dazz Camera NT16",
           "offerName": null,
-          "price": 99.99,
-          "priceFormatted": "₺99,99",
+          "price": 119.99,
+          "priceFormatted": "₺119,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Dazz Fisheye Lens",
           "offerName": null,
-          "price": 99.99,
-          "priceFormatted": "₺99,99",
+          "price": 119.99,
+          "priceFormatted": "₺119,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Dazz Inst SQ",
           "offerName": null,
-          "price": 99.99,
-          "priceFormatted": "₺99,99",
+          "price": 119.99,
+          "priceFormatted": "₺119,99",
           "currency": "TRY",
           "period": null
         }
