@@ -3,13 +3,37 @@
   "name": "Crunchyroll",
   "developer": "Crunchyroll, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/df/38/f1df3879-2aaa-6c66-4650-75189bfeb8e9/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-03T20:07:23.082Z",
+  "fetchedAt": "2026-12-05T01:39:08.898Z",
   "countries": {
     "tw": {
       "country": "tw",
       "currency": "TWD",
       "unavailable": false,
       "inApps": [
+        {
+          "name": "Fan",
+          "offerName": null,
+          "price": 120,
+          "priceFormatted": "$120.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Mega Fan [Monthly]",
+          "offerName": null,
+          "price": 135,
+          "priceFormatted": "$135.00",
+          "currency": "TWD",
+          "period": "monthly"
+        },
+        {
+          "name": "Mega Fan [Annual]",
+          "offerName": null,
+          "price": 1130,
+          "priceFormatted": "$1,130.00",
+          "currency": "TWD",
+          "period": "yearly"
+        },
         {
           "name": "Anime Membership",
           "offerName": null,
@@ -27,10 +51,10 @@
           "period": null
         },
         {
-          "name": "Fan",
+          "name": "Ultimate Fan",
           "offerName": null,
-          "price": 120,
-          "priceFormatted": "$120.00",
+          "price": 470,
+          "priceFormatted": "$470.00",
           "currency": "TWD",
           "period": null
         },
@@ -41,30 +65,6 @@
           "priceFormatted": "$360.00",
           "currency": "TWD",
           "period": "monthly"
-        },
-        {
-          "name": "Mega Fan [Monthly]",
-          "offerName": null,
-          "price": 135,
-          "priceFormatted": "$135.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
-          "name": "Ultimate Fan",
-          "offerName": null,
-          "price": 470,
-          "priceFormatted": "$470.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
-          "name": "Mega Fan [Annual]",
-          "offerName": null,
-          "price": 1130,
-          "priceFormatted": "$1,130.00",
-          "currency": "TWD",
-          "period": "yearly"
         }
       ],
       "appPrice": {

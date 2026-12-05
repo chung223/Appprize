@@ -3,7 +3,7 @@
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/4e/39/6a4e3973-b88c-1e69-39ee-ba4e74a7dfd2/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-03T20:07:39.362Z",
+  "fetchedAt": "2026-12-05T01:39:25.897Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -27,20 +27,20 @@
           "period": "monthly"
         },
         {
-          "name": "Snapchat+ Monthly Plan",
-          "offerName": null,
-          "price": 120,
-          "priceFormatted": "$120.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
           "name": "Lens+",
           "offerName": null,
           "price": 270,
           "priceFormatted": "$270.00",
           "currency": "TWD",
           "period": null
+        },
+        {
+          "name": "Snapchat+ Monthly Plan",
+          "offerName": null,
+          "price": 120,
+          "priceFormatted": "$120.00",
+          "currency": "TWD",
+          "period": "monthly"
         },
         {
           "name": "Snapstreak Restore",
@@ -75,10 +75,10 @@
           "period": null
         },
         {
-          "name": "Memories Storage",
+          "name": "Lens+",
           "offerName": null,
-          "price": 60,
-          "priceFormatted": "$60.00",
+          "price": 290,
+          "priceFormatted": "$290.00",
           "currency": "TWD",
           "period": null
         }
@@ -247,10 +247,10 @@
           "period": null
         },
         {
-          "name": "Snapchat+ (Monthly Plan)",
+          "name": "Snapchat+ (12-Month Plan)",
           "offerName": null,
-          "price": 49,
-          "priceFormatted": "₹ 49",
+          "price": 299,
+          "priceFormatted": "₹ 299",
           "currency": "INR",
           "period": "monthly"
         }

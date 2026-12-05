@@ -3,7 +3,7 @@
   "name": "X（前身為Twitter）",
   "developer": "X Corp.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/6f/dd/8d6fdd4c-2b71-ac84-2f0f-6eec9fd2def9/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-03T20:07:11.750Z",
+  "fetchedAt": "2026-12-05T01:38:55.929Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,18 +67,18 @@
           "period": "yearly"
         },
         {
-          "name": "@garyblack00 Subscription",
-          "offerName": null,
-          "price": 190,
-          "priceFormatted": "$190.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Promote Post for $500",
           "offerName": null,
           "price": 15000,
           "priceFormatted": "$15,000.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "@garyblack00 Subscription",
+          "offerName": null,
+          "price": 190,
+          "priceFormatted": "$190.00",
           "currency": "TWD",
           "period": null
         },
@@ -357,20 +357,20 @@
           "period": null
         },
         {
-          "name": "X Premium Plus (Annual)",
-          "offerName": null,
-          "price": 490,
-          "priceFormatted": "$490.00",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
           "name": "Promote Post for $50",
           "offerName": null,
           "price": 50,
           "priceFormatted": "$50.00",
           "currency": "USD",
           "period": null
+        },
+        {
+          "name": "X Premium Plus (Annual)",
+          "offerName": null,
+          "price": 490,
+          "priceFormatted": "$490.00",
+          "currency": "USD",
+          "period": "yearly"
         }
       ],
       "appPrice": {

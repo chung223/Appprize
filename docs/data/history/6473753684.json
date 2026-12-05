@@ -3059,6 +3059,80 @@
           }
         }
       }
+    },
+    {
+      "d": "2026-12-05",
+      "c": {
+        "tw": {
+          "app": null,
+          "plans": {
+            "claude pro monthly#0": 690,
+            "claude max monthly#0": 3990,
+            "claude pro annual#0": 6990,
+            "claude ultra monthly#0": 7990,
+            "usage credits 20#0": 690,
+            "usage credits 50#0": 1490,
+            "usage credits 100#0": 2990,
+            "usage credits 250#0": 6990,
+            "1000 credits#0": 22000,
+            "250 credits#0": 6990
+          }
+        },
+        "tr": {
+          "app": null,
+          "plans": {
+            "claude pro monthly#0": 999.99,
+            "claude max monthly#0": 6999.99,
+            "claude ultra monthly#0": 12999.99,
+            "claude pro annual#0": 11999.99,
+            "usage credits 20#0": 1299.99,
+            "usage credits 250#0": 12999.99,
+            "usage credits 100#0": 5999.99,
+            "usage credits 50#0": 2999.99,
+            "1000 credits#0": 39999.99,
+            "250 credits#0": 12999.99
+          }
+        },
+        "in": {
+          "app": null,
+          "plans": {
+            "claude pro monthly#0": 1999,
+            "claude max monthly#0": 12900,
+            "claude pro annual#0": 19900,
+            "claude ultra monthly#0": 24900,
+            "usage credits 20#0": 1999,
+            "usage credits 50#0": 4999,
+            "usage credits 250#0": 19900,
+            "1000 credits#0": 69900,
+            "250 credits#0": 19900,
+            "100 credits#0": 9900
+          }
+        },
+        "us": {
+          "app": null,
+          "plans": {
+            "claude pro monthly#0": 20,
+            "claude max monthly#0": 124.99,
+            "usage credits 20#0": 20,
+            "claude ultra monthly#0": 249.99,
+            "claude pro annual#0": 214.99,
+            "usage credits 100#0": 90,
+            "usage credits 250#0": 200,
+            "usage credits 50#0": 45,
+            "usage credits 1000#0": 700,
+            "100 credits#0": 90
+          }
+        },
+        "jp": {
+          "app": null,
+          "plans": {
+            "claude pro monthly#0": 3000,
+            "claude max monthly#0": 20000,
+            "claude pro annual#0": 35000,
+            "claude ultra monthly#0": 40000
+          }
+        }
+      }
     }
   ],
   "name": "Claude by Anthropic"

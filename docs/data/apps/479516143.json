@@ -3,7 +3,7 @@
   "name": "Minecraft",
   "developer": "Mojang AB",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/fc/14/4bfc140f-8678-fa11-9d49-15efdf1b0d85/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-03T20:06:21.406Z",
+  "fetchedAt": "2026-12-05T01:38:05.456Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -11,18 +11,18 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Realms Plus:10 Friends w/trial",
-          "offerName": null,
-          "price": 240,
-          "priceFormatted": "$240.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Minecraft Store Item 2",
           "offerName": null,
           "price": 70,
           "priceFormatted": "$70.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Realms Plus:10 Friends w/trial",
+          "offerName": null,
+          "price": 240,
+          "priceFormatted": "$240.00",
           "currency": "TWD",
           "period": null
         },
@@ -75,18 +75,18 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 1",
+          "name": "Marketplace Pass Trial",
           "offerName": null,
-          "price": 35,
-          "priceFormatted": "$35.00",
+          "price": 120,
+          "priceFormatted": "$120.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "Minecraft Store Item 5",
+          "name": "Minecraft Store Item 1",
           "offerName": null,
-          "price": 170,
-          "priceFormatted": "$170.00",
+          "price": 35,
+          "priceFormatted": "$35.00",
           "currency": "TWD",
           "period": null
         }
@@ -255,14 +255,6 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 4",
-          "offerName": null,
-          "price": 459,
-          "priceFormatted": "₹ 459",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Minecraft Store Item 3",
           "offerName": null,
           "price": 339,
@@ -271,10 +263,18 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 1",
+          "name": "Minecraft Store Item 4",
           "offerName": null,
-          "price": 119,
-          "priceFormatted": "₹ 119",
+          "price": 459,
+          "priceFormatted": "₹ 459",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Minecraft Store Item 5",
+          "offerName": null,
+          "price": 569,
+          "priceFormatted": "₹ 569",
           "currency": "INR",
           "period": null
         }

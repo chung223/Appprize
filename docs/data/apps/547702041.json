@@ -3,7 +3,7 @@
   "name": "Tinder - 配對、交友、聊天",
   "developer": "Tinder LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/a3/29/41a3298a-5c59-5fae-d494-ff7ceb857ea0/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-03T20:06:56.258Z",
+  "fetchedAt": "2026-12-05T01:38:40.428Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -13,16 +13,16 @@
         {
           "name": "Tinder Gold",
           "offerName": null,
-          "price": 470,
-          "priceFormatted": "$470.00",
+          "price": 465,
+          "priceFormatted": "$465.00",
           "currency": "TWD",
           "period": null
         },
         {
           "name": "Tinder Gold",
           "offerName": null,
-          "price": 465,
-          "priceFormatted": "$465.00",
+          "price": 470,
+          "priceFormatted": "$470.00",
           "currency": "TWD",
           "period": null
         },
@@ -131,24 +131,24 @@
         {
           "name": "Tinder Gold",
           "offerName": null,
-          "price": 99.99,
-          "priceFormatted": "₺99,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Tinder Gold",
-          "offerName": null,
           "price": 149,
           "priceFormatted": "₺149,00",
           "currency": "TRY",
           "period": null
         },
         {
-          "name": "Tinder Platinum",
+          "name": "Tinder Gold",
           "offerName": null,
-          "price": 199,
-          "priceFormatted": "₺199,00",
+          "price": 99.99,
+          "priceFormatted": "₺99,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "1 Boost",
+          "offerName": null,
+          "price": 145,
+          "priceFormatted": "₺145,00",
           "currency": "TRY",
           "period": null
         }
@@ -183,18 +183,18 @@
           "period": null
         },
         {
-          "name": "Tinder Plus",
-          "offerName": null,
-          "price": 369,
-          "priceFormatted": "₹ 369",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Tinder Gold",
           "offerName": null,
           "price": 319,
           "priceFormatted": "₹ 319",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Tinder Plus",
+          "offerName": null,
+          "price": 369,
+          "priceFormatted": "₹ 369",
           "currency": "INR",
           "period": null
         },
@@ -355,18 +355,18 @@
           "period": null
         },
         {
-          "name": "Tinder Plus",
-          "offerName": null,
-          "price": 1200,
-          "priceFormatted": "¥1,200",
-          "currency": "JPY",
-          "period": null
-        },
-        {
           "name": "Tinder Gold",
           "offerName": null,
           "price": 2480,
           "priceFormatted": "¥2,480",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Tinder Plus",
+          "offerName": null,
+          "price": 1200,
+          "priceFormatted": "¥1,200",
           "currency": "JPY",
           "period": null
         },

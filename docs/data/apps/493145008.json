@@ -3,7 +3,7 @@
   "name": "Headspace: Sleep & Meditation",
   "developer": "Headspace Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/58/ce/5458ce23-36dd-8c58-5c90-fa23d133b940/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-03T20:07:49.944Z",
+  "fetchedAt": "2026-12-05T01:39:36.770Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -41,6 +41,14 @@
           "priceFormatted": "$2,790.00",
           "currency": "TWD",
           "period": null
+        },
+        {
+          "name": "Annual Subscription",
+          "offerName": null,
+          "price": 2090,
+          "priceFormatted": "$2,090.00",
+          "currency": "TWD",
+          "period": "yearly"
         }
       ],
       "appPrice": {
