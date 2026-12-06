@@ -3,7 +3,7 @@
   "name": "多鄰國 - 極速學外語",
   "developer": "Duolingo, Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/ab/91/baab9160-f344-ad34-4734-93c51201835e/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-05T01:37:48.677Z",
+  "fetchedAt": "2026-12-06T00:49:47.129Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -249,6 +249,14 @@
           "offerName": null,
           "price": 0.99,
           "priceFormatted": "$0.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 79.99,
+          "priceFormatted": "$79.99",
           "currency": "USD",
           "period": null
         }

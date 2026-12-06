@@ -3,7 +3,7 @@
   "name": "LINE",
   "developer": "LY Corporation",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/3b/e3/133be33d-39ce-9ea3-8bd7-a9d91f608121/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-05T01:38:24.245Z",
+  "fetchedAt": "2026-12-06T00:50:26.674Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -161,14 +161,6 @@
           "period": null
         },
         {
-          "name": "70 LINE Coin",
-          "offerName": null,
-          "price": 61.99,
-          "priceFormatted": "₺61,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "Monthly (Basic)",
           "offerName": null,
           "price": 12.99,
@@ -181,6 +173,14 @@
           "offerName": null,
           "price": 129.99,
           "priceFormatted": "₺129,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "70 LINE Coin",
+          "offerName": null,
+          "price": 61.99,
+          "priceFormatted": "₺61,99",
           "currency": "TRY",
           "period": null
         }

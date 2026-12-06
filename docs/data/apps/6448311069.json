@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/ad/87/5fad8738-ef8b-cd59-c099-192bfa2efb67/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-05T01:37:31.204Z",
+  "fetchedAt": "2026-12-06T00:49:26.403Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -51,18 +51,18 @@
           "period": null
         },
         {
-          "name": "125 Credits",
-          "offerName": null,
-          "price": 168,
-          "priceFormatted": "$168.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "100 Credits",
           "offerName": null,
           "price": 135,
           "priceFormatted": "$135.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "125 Credits",
+          "offerName": null,
+          "price": 168,
+          "priceFormatted": "$168.00",
           "currency": "TWD",
           "period": null
         },
@@ -83,10 +83,10 @@
           "period": null
         },
         {
-          "name": "2500 Credits",
+          "name": "1250 Credits",
           "offerName": null,
-          "price": 2980,
-          "priceFormatted": "$2,980.00",
+          "price": 1660,
+          "priceFormatted": "$1,660.00",
           "currency": "TWD",
           "period": null
         }
@@ -231,6 +231,14 @@
           "period": null
         },
         {
+          "name": "125 Credits",
+          "offerName": null,
+          "price": 509,
+          "priceFormatted": "₹ 509",
+          "currency": "INR",
+          "period": null
+        },
+        {
           "name": "ChatGPT Plus",
           "offerName": null,
           "price": 19900,
@@ -243,14 +251,6 @@
           "offerName": null,
           "price": 405,
           "priceFormatted": "₹ 405",
-          "currency": "INR",
-          "period": null
-        },
-        {
-          "name": "125 Credits",
-          "offerName": null,
-          "price": 509,
-          "priceFormatted": "₹ 509",
           "currency": "INR",
           "period": null
         },
