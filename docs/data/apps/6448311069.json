@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/ad/87/5fad8738-ef8b-cd59-c099-192bfa2efb67/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-06T00:49:26.403Z",
+  "fetchedAt": "2026-12-07T01:02:55.039Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,18 +67,18 @@
           "period": null
         },
         {
-          "name": "ChatGPT Pro 500",
-          "offerName": null,
-          "price": 16500,
-          "priceFormatted": "$16,500.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "500 Credits",
           "offerName": null,
           "price": 670,
           "priceFormatted": "$670.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "ChatGPT Pro 500",
+          "offerName": null,
+          "price": 16500,
+          "priceFormatted": "$16,500.00",
           "currency": "TWD",
           "period": null
         },
@@ -161,18 +161,18 @@
           "period": null
         },
         {
-          "name": "ChatGPT Plus",
-          "offerName": null,
-          "price": 9999.99,
-          "priceFormatted": "₺9.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "500 Credits",
           "offerName": null,
           "price": 1229.99,
           "priceFormatted": "₺1.229,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "ChatGPT Plus",
+          "offerName": null,
+          "price": 9999.99,
+          "priceFormatted": "₺9.999,99",
           "currency": "TRY",
           "period": null
         },
@@ -231,6 +231,14 @@
           "period": null
         },
         {
+          "name": "100 Credits",
+          "offerName": null,
+          "price": 405,
+          "priceFormatted": "₹ 405",
+          "currency": "INR",
+          "period": null
+        },
+        {
           "name": "125 Credits",
           "offerName": null,
           "price": 509,
@@ -243,14 +251,6 @@
           "offerName": null,
           "price": 19900,
           "priceFormatted": "₹ 19,900",
-          "currency": "INR",
-          "period": null
-        },
-        {
-          "name": "100 Credits",
-          "offerName": null,
-          "price": 405,
-          "priceFormatted": "₹ 405",
           "currency": "INR",
           "period": null
         },
@@ -317,18 +317,18 @@
           "period": null
         },
         {
-          "name": "100 Credits",
-          "offerName": null,
-          "price": 4,
-          "priceFormatted": "$4.00",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "ChatGPT Pro 200",
           "offerName": null,
           "price": 200,
           "priceFormatted": "$200.00",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "100 Credits",
+          "offerName": null,
+          "price": 4,
+          "priceFormatted": "$4.00",
           "currency": "USD",
           "period": null
         },
@@ -349,18 +349,18 @@
           "period": null
         },
         {
-          "name": "ChatGPT Pro 500",
-          "offerName": null,
-          "price": 500,
-          "priceFormatted": "$500.00",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "500 Credits",
           "offerName": null,
           "price": 20,
           "priceFormatted": "$20.00",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "ChatGPT Pro 500",
+          "offerName": null,
+          "price": 500,
+          "priceFormatted": "$500.00",
           "currency": "USD",
           "period": null
         },

@@ -3,7 +3,7 @@
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/4e/39/6a4e3973-b88c-1e69-39ee-ba4e74a7dfd2/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-06T00:51:33.061Z",
+  "fetchedAt": "2026-12-07T01:05:07.963Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,18 +67,18 @@
           "period": null
         },
         {
-          "name": "Snapstreak Restore",
-          "offerName": null,
-          "price": 290,
-          "priceFormatted": "$290.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Memories Storage",
           "offerName": null,
           "price": 60,
           "priceFormatted": "$60.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Snapstreak Restore",
+          "offerName": null,
+          "price": 290,
+          "priceFormatted": "$290.00",
           "currency": "TWD",
           "period": null
         }
@@ -145,20 +145,20 @@
           "period": null
         },
         {
-          "name": "Snapchat+ 6 Month Gift",
-          "offerName": null,
-          "price": 999.99,
-          "priceFormatted": "₺999,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
           "name": "Bitmoji Fashion",
           "offerName": null,
           "price": 59.99,
           "priceFormatted": "₺59,99",
           "currency": "TRY",
           "period": null
+        },
+        {
+          "name": "Snapchat+ 6 Month Gift",
+          "offerName": null,
+          "price": 999.99,
+          "priceFormatted": "₺999,99",
+          "currency": "TRY",
+          "period": "monthly"
         }
       ],
       "appPrice": {
@@ -383,6 +383,14 @@
           "offerName": null,
           "price": 1280,
           "priceFormatted": "¥1,280",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Memories Storage",
+          "offerName": null,
+          "price": 300,
+          "priceFormatted": "¥300",
           "currency": "JPY",
           "period": null
         }

@@ -3,7 +3,7 @@
   "name": "Tinder - 配對、交友、聊天",
   "developer": "Tinder LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/a3/29/41a3298a-5c59-5fae-d494-ff7ceb857ea0/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-06T00:50:44.981Z",
+  "fetchedAt": "2026-12-07T01:04:16.335Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -193,16 +193,16 @@
         {
           "name": "Tinder Plus",
           "offerName": null,
-          "price": 369,
-          "priceFormatted": "₹ 369",
+          "price": 99,
+          "priceFormatted": "₹ 99",
           "currency": "INR",
           "period": null
         },
         {
           "name": "Tinder Plus",
           "offerName": null,
-          "price": 99,
-          "priceFormatted": "₹ 99",
+          "price": 369,
+          "priceFormatted": "₹ 369",
           "currency": "INR",
           "period": null
         },
