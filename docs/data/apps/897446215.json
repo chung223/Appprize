@@ -3,7 +3,7 @@
   "name": "Canva: AI設計與創作、照片 編輯、影片 編輯",
   "developer": "Canva Pty Ltd",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/06/63/65066359-d03e-535d-7182-4fbbe1173ba5/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-07T01:05:00.514Z",
+  "fetchedAt": "2026-12-08T06:24:37.409Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -97,82 +97,66 @@
       "unavailable": false,
       "inApps": [
         {
+          "name": "Canva Pro - Monthly",
+          "offerName": null,
+          "price": 239.99,
+          "priceFormatted": "₺239,99",
+          "currency": "TRY",
+          "period": "monthly"
+        },
+        {
+          "name": "Canva Pro - Monthly",
+          "offerName": null,
+          "price": 99.99,
+          "priceFormatted": "₺99,99",
+          "currency": "TRY",
+          "period": "monthly"
+        },
+        {
+          "name": "Canva Business - Monthly",
+          "offerName": null,
+          "price": 339.99,
+          "priceFormatted": "₺339,99",
+          "currency": "TRY",
+          "period": "monthly"
+        },
+        {
+          "name": "Canva Pro - Yearly",
+          "offerName": null,
+          "price": 1919.99,
+          "priceFormatted": "₺1.919,99",
+          "currency": "TRY",
+          "period": "yearly"
+        },
+        {
+          "name": "Canva Pro - Yearly",
+          "offerName": null,
+          "price": 849.99,
+          "priceFormatted": "₺849,99",
+          "currency": "TRY",
+          "period": "yearly"
+        },
+        {
+          "name": "Canva Teams - Monthly",
+          "offerName": null,
+          "price": 239.99,
+          "priceFormatted": "₺239,99",
+          "currency": "TRY",
+          "period": "monthly"
+        },
+        {
+          "name": "Canva Business - Yearly",
+          "offerName": null,
+          "price": 3399.99,
+          "priceFormatted": "₺3.399,99",
+          "currency": "TRY",
+          "period": "yearly"
+        },
+        {
           "name": "Canva Credit",
           "offerName": null,
           "price": 119.99,
           "priceFormatted": "₺119,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Canva Credit 2 Pack",
-          "offerName": null,
-          "price": 199.99,
-          "priceFormatted": "₺199,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Canva Credit 3 Pack",
-          "offerName": null,
-          "price": 249.99,
-          "priceFormatted": "₺249,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Canva Credit 5 Pack",
-          "offerName": null,
-          "price": 399.99,
-          "priceFormatted": "₺399,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Canva Credit 10 Pack",
-          "offerName": null,
-          "price": 699.99,
-          "priceFormatted": "₺699,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Canva Credit 20 Pack",
-          "offerName": null,
-          "price": 1299.99,
-          "priceFormatted": "₺1.299,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Canva Credit 50 Pack",
-          "offerName": null,
-          "price": 3499.99,
-          "priceFormatted": "₺3.499,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Canva Credit 100 Pack",
-          "offerName": null,
-          "price": 5999.99,
-          "priceFormatted": "₺5.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Wedding Invitation Image Pack",
-          "offerName": null,
-          "price": 59.99,
-          "priceFormatted": "₺59,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Mother's Day Pack",
-          "offerName": null,
-          "price": 59.99,
-          "priceFormatted": "₺59,99",
           "currency": "TRY",
           "period": null
         }
@@ -239,20 +223,20 @@
           "period": null
         },
         {
-          "name": "Canva Business - Monthly",
-          "offerName": null,
-          "price": 650,
-          "priceFormatted": "₹ 650",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
           "name": "Canva Business - Yearly",
           "offerName": null,
           "price": 6800,
           "priceFormatted": "₹ 6,800",
           "currency": "INR",
           "period": "yearly"
+        },
+        {
+          "name": "Canva Business - Monthly",
+          "offerName": null,
+          "price": 650,
+          "priceFormatted": "₹ 650",
+          "currency": "INR",
+          "period": "monthly"
         }
       ],
       "appPrice": {

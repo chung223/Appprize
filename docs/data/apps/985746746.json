@@ -2,8 +2,8 @@
   "appId": "985746746",
   "name": "Discord - 聊天、玩遊戲、消磨時間",
   "developer": "Discord Inc.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/e6/9d/18e69d40-7715-a91a-c722-cc767f5b4f9c/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-07T01:04:28.340Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/e9/b0/cde9b026-c818-0d09-3073-54568a80331a/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-08T06:24:06.817Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -83,10 +83,10 @@
           "period": "yearly"
         },
         {
-          "name": "Nitro + 3 Boosts (Monthly)",
+          "name": "Nitro + 5 Boosts (Monthly)",
           "offerName": null,
-          "price": 620,
-          "priceFormatted": "$620.00",
+          "price": 840,
+          "priceFormatted": "$840.00",
           "currency": "TWD",
           "period": "monthly"
         }
@@ -206,12 +206,20 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Nitro Monthly",
+          "name": "Nitro Classic (1 Month)",
           "offerName": null,
-          "price": 9.99,
-          "priceFormatted": "$9.99",
+          "price": 4.99,
+          "priceFormatted": "$4.99",
           "currency": "USD",
           "period": "monthly"
+        },
+        {
+          "name": "Nitro Classic (1 Year)",
+          "offerName": null,
+          "price": 49.99,
+          "priceFormatted": "$49.99",
+          "currency": "USD",
+          "period": "yearly"
         },
         {
           "name": "Nitro (1 Month)",
@@ -222,36 +230,12 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro Basic Monthly",
+          "name": "Nitro (1 Year)",
           "offerName": null,
-          "price": 2.99,
-          "priceFormatted": "$2.99",
+          "price": 99.99,
+          "priceFormatted": "$99.99",
           "currency": "USD",
-          "period": "monthly"
-        },
-        {
-          "name": "Nitro Classic (1 Month)",
-          "offerName": null,
-          "price": 4.99,
-          "priceFormatted": "$4.99",
-          "currency": "USD",
-          "period": "monthly"
-        },
-        {
-          "name": "Nitro Classic Monthly",
-          "offerName": null,
-          "price": 4.99,
-          "priceFormatted": "$4.99",
-          "currency": "USD",
-          "period": "monthly"
-        },
-        {
-          "name": "Nitro Basic (1 Month)",
-          "offerName": null,
-          "price": 2.99,
-          "priceFormatted": "$2.99",
-          "currency": "USD",
-          "period": "monthly"
+          "period": "yearly"
         },
         {
           "name": "Nitro + 1 Boost (Monthly)",
@@ -262,26 +246,42 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro + 2 Boosts (Monthly)",
+          "name": "Nitro + 1 Boost (Yearly)",
           "offerName": null,
-          "price": 16.99,
-          "priceFormatted": "$16.99",
+          "price": 134.99,
+          "priceFormatted": "$134.99",
+          "currency": "USD",
+          "period": "yearly"
+        },
+        {
+          "name": "Nitro Monthly",
+          "offerName": null,
+          "price": 9.99,
+          "priceFormatted": "$9.99",
           "currency": "USD",
           "period": "monthly"
         },
         {
-          "name": "1 Server Boost Monthly",
+          "name": "Nitro Yearly",
+          "offerName": null,
+          "price": 99.99,
+          "priceFormatted": "$99.99",
+          "currency": "USD",
+          "period": "yearly"
+        },
+        {
+          "name": "Nitro Classic Yearly",
+          "offerName": null,
+          "price": 49.99,
+          "priceFormatted": "$49.99",
+          "currency": "USD",
+          "period": "yearly"
+        },
+        {
+          "name": "Nitro Classic Monthly",
           "offerName": null,
           "price": 4.99,
           "priceFormatted": "$4.99",
-          "currency": "USD",
-          "period": "monthly"
-        },
-        {
-          "name": "Nitro + 3 Boosts (Monthly)",
-          "offerName": null,
-          "price": 20.49,
-          "priceFormatted": "$20.49",
           "currency": "USD",
           "period": "monthly"
         }
@@ -340,18 +340,18 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro + 2 Boosts (Monthly)",
-          "offerName": null,
-          "price": 1750,
-          "priceFormatted": "¥1,750",
-          "currency": "JPY",
-          "period": "monthly"
-        },
-        {
           "name": "1 Server Boost Monthly",
           "offerName": null,
           "price": 500,
           "priceFormatted": "¥500",
+          "currency": "JPY",
+          "period": "monthly"
+        },
+        {
+          "name": "Nitro + 2 Boosts (Monthly)",
+          "offerName": null,
+          "price": 1750,
+          "priceFormatted": "¥1,750",
           "currency": "JPY",
           "period": "monthly"
         },

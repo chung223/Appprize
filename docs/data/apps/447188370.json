@@ -3,7 +3,7 @@
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/4e/39/6a4e3973-b88c-1e69-39ee-ba4e74a7dfd2/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-07T01:05:07.963Z",
+  "fetchedAt": "2026-12-08T06:24:43.745Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -27,20 +27,20 @@
           "period": "monthly"
         },
         {
-          "name": "Snapchat+ Monthly Plan",
-          "offerName": null,
-          "price": 120,
-          "priceFormatted": "$120.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
           "name": "Lens+",
           "offerName": null,
           "price": 270,
           "priceFormatted": "$270.00",
           "currency": "TWD",
           "period": null
+        },
+        {
+          "name": "Snapchat+ Monthly Plan",
+          "offerName": null,
+          "price": 120,
+          "priceFormatted": "$120.00",
+          "currency": "TWD",
+          "period": "monthly"
         },
         {
           "name": "Snapstreak Restore",
@@ -75,10 +75,10 @@
           "period": null
         },
         {
-          "name": "Snapstreak Restore",
+          "name": "Bitmoji Fashion",
           "offerName": null,
-          "price": 290,
-          "priceFormatted": "$290.00",
+          "price": 50,
+          "priceFormatted": "$50.00",
           "currency": "TWD",
           "period": null
         }
@@ -137,6 +137,14 @@
           "period": "monthly"
         },
         {
+          "name": "Snapchat+ 6 Month Gift",
+          "offerName": null,
+          "price": 999.99,
+          "priceFormatted": "₺999,99",
+          "currency": "TRY",
+          "period": "monthly"
+        },
+        {
           "name": "Lens+",
           "offerName": null,
           "price": 349.99,
@@ -151,14 +159,6 @@
           "priceFormatted": "₺59,99",
           "currency": "TRY",
           "period": null
-        },
-        {
-          "name": "Snapchat+ 6 Month Gift",
-          "offerName": null,
-          "price": 999.99,
-          "priceFormatted": "₺999,99",
-          "currency": "TRY",
-          "period": "monthly"
         }
       ],
       "appPrice": {
@@ -209,16 +209,16 @@
         {
           "name": "Snapstreak Restore",
           "offerName": null,
-          "price": 29,
-          "priceFormatted": "₹ 29",
+          "price": 9,
+          "priceFormatted": "₹ 9",
           "currency": "INR",
           "period": null
         },
         {
           "name": "Snapstreak Restore",
           "offerName": null,
-          "price": 9,
-          "priceFormatted": "₹ 9",
+          "price": 29,
+          "priceFormatted": "₹ 29",
           "currency": "INR",
           "period": null
         },
@@ -231,18 +231,18 @@
           "period": null
         },
         {
-          "name": "Lens+",
-          "offerName": null,
-          "price": 299,
-          "priceFormatted": "₹ 299",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Snapstreak Restore",
           "offerName": null,
           "price": 49,
           "priceFormatted": "₹ 49",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Lens+",
+          "offerName": null,
+          "price": 299,
+          "priceFormatted": "₹ 299",
           "currency": "INR",
           "period": null
         },
@@ -277,7 +277,7 @@
           "period": null
         },
         {
-          "name": "Snapchat+ Monthly Plan",
+          "name": "Snapchat+ (Monthly Plan)",
           "offerName": null,
           "price": 4.99,
           "priceFormatted": "$4.99",
@@ -285,7 +285,7 @@
           "period": "monthly"
         },
         {
-          "name": "Snapchat+ (Monthly Plan)",
+          "name": "Snapchat+ Monthly Plan",
           "offerName": null,
           "price": 4.99,
           "priceFormatted": "$4.99",
@@ -383,14 +383,6 @@
           "offerName": null,
           "price": 1280,
           "priceFormatted": "¥1,280",
-          "currency": "JPY",
-          "period": null
-        },
-        {
-          "name": "Memories Storage",
-          "offerName": null,
-          "price": 300,
-          "priceFormatted": "¥300",
           "currency": "JPY",
           "period": null
         }

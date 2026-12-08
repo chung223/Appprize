@@ -3,7 +3,7 @@
   "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
   "developer": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/06/ce/d206ce8a-4c65-789b-20f9-f0607ecf4094/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-07T01:04:39.997Z",
+  "fetchedAt": "2026-12-08T06:24:18.223Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -175,36 +175,36 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Premium Yearly 100GB",
+          "name": "Premium monthly 40GB",
           "offerName": null,
-          "price": 4999,
-          "priceFormatted": "₹ 4,999",
+          "price": 169,
+          "priceFormatted": "₹ 169",
+          "currency": "INR",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Yearly 40GB",
+          "offerName": null,
+          "price": 1699,
+          "priceFormatted": "₹ 1,699",
           "currency": "INR",
           "period": "yearly"
         },
         {
-          "name": "AI Credit Plan",
+          "name": "Premium Monthly 100GB",
           "offerName": null,
-          "price": 1499,
-          "priceFormatted": "₹ 1,499",
+          "price": 369,
+          "priceFormatted": "₹ 369",
           "currency": "INR",
-          "period": null
+          "period": "monthly"
         },
         {
-          "name": "AI Credit Plan",
+          "name": "Premium Monthly 100GB",
           "offerName": null,
-          "price": 499,
-          "priceFormatted": "₹ 499",
+          "price": 419,
+          "priceFormatted": "₹ 419",
           "currency": "INR",
-          "period": null
-        },
-        {
-          "name": "Premium Weekly 40GB",
-          "offerName": null,
-          "price": 99,
-          "priceFormatted": "₹ 99",
-          "currency": "INR",
-          "period": "weekly"
+          "period": "monthly"
         },
         {
           "name": "Premium weekly 40GB",
@@ -213,6 +213,14 @@
           "priceFormatted": "₹ 99",
           "currency": "INR",
           "period": "weekly"
+        },
+        {
+          "name": "Premium yearly 100GB",
+          "offerName": null,
+          "price": 4199,
+          "priceFormatted": "₹ 4,199",
+          "currency": "INR",
+          "period": "yearly"
         },
         {
           "name": "Premium weekly 40GB",
@@ -223,34 +231,26 @@
           "period": "weekly"
         },
         {
-          "name": "Premium Yearly 40GB",
+          "name": "Premium Monthly 40GB",
           "offerName": null,
-          "price": 2649,
-          "priceFormatted": "₹ 2,649",
+          "price": 169,
+          "priceFormatted": "₹ 169",
           "currency": "INR",
-          "period": "yearly"
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Monthly 40GB",
+          "offerName": null,
+          "price": 269,
+          "priceFormatted": "₹ 269",
+          "currency": "INR",
+          "period": "monthly"
         },
         {
           "name": "Premium Yearly 40GB",
           "offerName": null,
-          "price": 2199,
-          "priceFormatted": "₹ 2,199",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
-          "name": "Premium Yearly 100GB",
-          "offerName": null,
-          "price": 3099,
-          "priceFormatted": "₹ 3,099",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
-          "name": "Premium Yearly 100GB",
-          "offerName": null,
-          "price": 449,
-          "priceFormatted": "₹ 449",
+          "price": 999,
+          "priceFormatted": "₹ 999",
           "currency": "INR",
           "period": "yearly"
         }
@@ -363,20 +363,12 @@
           "period": "monthly"
         },
         {
-          "name": "Lightroom plan 1TB",
+          "name": "プレミアム (100 GB/月)",
           "offerName": null,
-          "price": 1100,
-          "priceFormatted": "¥1,100",
+          "price": 990,
+          "priceFormatted": "¥990",
           "currency": "JPY",
-          "period": null
-        },
-        {
-          "name": "プレミアム",
-          "offerName": null,
-          "price": 550,
-          "priceFormatted": "¥550",
-          "currency": "JPY",
-          "period": null
+          "period": "monthly"
         },
         {
           "name": "プレミアム (100 GB/年)",
@@ -387,28 +379,28 @@
           "period": "yearly"
         },
         {
-          "name": "プレミアム (0 GB/月)",
+          "name": "編集　レタッチ　ぼかし　削除",
           "offerName": null,
-          "price": 900,
-          "priceFormatted": "¥900",
+          "price": 5880,
+          "priceFormatted": "¥5,880",
           "currency": "JPY",
-          "period": "monthly"
+          "period": null
         },
         {
-          "name": "プレミアム (0 GB/年)",
+          "name": "プレミアム (100 GB/年)",
           "offerName": null,
-          "price": 3000,
-          "priceFormatted": "¥3,000",
+          "price": 8000,
+          "priceFormatted": "¥8,000",
           "currency": "JPY",
           "period": "yearly"
         },
         {
-          "name": "プレミアム (0 GB/年)",
+          "name": "プレミアム 週次 100GB",
           "offerName": null,
-          "price": 2100,
-          "priceFormatted": "¥2,100",
+          "price": 600,
+          "priceFormatted": "¥600",
           "currency": "JPY",
-          "period": "yearly"
+          "period": "weekly"
         },
         {
           "name": "プレミアム (40 GB/月)",
@@ -419,12 +411,12 @@
           "period": "monthly"
         },
         {
-          "name": "プレミアム (40 GB/年)",
+          "name": "プレミアム",
           "offerName": null,
-          "price": 2100,
-          "priceFormatted": "¥2,100",
+          "price": 550,
+          "priceFormatted": "¥550",
           "currency": "JPY",
-          "period": "yearly"
+          "period": null
         }
       ],
       "appPrice": {

@@ -2,8 +2,8 @@
   "appId": "570060128",
   "name": "多鄰國 - 極速學外語",
   "developer": "Duolingo, Inc",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/ab/91/baab9160-f344-ad34-4734-93c51201835e/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-07T01:03:15.640Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/7f/c5/d07fc502-f319-cfb1-d29b-25da4aca98ef/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-08T06:23:02.146Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -75,16 +75,16 @@
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 969.99,
-          "priceFormatted": "₺969,99",
+          "price": 329.99,
+          "priceFormatted": "₺329,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 329.99,
-          "priceFormatted": "₺329,99",
+          "price": 969.99,
+          "priceFormatted": "₺969,99",
           "currency": "TRY",
           "period": null
         },
@@ -107,8 +107,8 @@
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 839.99,
-          "priceFormatted": "₺839,99",
+          "price": 169.99,
+          "priceFormatted": "₺169,99",
           "currency": "TRY",
           "period": null
         }
@@ -165,14 +165,6 @@
           "priceFormatted": "₹ 199",
           "currency": "INR",
           "period": null
-        },
-        {
-          "name": "Super Duolingo - Family Plan",
-          "offerName": null,
-          "price": 2150,
-          "priceFormatted": "₹ 2,150",
-          "currency": "INR",
-          "period": null
         }
       ],
       "appPrice": {
@@ -213,14 +205,6 @@
           "period": null
         },
         {
-          "name": "Super Duolingo",
-          "offerName": null,
-          "price": 119.99,
-          "priceFormatted": "$119.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "Cart of Gems (3000)",
           "offerName": null,
           "price": 9.99,
@@ -233,6 +217,14 @@
           "offerName": null,
           "price": 12.99,
           "priceFormatted": "$12.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 119.99,
+          "priceFormatted": "$119.99",
           "currency": "USD",
           "period": null
         },
@@ -257,6 +249,14 @@
           "offerName": null,
           "price": 0.99,
           "priceFormatted": "$0.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 79.99,
+          "priceFormatted": "$79.99",
           "currency": "USD",
           "period": null
         }

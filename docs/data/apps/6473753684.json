@@ -3,7 +3,7 @@
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/3b/d1/443bd195-c9fa-792f-2b25-86ae602edd9c/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-07T01:03:23.063Z",
+  "fetchedAt": "2026-12-08T06:23:07.955Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -153,18 +153,18 @@
           "period": null
         },
         {
-          "name": "Usage Credits (100)",
-          "offerName": null,
-          "price": 5999.99,
-          "priceFormatted": "₺5.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "Usage Credits (50)",
           "offerName": null,
           "price": 2999.99,
           "priceFormatted": "₺2.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Usage Credits (100)",
+          "offerName": null,
+          "price": 5999.99,
+          "priceFormatted": "₺5.999,99",
           "currency": "TRY",
           "period": null
         },
@@ -341,6 +341,14 @@
           "period": null
         },
         {
+          "name": "20 Credits",
+          "offerName": null,
+          "price": 20,
+          "priceFormatted": "$20.00",
+          "currency": "USD",
+          "period": null
+        },
+        {
           "name": "Usage Credits (250)",
           "offerName": null,
           "price": 200,
@@ -353,14 +361,6 @@
           "offerName": null,
           "price": 45,
           "priceFormatted": "$45.00",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Usage Credits (1000)",
-          "offerName": null,
-          "price": 700,
-          "priceFormatted": "$700.00",
           "currency": "USD",
           "period": null
         },

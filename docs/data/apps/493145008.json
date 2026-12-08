@@ -2,8 +2,8 @@
   "appId": "493145008",
   "name": "Headspace: Sleep & Meditation",
   "developer": "Headspace Inc.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/58/ce/5458ce23-36dd-8c58-5c90-fa23d133b940/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-07T01:05:21.084Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/11/4c/36114c9b-a0a9-c4ac-9865-aee9cdea86b6/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-08T06:24:56.187Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -143,20 +143,20 @@
           "period": "yearly"
         },
         {
-          "name": "Annual Subscription",
-          "offerName": null,
-          "price": 1499,
-          "priceFormatted": "₹ 1,499",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
           "name": "Monthly Subscription",
           "offerName": null,
           "price": 159,
           "priceFormatted": "₹ 159",
           "currency": "INR",
           "period": "monthly"
+        },
+        {
+          "name": "Annual Subscription",
+          "offerName": null,
+          "price": 1499,
+          "priceFormatted": "₹ 1,499",
+          "currency": "INR",
+          "period": "yearly"
         },
         {
           "name": "Headspace",
@@ -283,20 +283,20 @@
           "period": "monthly"
         },
         {
-          "name": "Annual Subscription",
-          "offerName": null,
-          "price": 4800,
-          "priceFormatted": "¥4,800",
-          "currency": "JPY",
-          "period": "yearly"
-        },
-        {
           "name": "Headspace",
           "offerName": null,
           "price": 480,
           "priceFormatted": "¥480",
           "currency": "JPY",
           "period": null
+        },
+        {
+          "name": "Annual Subscription",
+          "offerName": null,
+          "price": 4800,
+          "priceFormatted": "¥4,800",
+          "currency": "JPY",
+          "period": "yearly"
         },
         {
           "name": "Headspace Plus",
