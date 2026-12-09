@@ -3,7 +3,7 @@
   "name": "Discord - 聊天、玩遊戲、消磨時間",
   "developer": "Discord Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/e9/b0/cde9b026-c818-0d09-3073-54568a80331a/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-08T06:24:06.817Z",
+  "fetchedAt": "2026-12-09T04:03:06.164Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -83,10 +83,10 @@
           "period": "yearly"
         },
         {
-          "name": "Nitro + 5 Boosts (Monthly)",
+          "name": "Nitro + 3 Boosts (Monthly)",
           "offerName": null,
-          "price": 840,
-          "priceFormatted": "$840.00",
+          "price": 620,
+          "priceFormatted": "$620.00",
           "currency": "TWD",
           "period": "monthly"
         }
@@ -206,20 +206,12 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Nitro Classic (1 Month)",
+          "name": "Nitro Monthly",
           "offerName": null,
-          "price": 4.99,
-          "priceFormatted": "$4.99",
+          "price": 9.99,
+          "priceFormatted": "$9.99",
           "currency": "USD",
           "period": "monthly"
-        },
-        {
-          "name": "Nitro Classic (1 Year)",
-          "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "$49.99",
-          "currency": "USD",
-          "period": "yearly"
         },
         {
           "name": "Nitro (1 Month)",
@@ -230,12 +222,36 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro (1 Year)",
+          "name": "Nitro Basic Monthly",
           "offerName": null,
-          "price": 99.99,
-          "priceFormatted": "$99.99",
+          "price": 2.99,
+          "priceFormatted": "$2.99",
           "currency": "USD",
-          "period": "yearly"
+          "period": "monthly"
+        },
+        {
+          "name": "Nitro Classic (1 Month)",
+          "offerName": null,
+          "price": 4.99,
+          "priceFormatted": "$4.99",
+          "currency": "USD",
+          "period": "monthly"
+        },
+        {
+          "name": "Nitro Classic Monthly",
+          "offerName": null,
+          "price": 4.99,
+          "priceFormatted": "$4.99",
+          "currency": "USD",
+          "period": "monthly"
+        },
+        {
+          "name": "Nitro Basic (1 Month)",
+          "offerName": null,
+          "price": 2.99,
+          "priceFormatted": "$2.99",
+          "currency": "USD",
+          "period": "monthly"
         },
         {
           "name": "Nitro + 1 Boost (Monthly)",
@@ -246,42 +262,26 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro + 1 Boost (Yearly)",
+          "name": "Nitro + 2 Boosts (Monthly)",
           "offerName": null,
-          "price": 134.99,
-          "priceFormatted": "$134.99",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
-          "name": "Nitro Monthly",
-          "offerName": null,
-          "price": 9.99,
-          "priceFormatted": "$9.99",
+          "price": 16.99,
+          "priceFormatted": "$16.99",
           "currency": "USD",
           "period": "monthly"
         },
         {
-          "name": "Nitro Yearly",
-          "offerName": null,
-          "price": 99.99,
-          "priceFormatted": "$99.99",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
-          "name": "Nitro Classic Yearly",
-          "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "$49.99",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
-          "name": "Nitro Classic Monthly",
+          "name": "1 Server Boost Monthly",
           "offerName": null,
           "price": 4.99,
           "priceFormatted": "$4.99",
+          "currency": "USD",
+          "period": "monthly"
+        },
+        {
+          "name": "Nitro + 3 Boosts (Monthly)",
+          "offerName": null,
+          "price": 20.49,
+          "priceFormatted": "$20.49",
           "currency": "USD",
           "period": "monthly"
         }

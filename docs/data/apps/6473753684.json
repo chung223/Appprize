@@ -2,8 +2,8 @@
   "appId": "6473753684",
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/3b/d1/443bd195-c9fa-792f-2b25-86ae602edd9c/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-08T06:23:07.955Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/2c/17/e42c178e-2a8e-7177-67a1-174145b097a9/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-09T04:02:06.932Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -333,18 +333,18 @@
           "period": "yearly"
         },
         {
-          "name": "Usage Credits (100)",
-          "offerName": null,
-          "price": 90,
-          "priceFormatted": "$90.00",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "20 Credits",
           "offerName": null,
           "price": 20,
           "priceFormatted": "$20.00",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Usage Credits (100)",
+          "offerName": null,
+          "price": 90,
+          "priceFormatted": "$90.00",
           "currency": "USD",
           "period": null
         },
@@ -357,18 +357,18 @@
           "period": null
         },
         {
-          "name": "Usage Credits (50)",
-          "offerName": null,
-          "price": 45,
-          "priceFormatted": "$45.00",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "100 Credits",
           "offerName": null,
           "price": 90,
           "priceFormatted": "$90.00",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Usage Credits (50)",
+          "offerName": null,
+          "price": 45,
+          "priceFormatted": "$45.00",
           "currency": "USD",
           "period": null
         }

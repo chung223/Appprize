@@ -3,7 +3,7 @@
   "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
   "developer": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/06/ce/d206ce8a-4c65-789b-20f9-f0607ecf4094/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-08T06:24:18.223Z",
+  "fetchedAt": "2026-12-09T04:03:18.344Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -19,12 +19,20 @@
           "period": "monthly"
         },
         {
-          "name": "加值每月 100GB",
+          "name": "Lightroom plan 1TB",
           "offerName": null,
-          "price": 240,
-          "priceFormatted": "$240.00",
+          "price": 320,
+          "priceFormatted": "$320.00",
           "currency": "TWD",
-          "period": "monthly"
+          "period": null
+        },
+        {
+          "name": "加值",
+          "offerName": null,
+          "price": 160,
+          "priceFormatted": "$160.00",
+          "currency": "TWD",
+          "period": null
         },
         {
           "name": "加值每年 100GB",
@@ -35,10 +43,26 @@
           "period": "yearly"
         },
         {
-          "name": "加值每年 100GB",
+          "name": "加值每月 0GB",
           "offerName": null,
-          "price": 1490,
-          "priceFormatted": "$1,490.00",
+          "price": 70,
+          "priceFormatted": "$70.00",
+          "currency": "TWD",
+          "period": "monthly"
+        },
+        {
+          "name": "加值每年 0GB",
+          "offerName": null,
+          "price": 400,
+          "priceFormatted": "$400.00",
+          "currency": "TWD",
+          "period": "yearly"
+        },
+        {
+          "name": "加值每年 0GB",
+          "offerName": null,
+          "price": 670,
+          "priceFormatted": "$670.00",
           "currency": "TWD",
           "period": "yearly"
         },
@@ -57,22 +81,6 @@
           "priceFormatted": "$670.00",
           "currency": "TWD",
           "period": "yearly"
-        },
-        {
-          "name": "加值",
-          "offerName": null,
-          "price": 160,
-          "priceFormatted": "$160.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
-          "name": "高級版每週 100GB",
-          "offerName": null,
-          "price": 120,
-          "priceFormatted": "$120.00",
-          "currency": "TWD",
-          "period": "weekly"
         }
       ],
       "appPrice": {

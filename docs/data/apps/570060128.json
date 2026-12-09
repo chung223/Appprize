@@ -3,7 +3,7 @@
   "name": "多鄰國 - 極速學外語",
   "developer": "Duolingo, Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/7f/c5/d07fc502-f319-cfb1-d29b-25da4aca98ef/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-08T06:23:02.146Z",
+  "fetchedAt": "2026-12-09T04:02:01.399Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -75,16 +75,16 @@
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 329.99,
-          "priceFormatted": "₺329,99",
+          "price": 969.99,
+          "priceFormatted": "₺969,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 969.99,
-          "priceFormatted": "₺969,99",
+          "price": 329.99,
+          "priceFormatted": "₺329,99",
           "currency": "TRY",
           "period": null
         },
@@ -205,6 +205,14 @@
           "period": null
         },
         {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 119.99,
+          "priceFormatted": "$119.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
           "name": "Cart of Gems (3000)",
           "offerName": null,
           "price": 9.99,
@@ -217,14 +225,6 @@
           "offerName": null,
           "price": 12.99,
           "priceFormatted": "$12.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Super Duolingo",
-          "offerName": null,
-          "price": 119.99,
-          "priceFormatted": "$119.99",
           "currency": "USD",
           "period": null
         },

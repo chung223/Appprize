@@ -2,8 +2,8 @@
   "appId": "897446215",
   "name": "Canva: AI設計與創作、照片 編輯、影片 編輯",
   "developer": "Canva Pty Ltd",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/06/63/65066359-d03e-535d-7182-4fbbe1173ba5/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-08T06:24:37.409Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/db/2e/45db2e2e-3ce2-d18e-4f82-17ed120730be/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-09T04:03:36.414Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -223,20 +223,20 @@
           "period": null
         },
         {
-          "name": "Canva Business - Yearly",
-          "offerName": null,
-          "price": 6800,
-          "priceFormatted": "₹ 6,800",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
           "name": "Canva Business - Monthly",
           "offerName": null,
           "price": 650,
           "priceFormatted": "₹ 650",
           "currency": "INR",
           "period": "monthly"
+        },
+        {
+          "name": "Canva Business - Yearly",
+          "offerName": null,
+          "price": 6800,
+          "priceFormatted": "₹ 6,800",
+          "currency": "INR",
+          "period": "yearly"
         }
       ],
       "appPrice": {

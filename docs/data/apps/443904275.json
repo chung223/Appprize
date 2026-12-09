@@ -3,7 +3,7 @@
   "name": "LINE",
   "developer": "LY Corporation",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/3b/e3/133be33d-39ce-9ea3-8bd7-a9d91f608121/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-08T06:23:37.588Z",
+  "fetchedAt": "2026-12-09T04:02:37.944Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -177,12 +177,12 @@
           "period": null
         },
         {
-          "name": "800 LINE Coin",
+          "name": "Monthly Plan",
           "offerName": null,
-          "price": 559.99,
-          "priceFormatted": "₺559,99",
+          "price": 229.99,
+          "priceFormatted": "₺229,99",
           "currency": "TRY",
-          "period": null
+          "period": "monthly"
         }
       ],
       "appPrice": {

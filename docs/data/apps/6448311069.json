@@ -2,8 +2,8 @@
   "appId": "6448311069",
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/ad/87/5fad8738-ef8b-cd59-c099-192bfa2efb67/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-08T06:22:44.032Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e2/15/2de215cf-21fd-d6f9-3283-19a791f17c0f/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-09T04:01:43.035Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -231,18 +231,18 @@
           "period": null
         },
         {
-          "name": "100 Credits",
-          "offerName": null,
-          "price": 405,
-          "priceFormatted": "₹ 405",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "125 Credits",
           "offerName": null,
           "price": 509,
           "priceFormatted": "₹ 509",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "100 Credits",
+          "offerName": null,
+          "price": 405,
+          "priceFormatted": "₹ 405",
           "currency": "INR",
           "period": null
         },
@@ -271,10 +271,10 @@
           "period": null
         },
         {
-          "name": "1250 Credits",
+          "name": "2500 Credits",
           "offerName": null,
-          "price": 5099,
-          "priceFormatted": "₹ 5,099",
+          "price": 9099,
+          "priceFormatted": "₹ 9,099",
           "currency": "INR",
           "period": null
         }

@@ -2,8 +2,8 @@
   "appId": "1158877342",
   "name": "Grammarly: AI Keyboard & Voice",
   "developer": "Superhuman Platform Inc",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/24/5d/fc245df7-89d9-8928-611f-3da33633b136/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-08T06:24:49.956Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/be/7b/44be7b68-ef04-360e-aea2-218a43b6008b/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-09T04:03:50.247Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -57,14 +57,6 @@
           "priceFormatted": "$2,690.00",
           "currency": "TWD",
           "period": "yearly"
-        },
-        {
-          "name": "Monthly Plan Mobile Only",
-          "offerName": null,
-          "price": 810,
-          "priceFormatted": "$810.00",
-          "currency": "TWD",
-          "period": "monthly"
         }
       ],
       "appPrice": {
@@ -205,20 +197,20 @@
           "period": null
         },
         {
-          "name": "Annual Plan Mobile Only",
-          "offerName": null,
-          "price": 83.99,
-          "priceFormatted": "$83.99",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
           "name": "Monthly Plan Mobile Only",
           "offerName": null,
           "price": 17.99,
           "priceFormatted": "$17.99",
           "currency": "USD",
           "period": "monthly"
+        },
+        {
+          "name": "Annual Plan Mobile Only",
+          "offerName": null,
+          "price": 83.99,
+          "priceFormatted": "$83.99",
+          "currency": "USD",
+          "period": "yearly"
         }
       ],
       "appPrice": {
