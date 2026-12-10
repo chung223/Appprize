@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e2/15/2de215cf-21fd-d6f9-3283-19a791f17c0f/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-09T04:01:43.035Z",
+  "fetchedAt": "2026-12-10T08:06:55.445Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -51,18 +51,18 @@
           "period": null
         },
         {
-          "name": "100 Credits",
-          "offerName": null,
-          "price": 135,
-          "priceFormatted": "$135.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "125 Credits",
           "offerName": null,
           "price": 168,
           "priceFormatted": "$168.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "100 Credits",
+          "offerName": null,
+          "price": 135,
+          "priceFormatted": "$135.00",
           "currency": "TWD",
           "period": null
         },

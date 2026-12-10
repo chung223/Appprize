@@ -3,7 +3,7 @@
   "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
   "developer": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/06/ce/d206ce8a-4c65-789b-20f9-f0607ecf4094/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-09T04:03:18.344Z",
+  "fetchedAt": "2026-12-10T08:08:19.328Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -19,20 +19,12 @@
           "period": "monthly"
         },
         {
-          "name": "Lightroom plan 1TB",
+          "name": "加值每月 100GB",
           "offerName": null,
-          "price": 320,
-          "priceFormatted": "$320.00",
+          "price": 240,
+          "priceFormatted": "$240.00",
           "currency": "TWD",
-          "period": null
-        },
-        {
-          "name": "加值",
-          "offerName": null,
-          "price": 160,
-          "priceFormatted": "$160.00",
-          "currency": "TWD",
-          "period": null
+          "period": "monthly"
         },
         {
           "name": "加值每年 100GB",
@@ -43,26 +35,10 @@
           "period": "yearly"
         },
         {
-          "name": "加值每月 0GB",
+          "name": "加值每年 100GB",
           "offerName": null,
-          "price": 70,
-          "priceFormatted": "$70.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
-          "name": "加值每年 0GB",
-          "offerName": null,
-          "price": 400,
-          "priceFormatted": "$400.00",
-          "currency": "TWD",
-          "period": "yearly"
-        },
-        {
-          "name": "加值每年 0GB",
-          "offerName": null,
-          "price": 670,
-          "priceFormatted": "$670.00",
+          "price": 1490,
+          "priceFormatted": "$1,490.00",
           "currency": "TWD",
           "period": "yearly"
         },
@@ -81,6 +57,22 @@
           "priceFormatted": "$670.00",
           "currency": "TWD",
           "period": "yearly"
+        },
+        {
+          "name": "加值",
+          "offerName": null,
+          "price": 160,
+          "priceFormatted": "$160.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "高級版每週 100GB",
+          "offerName": null,
+          "price": 120,
+          "priceFormatted": "$120.00",
+          "currency": "TWD",
+          "period": "weekly"
         }
       ],
       "appPrice": {
@@ -145,14 +137,6 @@
           "period": null
         },
         {
-          "name": "AI Credit Plan",
-          "offerName": null,
-          "price": 249.99,
-          "priceFormatted": "₺249,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "Premium Monthly 40GB",
           "offerName": null,
           "price": 42.99,
@@ -167,6 +151,14 @@
           "priceFormatted": "₺214,99",
           "currency": "TRY",
           "period": "yearly"
+        },
+        {
+          "name": "AI Credit Plan",
+          "offerName": null,
+          "price": 249.99,
+          "priceFormatted": "₺249,99",
+          "currency": "TRY",
+          "period": null
         }
       ],
       "appPrice": {
