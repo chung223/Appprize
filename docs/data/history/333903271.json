@@ -51,7 +51,14 @@
     "grok 50 usage credits#0": "Grok $50 Usage Credits",
     "grok 20 usage credits#0": "Grok $20 Usage Credits",
     "grok 5 usage credits#0": "Grok $5 Usage Credits",
-    "投稿を15 000円でプロモーションする#0": "投稿を15,000円でプロモーションする"
+    "投稿を15 000円でプロモーションする#0": "投稿を15,000円でプロモーションする",
+    "grok 1000 usage credits#0": "Grok $1000 Usage Credits",
+    "grok 800 usage credits#0": "Grok $800 Usage Credits",
+    "grok 500 usage credits#0": "Grok $500 Usage Credits",
+    "grok 650 usage credits#0": "Grok $650 Usage Credits",
+    "grok 300 usage credits#0": "Grok $300 Usage Credits",
+    "grok 150 usage credits#0": "Grok $150 Usage Credits",
+    "grok 200 usage credits#0": "Grok $200 Usage Credits"
   },
   "entries": [
     {
@@ -5560,6 +5567,86 @@
             "goto finance subscription#0": 100,
             "ブーストしたツイートパッケージ#0": 8000,
             "投稿を15 000円でプロモーションする#0": 15000
+          }
+        }
+      }
+    },
+    {
+      "d": "2026-12-11",
+      "c": {
+        "tw": {
+          "app": null,
+          "plans": {
+            "grok 1000 usage credits#0": 45000,
+            "grok 800 usage credits#0": 35000,
+            "grok 500 usage credits#0": 22000,
+            "grok 650 usage credits#0": 28000,
+            "grok 300 usage credits#0": 13000,
+            "grok 150 usage credits#0": 5990,
+            "grok 200 usage credits#0": 8990,
+            "grok 100 usage credits#0": 3990,
+            "grok 50 usage credits#0": 1990,
+            "grok 20 usage credits#0": 890
+          }
+        },
+        "tr": {
+          "app": null,
+          "plans": {
+            "grok 1000 usage credits#0": 79999,
+            "grok 800 usage credits#0": 69999,
+            "grok 500 usage credits#0": 39999.99,
+            "grok 650 usage credits#0": 49999.99,
+            "grok 300 usage credits#0": 24999.99,
+            "grok 150 usage credits#0": 11999.99,
+            "grok 200 usage credits#0": 14999.99,
+            "grok 100 usage credits#0": 7999.99,
+            "grok 50 usage credits#0": 3999.99,
+            "grok 20 usage credits#0": 1499.99
+          }
+        },
+        "in": {
+          "app": null,
+          "plans": {
+            "grok 1000 usage credits#0": 129900,
+            "grok 800 usage credits#0": 99900,
+            "grok 500 usage credits#0": 69900,
+            "grok 650 usage credits#0": 79900,
+            "grok 300 usage credits#0": 39900,
+            "grok 150 usage credits#0": 19900,
+            "grok 200 usage credits#0": 24900,
+            "grok 100 usage credits#0": 12900,
+            "grok 50 usage credits#0": 6900,
+            "grok 20 usage credits#0": 2499
+          }
+        },
+        "us": {
+          "app": null,
+          "plans": {
+            "grok 1000 usage credits#0": 1299.99,
+            "grok 800 usage credits#0": 1099.99,
+            "grok 500 usage credits#0": 649.99,
+            "grok 650 usage credits#0": 839.99,
+            "grok 300 usage credits#0": 389.99,
+            "grok 150 usage credits#0": 194.99,
+            "grok 200 usage credits#0": 259.99,
+            "grok 100 usage credits#0": 129.99,
+            "grok 50 usage credits#0": 64.99,
+            "grok 20 usage credits#0": 25.99
+          }
+        },
+        "jp": {
+          "app": null,
+          "plans": {
+            "grok 1000 usage credits#0": 220000,
+            "grok 800 usage credits#0": 180000,
+            "grok 500 usage credits#0": 110000,
+            "grok 650 usage credits#0": 140000,
+            "grok 300 usage credits#0": 60000,
+            "grok 150 usage credits#0": 30000,
+            "grok 200 usage credits#0": 40000,
+            "grok 100 usage credits#0": 22000,
+            "grok 50 usage credits#0": 11000,
+            "grok 20 usage credits#0": 4000
           }
         }
       }

@@ -3,7 +3,7 @@
   "name": "Headspace: Sleep & Meditation",
   "developer": "Headspace Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/95/30/5895300c-2084-80cc-5a57-d237c9b06ba8/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-10T08:08:50.884Z",
+  "fetchedAt": "2026-12-11T09:39:05.623Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -143,20 +143,20 @@
           "period": "yearly"
         },
         {
-          "name": "Annual Subscription",
-          "offerName": null,
-          "price": 1499,
-          "priceFormatted": "₹ 1,499",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
           "name": "Monthly Subscription",
           "offerName": null,
           "price": 159,
           "priceFormatted": "₹ 159",
           "currency": "INR",
           "period": "monthly"
+        },
+        {
+          "name": "Annual Subscription",
+          "offerName": null,
+          "price": 1499,
+          "priceFormatted": "₹ 1,499",
+          "currency": "INR",
+          "period": "yearly"
         },
         {
           "name": "Headspace",
@@ -283,20 +283,20 @@
           "period": "monthly"
         },
         {
-          "name": "Headspace",
-          "offerName": null,
-          "price": 480,
-          "priceFormatted": "¥480",
-          "currency": "JPY",
-          "period": null
-        },
-        {
           "name": "Annual Subscription",
           "offerName": null,
           "price": 4800,
           "priceFormatted": "¥4,800",
           "currency": "JPY",
           "period": "yearly"
+        },
+        {
+          "name": "Headspace",
+          "offerName": null,
+          "price": 480,
+          "priceFormatted": "¥480",
+          "currency": "JPY",
+          "period": null
         },
         {
           "name": "Headspace Plus",

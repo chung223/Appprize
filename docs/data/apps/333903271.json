@@ -3,7 +3,7 @@
   "name": "X（前身為Twitter）",
   "developer": "X Corp.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/1b/c3/411bc357-e690-6792-3ea4-544f9444e269/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-10T08:08:14.489Z",
+  "fetchedAt": "2026-12-11T09:38:27.467Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -11,82 +11,82 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "X Premium (Monthly)",
+          "name": "Grok $1000 Usage Credits",
           "offerName": null,
-          "price": 255,
-          "priceFormatted": "$255.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium Basic (Monthly)",
-          "offerName": null,
-          "price": 90,
-          "priceFormatted": "$90.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium Plus (Monthly)",
-          "offerName": null,
-          "price": 1490,
-          "priceFormatted": "$1,490.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium (Annual)",
-          "offerName": null,
-          "price": 2500,
-          "priceFormatted": "$2,500.00",
-          "currency": "TWD",
-          "period": "yearly"
-        },
-        {
-          "name": "X Premium Basic (Annual)",
-          "offerName": null,
-          "price": 900,
-          "priceFormatted": "$900.00",
-          "currency": "TWD",
-          "period": "yearly"
-        },
-        {
-          "name": "@elonmusk Subscription",
-          "offerName": null,
-          "price": 120,
-          "priceFormatted": "$120.00",
+          "price": 45000,
+          "priceFormatted": "$45,000.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "X Premium Plus (Annual)",
+          "name": "Grok $800 Usage Credits",
           "offerName": null,
-          "price": 15000,
-          "priceFormatted": "$15,000.00",
-          "currency": "TWD",
-          "period": "yearly"
-        },
-        {
-          "name": "@garyblack00 Subscription",
-          "offerName": null,
-          "price": 190,
-          "priceFormatted": "$190.00",
+          "price": 35000,
+          "priceFormatted": "$35,000.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "@proudfox7788 Subscription",
+          "name": "Grok $500 Usage Credits",
           "offerName": null,
-          "price": 150,
-          "priceFormatted": "$150.00",
+          "price": 22000,
+          "priceFormatted": "$22,000.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "@SawyerMerritt Subscription",
+          "name": "Grok $650 Usage Credits",
           "offerName": null,
-          "price": 120,
-          "priceFormatted": "$120.00",
+          "price": 28000,
+          "priceFormatted": "$28,000.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Grok $300 Usage Credits",
+          "offerName": null,
+          "price": 13000,
+          "priceFormatted": "$13,000.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Grok $150 Usage Credits",
+          "offerName": null,
+          "price": 5990,
+          "priceFormatted": "$5,990.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Grok $200 Usage Credits",
+          "offerName": null,
+          "price": 8990,
+          "priceFormatted": "$8,990.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Grok $100 Usage Credits",
+          "offerName": null,
+          "price": 3990,
+          "priceFormatted": "$3,990.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Grok $50 Usage Credits",
+          "offerName": null,
+          "price": 1990,
+          "priceFormatted": "$1,990.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Grok $20 Usage Credits",
+          "offerName": null,
+          "price": 890,
+          "priceFormatted": "$890.00",
           "currency": "TWD",
           "period": null
         }
@@ -105,84 +105,84 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "X Premium (Monthly)",
+          "name": "Grok $1000 Usage Credits",
           "offerName": null,
-          "price": 199.99,
-          "priceFormatted": "₺199,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium Basic (Monthly)",
-          "offerName": null,
-          "price": 79.99,
-          "priceFormatted": "₺79,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
-          "name": "@ProfDemirtas Subscription",
-          "offerName": null,
-          "price": 699.99,
-          "priceFormatted": "₺699,99",
+          "price": 79999,
+          "priceFormatted": "₺79.999,00",
           "currency": "TRY",
           "period": null
         },
         {
-          "name": "X Premium (Annual)",
+          "name": "Grok $800 Usage Credits",
           "offerName": null,
-          "price": 1979.99,
-          "priceFormatted": "₺1.979,99",
-          "currency": "TRY",
-          "period": "yearly"
-        },
-        {
-          "name": "Promote Post",
-          "offerName": null,
-          "price": 599.99,
-          "priceFormatted": "₺599,99",
+          "price": 69999,
+          "priceFormatted": "₺69.999,00",
           "currency": "TRY",
           "period": null
         },
         {
-          "name": "X Premium Plus (Monthly)",
+          "name": "Grok $500 Usage Credits",
           "offerName": null,
-          "price": 2149.99,
-          "priceFormatted": "₺2.149,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
-          "name": "@hoccabazzzz Subscription",
-          "offerName": null,
-          "price": 349.99,
-          "priceFormatted": "₺349,99",
+          "price": 39999.99,
+          "priceFormatted": "₺39.999,99",
           "currency": "TRY",
           "period": null
         },
         {
-          "name": "@TuncSatiroglu Subscription",
+          "name": "Grok $650 Usage Credits",
           "offerName": null,
-          "price": 129.99,
-          "priceFormatted": "₺129,99",
+          "price": 49999.99,
+          "priceFormatted": "₺49.999,99",
           "currency": "TRY",
           "period": null
         },
         {
-          "name": "Promote Post for $25",
+          "name": "Grok $300 Usage Credits",
+          "offerName": null,
+          "price": 24999.99,
+          "priceFormatted": "₺24.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Grok $150 Usage Credits",
+          "offerName": null,
+          "price": 11999.99,
+          "priceFormatted": "₺11.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Grok $200 Usage Credits",
+          "offerName": null,
+          "price": 14999.99,
+          "priceFormatted": "₺14.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Grok $100 Usage Credits",
+          "offerName": null,
+          "price": 7999.99,
+          "priceFormatted": "₺7.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Grok $50 Usage Credits",
+          "offerName": null,
+          "price": 3999.99,
+          "priceFormatted": "₺3.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Grok $20 Usage Credits",
           "offerName": null,
           "price": 1499.99,
           "priceFormatted": "₺1.499,99",
           "currency": "TRY",
           "period": null
-        },
-        {
-          "name": "X Premium Basic (Annual)",
-          "offerName": null,
-          "price": 779.99,
-          "priceFormatted": "₺779,99",
-          "currency": "TRY",
-          "period": "yearly"
         }
       ],
       "appPrice": {
@@ -199,82 +199,82 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "X Premium (Monthly)",
+          "name": "Grok $1000 Usage Credits",
           "offerName": null,
-          "price": 470,
-          "priceFormatted": "₹ 470",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium Basic (Monthly)",
-          "offerName": null,
-          "price": 170,
-          "priceFormatted": "₹ 170",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium (Annual)",
-          "offerName": null,
-          "price": 4700,
-          "priceFormatted": "₹ 4,700",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
-          "name": "Promote Post",
-          "offerName": null,
-          "price": 999,
-          "priceFormatted": "₹ 999",
+          "price": 129900,
+          "priceFormatted": "₹ 129,900",
           "currency": "INR",
           "period": null
         },
         {
-          "name": "X Premium Plus (Monthly)",
+          "name": "Grok $800 Usage Credits",
           "offerName": null,
-          "price": 4999,
-          "priceFormatted": "₹ 4,999",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium Basic (Annual)",
-          "offerName": null,
-          "price": 1700,
-          "priceFormatted": "₹ 1,700",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
-          "name": "@nishkumar1977 Subscription",
-          "offerName": null,
-          "price": 799,
-          "priceFormatted": "₹ 799",
+          "price": 99900,
+          "priceFormatted": "₹ 99,900",
           "currency": "INR",
           "period": null
         },
         {
-          "name": "Promote Post for $25",
+          "name": "Grok $500 Usage Credits",
+          "offerName": null,
+          "price": 69900,
+          "priceFormatted": "₹ 69,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Grok $650 Usage Credits",
+          "offerName": null,
+          "price": 79900,
+          "priceFormatted": "₹ 79,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Grok $300 Usage Credits",
+          "offerName": null,
+          "price": 39900,
+          "priceFormatted": "₹ 39,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Grok $150 Usage Credits",
+          "offerName": null,
+          "price": 19900,
+          "priceFormatted": "₹ 19,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Grok $200 Usage Credits",
+          "offerName": null,
+          "price": 24900,
+          "priceFormatted": "₹ 24,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Grok $100 Usage Credits",
+          "offerName": null,
+          "price": 12900,
+          "priceFormatted": "₹ 12,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Grok $50 Usage Credits",
+          "offerName": null,
+          "price": 6900,
+          "priceFormatted": "₹ 6,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Grok $20 Usage Credits",
           "offerName": null,
           "price": 2499,
           "priceFormatted": "₹ 2,499",
-          "currency": "INR",
-          "period": null
-        },
-        {
-          "name": "@Anirbban Subscription",
-          "offerName": null,
-          "price": 199,
-          "priceFormatted": "₹ 199",
-          "currency": "INR",
-          "period": null
-        },
-        {
-          "name": "@elonmusk Subscription",
-          "offerName": null,
-          "price": 399,
-          "priceFormatted": "₹ 399",
           "currency": "INR",
           "period": null
         }
@@ -293,84 +293,84 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "X Premium (Monthly)",
+          "name": "Grok $1000 Usage Credits",
           "offerName": null,
-          "price": 11,
-          "priceFormatted": "$11.00",
-          "currency": "USD",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium Basic (Monthly)",
-          "offerName": null,
-          "price": 4,
-          "priceFormatted": "$4.00",
-          "currency": "USD",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium Plus (Monthly)",
-          "offerName": null,
-          "price": 50,
-          "priceFormatted": "$50.00",
-          "currency": "USD",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium (Annual)",
-          "offerName": null,
-          "price": 114.99,
-          "priceFormatted": "$114.99",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
-          "name": "@elonmusk Subscription",
-          "offerName": null,
-          "price": 4,
-          "priceFormatted": "$4.00",
+          "price": 1299.99,
+          "priceFormatted": "$1,299.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Promote Post for $25",
+          "name": "Grok $800 Usage Credits",
           "offerName": null,
-          "price": 25,
-          "priceFormatted": "$25.00",
+          "price": 1099.99,
+          "priceFormatted": "$1,099.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "@FatKidDeals Subscription",
+          "name": "Grok $500 Usage Credits",
           "offerName": null,
-          "price": 1,
-          "priceFormatted": "$1.00",
+          "price": 649.99,
+          "priceFormatted": "$649.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "X Premium Basic (Annual)",
+          "name": "Grok $650 Usage Credits",
           "offerName": null,
-          "price": 42,
-          "priceFormatted": "$42.00",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
-          "name": "Promote Post for $50",
-          "offerName": null,
-          "price": 50,
-          "priceFormatted": "$50.00",
+          "price": 839.99,
+          "priceFormatted": "$839.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "X Premium Plus (Annual)",
+          "name": "Grok $300 Usage Credits",
           "offerName": null,
-          "price": 490,
-          "priceFormatted": "$490.00",
+          "price": 389.99,
+          "priceFormatted": "$389.99",
           "currency": "USD",
-          "period": "yearly"
+          "period": null
+        },
+        {
+          "name": "Grok $150 Usage Credits",
+          "offerName": null,
+          "price": 194.99,
+          "priceFormatted": "$194.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Grok $200 Usage Credits",
+          "offerName": null,
+          "price": 259.99,
+          "priceFormatted": "$259.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Grok $100 Usage Credits",
+          "offerName": null,
+          "price": 129.99,
+          "priceFormatted": "$129.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Grok $50 Usage Credits",
+          "offerName": null,
+          "price": 64.99,
+          "priceFormatted": "$64.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Grok $20 Usage Credits",
+          "offerName": null,
+          "price": 25.99,
+          "priceFormatted": "$25.99",
+          "currency": "USD",
+          "period": null
         }
       ],
       "appPrice": {
@@ -387,82 +387,82 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "X Premium (Monthly)",
+          "name": "Grok $1000 Usage Credits",
           "offerName": null,
-          "price": 1270,
-          "priceFormatted": "¥1,270",
-          "currency": "JPY",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium Basic (Monthly)",
-          "offerName": null,
-          "price": 450,
-          "priceFormatted": "¥450",
-          "currency": "JPY",
-          "period": "monthly"
-        },
-        {
-          "name": "X Premium (Annual)",
-          "offerName": null,
-          "price": 12700,
-          "priceFormatted": "¥12,700",
-          "currency": "JPY",
-          "period": "yearly"
-        },
-        {
-          "name": "X Premium Plus (Monthly)",
-          "offerName": null,
-          "price": 8000,
-          "priceFormatted": "¥8,000",
-          "currency": "JPY",
-          "period": "monthly"
-        },
-        {
-          "name": "投稿を1,500円でプロモーションする",
-          "offerName": null,
-          "price": 1500,
-          "priceFormatted": "¥1,500",
+          "price": 220000,
+          "priceFormatted": "¥220,000",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "投稿を3,500円でプロモーションする",
+          "name": "Grok $800 Usage Credits",
+          "offerName": null,
+          "price": 180000,
+          "priceFormatted": "¥180,000",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Grok $500 Usage Credits",
+          "offerName": null,
+          "price": 110000,
+          "priceFormatted": "¥110,000",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Grok $650 Usage Credits",
+          "offerName": null,
+          "price": 140000,
+          "priceFormatted": "¥140,000",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Grok $300 Usage Credits",
+          "offerName": null,
+          "price": 60000,
+          "priceFormatted": "¥60,000",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Grok $150 Usage Credits",
+          "offerName": null,
+          "price": 30000,
+          "priceFormatted": "¥30,000",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Grok $200 Usage Credits",
+          "offerName": null,
+          "price": 40000,
+          "priceFormatted": "¥40,000",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Grok $100 Usage Credits",
+          "offerName": null,
+          "price": 22000,
+          "priceFormatted": "¥22,000",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Grok $50 Usage Credits",
+          "offerName": null,
+          "price": 11000,
+          "priceFormatted": "¥11,000",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Grok $20 Usage Credits",
           "offerName": null,
           "price": 4000,
           "priceFormatted": "¥4,000",
-          "currency": "JPY",
-          "period": null
-        },
-        {
-          "name": "X Premium Basic (Annual)",
-          "offerName": null,
-          "price": 4500,
-          "priceFormatted": "¥4,500",
-          "currency": "JPY",
-          "period": "yearly"
-        },
-        {
-          "name": "@goto_finance Subscription",
-          "offerName": null,
-          "price": 100,
-          "priceFormatted": "¥100",
-          "currency": "JPY",
-          "period": null
-        },
-        {
-          "name": "ブーストしたツイートパッケージ",
-          "offerName": null,
-          "price": 8000,
-          "priceFormatted": "¥8,000",
-          "currency": "JPY",
-          "period": null
-        },
-        {
-          "name": "投稿を15,000円でプロモーションする",
-          "offerName": null,
-          "price": 15000,
-          "priceFormatted": "¥15,000",
           "currency": "JPY",
           "period": null
         }

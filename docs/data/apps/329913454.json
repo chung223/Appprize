@@ -3,7 +3,7 @@
   "name": "Crunchyroll",
   "developer": "Crunchyroll, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8a/a9/5d8aa9ab-42b9-740f-dcc2-bf02fd4fbb4b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-10T08:08:25.623Z",
+  "fetchedAt": "2026-12-11T09:38:38.858Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -11,20 +11,20 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Mega Fan [Monthly]",
-          "offerName": null,
-          "price": 135,
-          "priceFormatted": "$135.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
           "name": "Fan",
           "offerName": null,
           "price": 120,
           "priceFormatted": "$120.00",
           "currency": "TWD",
           "period": null
+        },
+        {
+          "name": "Mega Fan [Monthly]",
+          "offerName": null,
+          "price": 135,
+          "priceFormatted": "$135.00",
+          "currency": "TWD",
+          "period": "monthly"
         },
         {
           "name": "Mega Fan [Annual]",

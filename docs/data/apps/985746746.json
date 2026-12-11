@@ -2,8 +2,8 @@
   "appId": "985746746",
   "name": "Discord - 聊天、玩遊戲、消磨時間",
   "developer": "Discord Inc.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/e9/b0/cde9b026-c818-0d09-3073-54568a80331a/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-10T08:08:10.148Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/14/99/6b1499db-4c4b-519a-efe6-333e06c99506/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-11T09:38:22.538Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,20 +67,20 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro Yearly",
-          "offerName": null,
-          "price": 3090,
-          "priceFormatted": "$3,090.00",
-          "currency": "TWD",
-          "period": "yearly"
-        },
-        {
           "name": "1 Server Boost Monthly",
           "offerName": null,
           "price": 150,
           "priceFormatted": "$150.00",
           "currency": "TWD",
           "period": "monthly"
+        },
+        {
+          "name": "Nitro Yearly",
+          "offerName": null,
+          "price": 3090,
+          "priceFormatted": "$3,090.00",
+          "currency": "TWD",
+          "period": "yearly"
         },
         {
           "name": "Nitro + 5 Boosts (Monthly)",
