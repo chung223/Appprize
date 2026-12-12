@@ -1,6 +1,114 @@
 {
   "events": [
     {
+      "cc": "tr",
+      "kind": "new-plan",
+      "name": "2500 Credits",
+      "old": null,
+      "new": 5499,
+      "currency": "TRY",
+      "pct": null,
+      "appId": "6448311069",
+      "appName": "ChatGPT",
+      "date": "2026-12-12"
+    },
+    {
+      "cc": "tr",
+      "kind": "removed-plan",
+      "name": "1250 Credits",
+      "old": 3099,
+      "new": null,
+      "currency": "TRY",
+      "pct": null,
+      "appId": "6448311069",
+      "appName": "ChatGPT",
+      "date": "2026-12-12"
+    },
+    {
+      "cc": "in",
+      "kind": "new-plan",
+      "name": "1250 Credits",
+      "old": null,
+      "new": 5099,
+      "currency": "INR",
+      "pct": null,
+      "appId": "6448311069",
+      "appName": "ChatGPT",
+      "date": "2026-12-12"
+    },
+    {
+      "cc": "in",
+      "kind": "removed-plan",
+      "name": "ChatGPT Pro 500",
+      "old": 52900,
+      "new": null,
+      "currency": "INR",
+      "pct": null,
+      "appId": "6448311069",
+      "appName": "ChatGPT",
+      "date": "2026-12-12"
+    },
+    {
+      "cc": "tw",
+      "kind": "plan",
+      "name": "Annual Subscription",
+      "old": 2790,
+      "new": 2290,
+      "currency": "TWD",
+      "pct": -0.17921146953405018,
+      "appId": "493145008",
+      "appName": "Headspace: Sleep & Meditation",
+      "date": "2026-12-12"
+    },
+    {
+      "cc": "tw",
+      "kind": "new-plan",
+      "name": "Annual Subscription",
+      "old": null,
+      "new": 2790,
+      "currency": "TWD",
+      "pct": null,
+      "appId": "493145008",
+      "appName": "Headspace: Sleep & Meditation",
+      "date": "2026-12-12"
+    },
+    {
+      "cc": "in",
+      "kind": "new-plan",
+      "name": "RainViewer Premium: 3-Month",
+      "old": null,
+      "new": 375,
+      "currency": "INR",
+      "pct": null,
+      "appId": "980123924",
+      "appName": "Rain Radar Live RainViewer",
+      "date": "2026-12-12"
+    },
+    {
+      "cc": "jp",
+      "kind": "plan",
+      "name": "Rain Viewer Premium: Yearly",
+      "old": 1500,
+      "new": 1610,
+      "currency": "JPY",
+      "pct": 0.07333333333333333,
+      "appId": "980123924",
+      "appName": "Rain Radar Live RainViewer",
+      "date": "2026-12-12"
+    },
+    {
+      "cc": "jp",
+      "kind": "removed-plan",
+      "name": "Rain Viewer Premium: Yearly",
+      "old": 1610,
+      "new": null,
+      "currency": "JPY",
+      "pct": null,
+      "appId": "980123924",
+      "appName": "Rain Radar Live RainViewer",
+      "date": "2026-12-12"
+    },
+    {
       "cc": "tw",
       "kind": "new-plan",
       "name": "YESHIVA IVRA KADISHA",
@@ -3491,115 +3599,7 @@
       "appId": "686449807",
       "appName": "Telegram Messenger",
       "date": "2026-12-09"
-    },
-    {
-      "cc": "us",
-      "kind": "new-plan",
-      "name": "Telegram Premium Annual",
-      "old": null,
-      "new": 35.99,
-      "currency": "USD",
-      "pct": null,
-      "appId": "686449807",
-      "appName": "Telegram Messenger",
-      "date": "2026-12-09"
-    },
-    {
-      "cc": "us",
-      "kind": "removed-plan",
-      "name": "1x Telegram Premium (Three Days)",
-      "old": 0.29,
-      "new": null,
-      "currency": "USD",
-      "pct": null,
-      "appId": "686449807",
-      "appName": "Telegram Messenger",
-      "date": "2026-12-09"
-    },
-    {
-      "cc": "us",
-      "kind": "removed-plan",
-      "name": "35000 Telegram Stars",
-      "old": 709,
-      "new": null,
-      "currency": "USD",
-      "pct": null,
-      "appId": "686449807",
-      "appName": "Telegram Messenger",
-      "date": "2026-12-09"
-    },
-    {
-      "cc": "us",
-      "kind": "removed-plan",
-      "name": "25000 Telegram Stars",
-      "old": 509,
-      "new": null,
-      "currency": "USD",
-      "pct": null,
-      "appId": "686449807",
-      "appName": "Telegram Messenger",
-      "date": "2026-12-09"
-    },
-    {
-      "cc": "us",
-      "kind": "removed-plan",
-      "name": "5000 Telegram Stars",
-      "old": 99,
-      "new": null,
-      "currency": "USD",
-      "pct": null,
-      "appId": "686449807",
-      "appName": "Telegram Messenger",
-      "date": "2026-12-09"
-    },
-    {
-      "cc": "us",
-      "kind": "removed-plan",
-      "name": "10000 Telegram Stars",
-      "old": 199,
-      "new": null,
-      "currency": "USD",
-      "pct": null,
-      "appId": "686449807",
-      "appName": "Telegram Messenger",
-      "date": "2026-12-09"
-    },
-    {
-      "cc": "tw",
-      "kind": "new-plan",
-      "name": "Nitro + 3 Boosts (Monthly)",
-      "old": null,
-      "new": 620,
-      "currency": "TWD",
-      "pct": null,
-      "appId": "985746746",
-      "appName": "Discord - 聊天、玩遊戲、消磨時間",
-      "date": "2026-12-09"
-    },
-    {
-      "cc": "tw",
-      "kind": "removed-plan",
-      "name": "Nitro + 5 Boosts (Monthly)",
-      "old": 840,
-      "new": null,
-      "currency": "TWD",
-      "pct": null,
-      "appId": "985746746",
-      "appName": "Discord - 聊天、玩遊戲、消磨時間",
-      "date": "2026-12-09"
-    },
-    {
-      "cc": "us",
-      "kind": "new-plan",
-      "name": "Nitro Basic Monthly",
-      "old": null,
-      "new": 2.99,
-      "currency": "USD",
-      "pct": null,
-      "appId": "985746746",
-      "appName": "Discord - 聊天、玩遊戲、消磨時間",
-      "date": "2026-12-09"
     }
   ],
-  "updatedAt": "2026-12-11T09:39:29.533Z"
+  "updatedAt": "2026-12-12T10:03:56.737Z"
 }

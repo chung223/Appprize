@@ -3,7 +3,7 @@
   "name": "Telegram Messenger",
   "developer": "Telegram FZ-LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/11/f0/3011f033-d2d3-1dab-47a5-c39ac4228207/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-11T09:38:17.674Z",
+  "fetchedAt": "2026-12-12T10:02:56.589Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -11,20 +11,20 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "1x Telegram Premium (One Week)",
-          "offerName": null,
-          "price": 30,
-          "priceFormatted": "$30.00",
-          "currency": "TWD",
-          "period": "weekly"
-        },
-        {
           "name": "Telegram Premium",
           "offerName": null,
           "price": 160,
           "priceFormatted": "$160.00",
           "currency": "TWD",
           "period": null
+        },
+        {
+          "name": "1x Telegram Premium (One Week)",
+          "offerName": null,
+          "price": 30,
+          "priceFormatted": "$30.00",
+          "currency": "TWD",
+          "period": "weekly"
         },
         {
           "name": "100 Telegram Stars",
@@ -67,20 +67,20 @@
           "period": null
         },
         {
-          "name": "750 Telegram Stars",
-          "offerName": null,
-          "price": 530,
-          "priceFormatted": "$530.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "1x Premium (3 Months)",
           "offerName": null,
           "price": 490,
           "priceFormatted": "$490.00",
           "currency": "TWD",
           "period": "monthly"
+        },
+        {
+          "name": "750 Telegram Stars",
+          "offerName": null,
+          "price": 530,
+          "priceFormatted": "$530.00",
+          "currency": "TWD",
+          "period": null
         },
         {
           "name": "150 Telegram Stars",
@@ -153,20 +153,20 @@
           "period": null
         },
         {
-          "name": "1x Telegram Premium (One Week)",
-          "offerName": null,
-          "price": 69.99,
-          "priceFormatted": "₺69,99",
-          "currency": "TRY",
-          "period": "weekly"
-        },
-        {
           "name": "350 Telegram Stars",
           "offerName": null,
           "price": 349,
           "priceFormatted": "₺349,00",
           "currency": "TRY",
           "period": null
+        },
+        {
+          "name": "1x Telegram Premium (One Week)",
+          "offerName": null,
+          "price": 69.99,
+          "priceFormatted": "₺69,99",
+          "currency": "TRY",
+          "period": "weekly"
         },
         {
           "name": "750 Telegram Stars",
@@ -333,20 +333,20 @@
           "period": null
         },
         {
-          "name": "1x Telegram Premium (One Week)",
-          "offerName": null,
-          "price": 1.19,
-          "priceFormatted": "$1.19",
-          "currency": "USD",
-          "period": "weekly"
-        },
-        {
           "name": "750 Telegram Stars",
           "offerName": null,
           "price": 14.99,
           "priceFormatted": "$14.99",
           "currency": "USD",
           "period": null
+        },
+        {
+          "name": "1x Telegram Premium (One Week)",
+          "offerName": null,
+          "price": 1.19,
+          "priceFormatted": "$1.19",
+          "currency": "USD",
+          "period": "weekly"
         },
         {
           "name": "2500 Telegram Stars",

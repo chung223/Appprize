@@ -3,7 +3,7 @@
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/0e/64/be0e6477-c73a-7193-a59a-169a2b5c0589/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-11T09:37:28.198Z",
+  "fetchedAt": "2026-12-12T10:02:14.005Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -51,18 +51,18 @@
           "period": null
         },
         {
-          "name": "Usage Credits (100)",
-          "offerName": null,
-          "price": 2990,
-          "priceFormatted": "$2,990.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Usage Credits (50)",
           "offerName": null,
           "price": 1490,
           "priceFormatted": "$1,490.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Usage Credits (100)",
+          "offerName": null,
+          "price": 2990,
+          "priceFormatted": "$2,990.00",
           "currency": "TWD",
           "period": null
         },
@@ -317,20 +317,20 @@
           "period": "monthly"
         },
         {
-          "name": "Claude Pro - Annual",
-          "offerName": null,
-          "price": 214.99,
-          "priceFormatted": "$214.99",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
           "name": "20 Credits",
           "offerName": null,
           "price": 20,
           "priceFormatted": "$20.00",
           "currency": "USD",
           "period": null
+        },
+        {
+          "name": "Claude Pro - Annual",
+          "offerName": null,
+          "price": 214.99,
+          "priceFormatted": "$214.99",
+          "currency": "USD",
+          "period": "yearly"
         },
         {
           "name": "Usage Credits (20)",

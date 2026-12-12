@@ -2,8 +2,8 @@
   "appId": "329913454",
   "name": "Crunchyroll",
   "developer": "Crunchyroll, LLC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8a/a9/5d8aa9ab-42b9-740f-dcc2-bf02fd4fbb4b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-11T09:38:38.858Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/da/fd/a1dafd0d-223e-5379-77a3-f8ff9cd71125/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-12T10:03:14.973Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -338,7 +338,8 @@
       "currency": "JPY",
       "unavailable": true,
       "inApps": [],
-      "error": null
+      "error": null,
+      "stale": true
     }
   }
 }

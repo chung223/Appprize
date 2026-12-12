@@ -1,173 +1,173 @@
 {
-  "updatedAt": "2026-12-11T09:39:29.501Z",
+  "updatedAt": "2026-12-12T10:03:56.689Z",
   "apps": [
     {
       "appId": "6448311069",
       "name": "ChatGPT",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/fe/82/9afe82db-b957-bf9f-0276-94b09d81fc83/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:05.390Z"
+      "fetchedAt": "2026-12-12T10:01:53.844Z"
     },
     {
       "appId": "544007664",
       "name": "YouTube",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/84/34/4284345b-bf06-5de0-3a78-7be137bc4a8a/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:11.382Z"
+      "fetchedAt": "2026-12-12T10:01:59.453Z"
     },
     {
       "appId": "324684580",
       "name": "Spotify - 音樂和 Podcast",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0c/1f/7d/0c1f7dac-a720-24f7-d725-f6e0ac11a78e/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:17.910Z"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/31/5a/05315af8-03be-c4fe-dc90-1b3378e81907/Placeholder.mill/1200x630wa.jpg",
+      "fetchedAt": "2026-12-12T10:02:05.149Z"
     },
     {
       "appId": "570060128",
       "name": "多鄰國 - 極速學外語",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/e6/1a/56e61afe-0b13-d69b-40ce-923490b11db2/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:22.688Z"
+      "fetchedAt": "2026-12-12T10:02:09.210Z"
     },
     {
       "appId": "6473753684",
       "name": "Claude by Anthropic",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/0e/64/be0e6477-c73a-7193-a59a-169a2b5c0589/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:28.198Z"
+      "fetchedAt": "2026-12-12T10:02:14.005Z"
     },
     {
       "appId": "363590051",
       "name": "Netflix",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/05/7b/f0057baa-db78-42f0-7fe8-94c378b8b484/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:33.489Z"
+      "fetchedAt": "2026-12-12T10:02:18.389Z"
     },
     {
       "appId": "479516143",
       "name": "Minecraft",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/10/20/3f/10203fa2-ed92-9ed2-fd66-ed7acf986cc8/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:39.334Z"
+      "fetchedAt": "2026-12-12T10:02:23.664Z"
     },
     {
       "appId": "6796534411",
       "name": "Mergic",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/6f/af/076fafce-6b10-25c1-ef2a-23338e2ba551/AppIcon.png/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:45.469Z"
+      "fetchedAt": "2026-12-12T10:02:27.318Z"
     },
     {
       "appId": "1442620678",
       "name": "Surge 6",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/94/27/bd94279e-c277-3dd5-75b2-341c2c0adfcb/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:49.019Z"
+      "fetchedAt": "2026-12-12T10:02:30.519Z"
     },
     {
       "appId": "6796562729",
       "name": "DeepSRT PRO",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/6e/3e/226e3e0e-0ce6-7b2d-238e-47220627fc94/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:53.184Z"
+      "fetchedAt": "2026-12-12T10:02:34.364Z"
     },
     {
       "appId": "443904275",
       "name": "LINE",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/3b/e3/133be33d-39ce-9ea3-8bd7-a9d91f608121/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:37:57.439Z"
+      "fetchedAt": "2026-12-12T10:02:37.726Z"
     },
     {
       "appId": "1312014438",
       "name": "JSBox - Learn to Code",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/b2/37/f4/b237f411-41fd-44a9-1511-b57b4c22dc4d/AppIcon-0-1x_U007emarketing-0-6-0-85-220.png/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:02.439Z"
+      "fetchedAt": "2026-12-12T10:02:42.338Z"
     },
     {
       "appId": "1108187390",
       "name": "Apple Music",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/67/9a/fb679a0e-0a7d-46e2-9090-d9d990e49011/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:06.249Z"
+      "fetchedAt": "2026-12-12T10:02:45.957Z"
     },
     {
       "appId": "547702041",
       "name": "Tinder - 配對、交友、聊天",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/dc/13/d5dc13d2-fc08-f6f9-0589-493b8b3a73fb/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:12.061Z"
+      "fetchedAt": "2026-12-12T10:02:51.471Z"
     },
     {
       "appId": "686449807",
       "name": "Telegram Messenger",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/11/f0/3011f033-d2d3-1dab-47a5-c39ac4228207/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:17.674Z"
+      "fetchedAt": "2026-12-12T10:02:56.589Z"
     },
     {
       "appId": "985746746",
       "name": "Discord - 聊天、玩遊戲、消磨時間",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/14/99/6b1499db-4c4b-519a-efe6-333e06c99506/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:22.538Z"
+      "fetchedAt": "2026-12-12T10:03:00.683Z"
     },
     {
       "appId": "333903271",
       "name": "X（前身為Twitter）",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/1b/c3/411bc357-e690-6792-3ea4-544f9444e269/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:27.467Z"
+      "fetchedAt": "2026-12-12T10:03:04.877Z"
     },
     {
       "appId": "878783582",
       "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/06/ce/d206ce8a-4c65-789b-20f9-f0607ecf4094/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:32.116Z"
+      "fetchedAt": "2026-12-12T10:03:08.863Z"
     },
     {
       "appId": "329913454",
       "name": "Crunchyroll",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8a/a9/5d8aa9ab-42b9-740f-dcc2-bf02fd4fbb4b/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:38.858Z"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/da/fd/a1dafd0d-223e-5379-77a3-f8ff9cd71125/Placeholder.mill/1200x630wa.jpg",
+      "fetchedAt": "2026-12-12T10:03:14.973Z"
     },
     {
       "appId": "1136220934",
       "name": "Infuse",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/0d/62/310d62f1-909b-269a-77f3-687ada3c7d6e/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:44.614Z"
+      "fetchedAt": "2026-12-12T10:03:19.342Z"
     },
     {
       "appId": "897446215",
       "name": "Canva: AI設計與創作、照片 編輯、影片 編輯",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/db/2e/45db2e2e-3ce2-d18e-4f82-17ed120730be/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:49.156Z"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/b4/02/06b40299-992c-6f11-6486-3ee278fe90d0/Placeholder.mill/1200x630wa.jpg",
+      "fetchedAt": "2026-12-12T10:03:22.466Z"
     },
     {
       "appId": "447188370",
       "name": "Snapchat：與好友聊天",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/35/4b/79354b4b-e59a-7c73-9e9d-79def7c3289f/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:38:54.341Z"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/bd/a4/33bda426-c27e-3da0-b837-22e18c277b56/Placeholder.mill/1200x630wa.jpg",
+      "fetchedAt": "2026-12-12T10:03:27.018Z"
     },
     {
       "appId": "1158877342",
       "name": "Grammarly: AI Keyboard & Voice",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/39/1a/34391afe-d25e-3206-4515-e1da6ed14ae2/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:39:00.303Z"
+      "fetchedAt": "2026-12-12T10:03:31.928Z"
     },
     {
       "appId": "493145008",
       "name": "Headspace: Sleep & Meditation",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/95/30/5895300c-2084-80cc-5a57-d237c9b06ba8/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:39:05.623Z"
+      "fetchedAt": "2026-12-12T10:03:36.148Z"
     },
     {
       "appId": "1422471180",
       "name": "Dazz相機 - 復古拍照軟體和影片後製",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/2a/b1/d62ab153-6505-c0de-a283-7f5b0d7944aa/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:39:10.682Z"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/21/84/8c2184b7-1b1d-94e1-d9f5-67092498843f/Placeholder.mill/1200x630wa.jpg",
+      "fetchedAt": "2026-12-12T10:03:40.722Z"
     },
     {
       "appId": "1358823008",
       "name": "Flighty – Live Flight Tracker",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/07/c5/6607c5be-eac3-9a8c-b97c-d176d2de6652/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:39:15.280Z"
+      "fetchedAt": "2026-12-12T10:03:44.250Z"
     },
     {
       "appId": "505367096",
       "name": "世界迷霧",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6d/12/7a/6d127a86-759a-e504-2926-57814b942a65/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:39:20.245Z"
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/f6/5b/b4f65bab-f018-996a-1b8e-802211cdb8c1/Placeholder.mill/1200x630wa.jpg",
+      "fetchedAt": "2026-12-12T10:03:48.582Z"
     },
     {
       "appId": "980123924",
       "name": "Rain Radar Live RainViewer",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b5/f7/b0/b5f7b069-4638-0636-761f-80182470ce45/Placeholder.mill/1200x630wa.jpg",
-      "fetchedAt": "2026-12-11T09:39:25.051Z"
+      "fetchedAt": "2026-12-12T10:03:52.662Z"
     }
   ]
 }

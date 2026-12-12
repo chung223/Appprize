@@ -3,7 +3,7 @@
   "name": "Discord - 聊天、玩遊戲、消磨時間",
   "developer": "Discord Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/14/99/6b1499db-4c4b-519a-efe6-333e06c99506/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-11T09:38:22.538Z",
+  "fetchedAt": "2026-12-12T10:03:00.683Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -59,14 +59,6 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro + 2 Boosts (Monthly)",
-          "offerName": null,
-          "price": 520,
-          "priceFormatted": "$520.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
           "name": "1 Server Boost Monthly",
           "offerName": null,
           "price": 150,
@@ -81,6 +73,14 @@
           "priceFormatted": "$3,090.00",
           "currency": "TWD",
           "period": "yearly"
+        },
+        {
+          "name": "Nitro + 2 Boosts (Monthly)",
+          "offerName": null,
+          "price": 520,
+          "priceFormatted": "$520.00",
+          "currency": "TWD",
+          "period": "monthly"
         },
         {
           "name": "Nitro + 5 Boosts (Monthly)",

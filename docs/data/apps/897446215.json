@@ -2,8 +2,8 @@
   "appId": "897446215",
   "name": "Canva: AI設計與創作、照片 編輯、影片 編輯",
   "developer": "Canva Pty Ltd",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/db/2e/45db2e2e-3ce2-d18e-4f82-17ed120730be/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-11T09:38:49.156Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/b4/02/06b40299-992c-6f11-6486-3ee278fe90d0/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-12T10:03:22.466Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -51,20 +51,20 @@
           "period": "yearly"
         },
         {
-          "name": "Canva Credit",
-          "offerName": null,
-          "price": 60,
-          "priceFormatted": "$60.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Canva Pro - 年約方案",
           "offerName": null,
           "price": 3600,
           "priceFormatted": "$3,600.00",
           "currency": "TWD",
           "period": "yearly"
+        },
+        {
+          "name": "Canva Credit",
+          "offerName": null,
+          "price": 60,
+          "priceFormatted": "$60.00",
+          "currency": "TWD",
+          "period": null
         },
         {
           "name": "Canva - 商用版：年繳",
@@ -167,7 +167,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "in": {
       "country": "in",
@@ -245,7 +246,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "us": {
       "country": "us",
