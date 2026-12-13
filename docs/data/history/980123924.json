@@ -7377,7 +7377,53 @@
           }
         }
       }
+    },
+    {
+      "d": "2026-12-13",
+      "c": {
+        "in": {
+          "app": null,
+          "plans": {
+            "rain viewer essential 1 month#0": 139,
+            "rainviewer essential 1 year#0": 550,
+            "rainviewer premium monthly#0": 185,
+            "rainviewer premium monthly#1": 399,
+            "rain viewer premium yearly#0": 699,
+            "rainviewer pro 1 year#0": 1109,
+            "rainviewer pro 1 month#0": 220,
+            "12 months#0": 749,
+            "rainviewer premium 3 month#0": 375
+          }
+        },
+        "us": {
+          "app": null,
+          "plans": {
+            "rainviewer premium monthly#0": 3.99,
+            "rainviewer premium monthly#1": 4.99,
+            "rain viewer essential 1 month#0": 4.99,
+            "rain viewer premium yearly#0": 19.99,
+            "rainviewer essential 1 year#0": 19.99,
+            "12 months#0": 19.99,
+            "rainviewer premium yearly#0": 19.99,
+            "rainviewer pro 1 month#0": 7.99,
+            "rainviewer pro 1 year#0": 39.99
+          }
+        },
+        "jp": {
+          "app": null,
+          "plans": {
+            "rainviewer essential 1年#0": 1770,
+            "rain viewer premium yearly#0": 1610,
+            "rainviewer premium monthly#0": 400,
+            "rain viewer essential 1ヶ月#0": 440,
+            "rainviewer pro 1年#0": 3500,
+            "12 months#0": 1590,
+            "rainviewer premium yearly#0": 1610,
+            "rainviewer pro 1ヶ月#0": 710
+          }
+        }
+      }
     }
   ],
-  "name": "Rain Radar Live RainViewer"
+  "name": "RainViewer: Rain Radar Live"
 }

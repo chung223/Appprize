@@ -3,7 +3,7 @@
   "name": "Infuse",
   "developer": "Firecore, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/0d/62/310d62f1-909b-269a-77f3-687ada3c7d6e/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-12T10:03:19.342Z",
+  "fetchedAt": "2026-12-13T07:55:24.852Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -80,8 +80,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "in": {
       "country": "in",

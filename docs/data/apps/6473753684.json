@@ -3,7 +3,7 @@
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/0e/64/be0e6477-c73a-7193-a59a-169a2b5c0589/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-12T10:02:14.005Z",
+  "fetchedAt": "2026-12-13T07:54:20.826Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -113,6 +113,14 @@
           "period": "monthly"
         },
         {
+          "name": "Claude Pro - Annual",
+          "offerName": null,
+          "price": 11999.99,
+          "priceFormatted": "₺11.999,99",
+          "currency": "TRY",
+          "period": "yearly"
+        },
+        {
           "name": "Claude Max - Monthly",
           "offerName": null,
           "price": 6999.99,
@@ -129,34 +137,10 @@
           "period": "monthly"
         },
         {
-          "name": "Claude Pro - Annual",
-          "offerName": null,
-          "price": 11999.99,
-          "priceFormatted": "₺11.999,99",
-          "currency": "TRY",
-          "period": "yearly"
-        },
-        {
-          "name": "20 Credits",
-          "offerName": null,
-          "price": 1299.99,
-          "priceFormatted": "₺1.299,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "Usage Credits (20)",
           "offerName": null,
           "price": 1299.99,
           "priceFormatted": "₺1.299,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Usage Credits (250)",
-          "offerName": null,
-          "price": 12999.99,
-          "priceFormatted": "₺12.999,99",
           "currency": "TRY",
           "period": null
         },
@@ -169,6 +153,22 @@
           "period": null
         },
         {
+          "name": "Usage Credits (250)",
+          "offerName": null,
+          "price": 12999.99,
+          "priceFormatted": "₺12.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Usage Credits (1000)",
+          "offerName": null,
+          "price": 39999.99,
+          "priceFormatted": "₺39.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
           "name": "Usage Credits (100)",
           "offerName": null,
           "price": 5999.99,
@@ -177,10 +177,10 @@
           "period": null
         },
         {
-          "name": "1000 Credits",
+          "name": "Usage Credits (500)",
           "offerName": null,
-          "price": 39999.99,
-          "priceFormatted": "₺39.999,99",
+          "price": 19999.99,
+          "priceFormatted": "₺19.999,99",
           "currency": "TRY",
           "period": null
         }

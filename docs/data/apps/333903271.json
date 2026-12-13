@@ -3,7 +3,7 @@
   "name": "X（前身為Twitter）",
   "developer": "X Corp.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/1b/c3/411bc357-e690-6792-3ea4-544f9444e269/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-12T10:03:04.877Z",
+  "fetchedAt": "2026-12-13T07:55:10.269Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -293,82 +293,82 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Grok $1000 Usage Credits",
+          "name": "Tips $10",
           "offerName": null,
-          "price": 1299.99,
-          "priceFormatted": "$1,299.99",
+          "price": 10,
+          "priceFormatted": "$10.00",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Grok $800 Usage Credits",
+          "name": "Tips $9",
           "offerName": null,
-          "price": 1099.99,
-          "priceFormatted": "$1,099.99",
+          "price": 9,
+          "priceFormatted": "$9.00",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Grok $500 Usage Credits",
+          "name": "Tips $8",
           "offerName": null,
-          "price": 649.99,
-          "priceFormatted": "$649.99",
+          "price": 8,
+          "priceFormatted": "$8.00",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Grok $650 Usage Credits",
+          "name": "Tips $7",
           "offerName": null,
-          "price": 839.99,
-          "priceFormatted": "$839.99",
+          "price": 7,
+          "priceFormatted": "$7.00",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Grok $300 Usage Credits",
+          "name": "Tips $6",
           "offerName": null,
-          "price": 389.99,
-          "priceFormatted": "$389.99",
+          "price": 6,
+          "priceFormatted": "$6.00",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Grok $150 Usage Credits",
+          "name": "Tips $5",
           "offerName": null,
-          "price": 194.99,
-          "priceFormatted": "$194.99",
+          "price": 5,
+          "priceFormatted": "$5.00",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Grok $200 Usage Credits",
+          "name": "Tips $3",
           "offerName": null,
-          "price": 259.99,
-          "priceFormatted": "$259.99",
+          "price": 3,
+          "priceFormatted": "$3.00",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Grok $100 Usage Credits",
+          "name": "Tips $4",
           "offerName": null,
-          "price": 129.99,
-          "priceFormatted": "$129.99",
+          "price": 4,
+          "priceFormatted": "$4.00",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Grok $50 Usage Credits",
+          "name": "Tips $2",
           "offerName": null,
-          "price": 64.99,
-          "priceFormatted": "$64.99",
+          "price": 2,
+          "priceFormatted": "$2.00",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Grok $20 Usage Credits",
+          "name": "Tips $1",
           "offerName": null,
-          "price": 25.99,
-          "priceFormatted": "$25.99",
+          "price": 1,
+          "priceFormatted": "$1.00",
           "currency": "USD",
           "period": null
         }
