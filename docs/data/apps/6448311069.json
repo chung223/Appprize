@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/fe/82/9afe82db-b957-bf9f-0276-94b09d81fc83/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-13T07:54:00.517Z",
+  "fetchedAt": "2026-12-14T08:31:07.481Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -263,18 +263,18 @@
           "period": null
         },
         {
-          "name": "1250 Credits",
+          "name": "ChatGPT Pro 500",
           "offerName": null,
-          "price": 5099,
-          "priceFormatted": "₹ 5,099",
+          "price": 52900,
+          "priceFormatted": "₹ 52,900",
           "currency": "INR",
           "period": null
         },
         {
-          "name": "2500 Credits",
+          "name": "1250 Credits",
           "offerName": null,
-          "price": 9099,
-          "priceFormatted": "₹ 9,099",
+          "price": 5099,
+          "priceFormatted": "₹ 5,099",
           "currency": "INR",
           "period": null
         }
