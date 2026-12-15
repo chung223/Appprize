@@ -3,7 +3,7 @@
   "name": "Tinder - 配對、交友、聊天",
   "developer": "Tinder LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/dc/13/d5dc13d2-fc08-f6f9-0589-493b8b3a73fb/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-14T08:32:03.495Z",
+  "fetchedAt": "2026-12-15T14:36:43.867Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -145,10 +145,10 @@
           "period": null
         },
         {
-          "name": "1 Boost",
+          "name": "Tinder Platinum",
           "offerName": null,
-          "price": 145,
-          "priceFormatted": "₺145,00",
+          "price": 199,
+          "priceFormatted": "₺199,00",
           "currency": "TRY",
           "period": null
         }
@@ -183,18 +183,18 @@
           "period": null
         },
         {
-          "name": "Tinder Plus",
-          "offerName": null,
-          "price": 369,
-          "priceFormatted": "₹ 369",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Tinder Gold",
           "offerName": null,
           "price": 319,
           "priceFormatted": "₹ 319",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Tinder Plus",
+          "offerName": null,
+          "price": 369,
+          "priceFormatted": "₹ 369",
           "currency": "INR",
           "period": null
         },
@@ -365,6 +365,14 @@
         {
           "name": "Tinder Gold",
           "offerName": null,
+          "price": 2480,
+          "priceFormatted": "¥2,480",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Tinder Gold",
+          "offerName": null,
           "price": 1700,
           "priceFormatted": "¥1,700",
           "currency": "JPY",
@@ -375,14 +383,6 @@
           "offerName": null,
           "price": 2000,
           "priceFormatted": "¥2,000",
-          "currency": "JPY",
-          "period": null
-        },
-        {
-          "name": "Tinder Gold",
-          "offerName": null,
-          "price": 2480,
-          "priceFormatted": "¥2,480",
           "currency": "JPY",
           "period": null
         },

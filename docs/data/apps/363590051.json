@@ -2,8 +2,8 @@
   "appId": "363590051",
   "name": "Netflix",
   "developer": "Netflix, Inc.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/05/7b/f0057baa-db78-42f0-7fe8-94c378b8b484/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-14T08:31:29.796Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/13/fc/bd13fc72-08cf-7bab-d447-b7cceaa36cff/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-15T14:36:00.912Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -127,8 +127,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "in": {
       "country": "in",

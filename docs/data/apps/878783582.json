@@ -2,8 +2,8 @@
   "appId": "878783582",
   "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
   "developer": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/06/ce/d206ce8a-4c65-789b-20f9-f0607ecf4094/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-14T08:32:21.077Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/8c/57/d58c57bc-9954-64bd-9c75-f83b6709138c/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-15T14:37:05.019Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,12 +67,12 @@
           "period": null
         },
         {
-          "name": "高級版每週 100GB",
+          "name": "Lightroom plan 1TB",
           "offerName": null,
-          "price": 120,
-          "priceFormatted": "$120.00",
+          "price": 320,
+          "priceFormatted": "$320.00",
           "currency": "TWD",
-          "period": "weekly"
+          "period": null
         }
       ],
       "appPrice": {
@@ -145,20 +145,20 @@
           "period": "monthly"
         },
         {
-          "name": "Premium Yearly 40GB",
-          "offerName": null,
-          "price": 214.99,
-          "priceFormatted": "₺214,99",
-          "currency": "TRY",
-          "period": "yearly"
-        },
-        {
           "name": "AI Credit Plan",
           "offerName": null,
           "price": 249.99,
           "priceFormatted": "₺249,99",
           "currency": "TRY",
           "period": null
+        },
+        {
+          "name": "Premium Yearly 40GB",
+          "offerName": null,
+          "price": 214.99,
+          "priceFormatted": "₺214,99",
+          "currency": "TRY",
+          "period": "yearly"
         }
       ],
       "appPrice": {

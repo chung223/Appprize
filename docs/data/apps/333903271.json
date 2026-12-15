@@ -2,8 +2,8 @@
   "appId": "333903271",
   "name": "X（前身為Twitter）",
   "developer": "X Corp.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/1b/c3/411bc357-e690-6792-3ea4-544f9444e269/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-14T08:32:17.120Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/ed/f7/79edf7fb-404e-d9af-df7d-73643cdd6b00/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-15T14:36:59.229Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -293,7 +293,7 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Tips $10",
+          "name": "Tip",
           "offerName": null,
           "price": 10,
           "priceFormatted": "$10.00",
@@ -301,7 +301,7 @@
           "period": null
         },
         {
-          "name": "Tips $9",
+          "name": "Tip",
           "offerName": null,
           "price": 9,
           "priceFormatted": "$9.00",
@@ -309,7 +309,7 @@
           "period": null
         },
         {
-          "name": "Tips $8",
+          "name": "Tip",
           "offerName": null,
           "price": 8,
           "priceFormatted": "$8.00",
@@ -317,7 +317,7 @@
           "period": null
         },
         {
-          "name": "Tips $7",
+          "name": "Tip",
           "offerName": null,
           "price": 7,
           "priceFormatted": "$7.00",
@@ -325,7 +325,7 @@
           "period": null
         },
         {
-          "name": "Tips $6",
+          "name": "Tip",
           "offerName": null,
           "price": 6,
           "priceFormatted": "$6.00",
@@ -333,7 +333,7 @@
           "period": null
         },
         {
-          "name": "Tips $5",
+          "name": "Tip",
           "offerName": null,
           "price": 5,
           "priceFormatted": "$5.00",
@@ -341,7 +341,7 @@
           "period": null
         },
         {
-          "name": "Tips $3",
+          "name": "Tip",
           "offerName": null,
           "price": 3,
           "priceFormatted": "$3.00",
@@ -349,7 +349,7 @@
           "period": null
         },
         {
-          "name": "Tips $4",
+          "name": "Tip",
           "offerName": null,
           "price": 4,
           "priceFormatted": "$4.00",
@@ -357,7 +357,7 @@
           "period": null
         },
         {
-          "name": "Tips $2",
+          "name": "Tip",
           "offerName": null,
           "price": 2,
           "priceFormatted": "$2.00",
@@ -365,7 +365,7 @@
           "period": null
         },
         {
-          "name": "Tips $1",
+          "name": "Tip",
           "offerName": null,
           "price": 1,
           "priceFormatted": "$1.00",

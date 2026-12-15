@@ -2,8 +2,8 @@
   "appId": "6473753684",
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/0e/64/be0e6477-c73a-7193-a59a-169a2b5c0589/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-14T08:31:25.269Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/86/1e/a0861ee7-a1e1-3f0b-e56c-5cbb320247ef/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-15T14:35:55.036Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -145,10 +145,26 @@
           "period": null
         },
         {
+          "name": "250 Credits",
+          "offerName": null,
+          "price": 12999.99,
+          "priceFormatted": "₺12.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
           "name": "Usage Credits (20)",
           "offerName": null,
           "price": 1299.99,
           "priceFormatted": "₺1.299,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "100 Credits",
+          "offerName": null,
+          "price": 5999.99,
+          "priceFormatted": "₺5.999,99",
           "currency": "TRY",
           "period": null
         },
@@ -165,22 +181,6 @@
           "offerName": null,
           "price": 2999.99,
           "priceFormatted": "₺2.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Usage Credits (100)",
-          "offerName": null,
-          "price": 5999.99,
-          "priceFormatted": "₺5.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "1000 Credits",
-          "offerName": null,
-          "price": 39999.99,
-          "priceFormatted": "₺39.999,99",
           "currency": "TRY",
           "period": null
         }
@@ -231,7 +231,7 @@
           "period": "monthly"
         },
         {
-          "name": "Usage Credits (20)",
+          "name": "20 Credits",
           "offerName": null,
           "price": 1999,
           "priceFormatted": "₹ 1,999",
@@ -239,7 +239,7 @@
           "period": null
         },
         {
-          "name": "20 Credits",
+          "name": "Usage Credits (20)",
           "offerName": null,
           "price": 1999,
           "priceFormatted": "₹ 1,999",
@@ -333,14 +333,6 @@
           "period": "yearly"
         },
         {
-          "name": "Usage Credits (20)",
-          "offerName": null,
-          "price": 20,
-          "priceFormatted": "$20.00",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "100 Credits",
           "offerName": null,
           "price": 90,
@@ -349,10 +341,10 @@
           "period": null
         },
         {
-          "name": "Usage Credits (100)",
+          "name": "Usage Credits (20)",
           "offerName": null,
-          "price": 90,
-          "priceFormatted": "$90.00",
+          "price": 20,
+          "priceFormatted": "$20.00",
           "currency": "USD",
           "period": null
         },
@@ -361,6 +353,14 @@
           "offerName": null,
           "price": 200,
           "priceFormatted": "$200.00",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Usage Credits (100)",
+          "offerName": null,
+          "price": 90,
+          "priceFormatted": "$90.00",
           "currency": "USD",
           "period": null
         },
