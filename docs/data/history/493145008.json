@@ -4037,6 +4037,35 @@
           }
         }
       }
+    },
+    {
+      "d": "2026-12-16",
+      "c": {
+        "in": {
+          "app": null,
+          "plans": {
+            "annual subscription#0": 899,
+            "annual subscription#1": 1499,
+            "monthly subscription#0": 159,
+            "headspace#0": 119,
+            "headspace#1": 159,
+            "headspace#2": 789,
+            "headspace plus#0": 159,
+            "headspace plus#1": 899
+          }
+        },
+        "us": {
+          "app": null,
+          "plans": {
+            "monthly subscription#0": 12.99,
+            "headspace#0": 12.99,
+            "headspace#1": 94.99,
+            "annual subscription#0": 69.99,
+            "headspace plus#0": 12.99,
+            "headspace plus#1": 94.99
+          }
+        }
+      }
     }
   ],
   "name": "Headspace: Sleep & Meditation"

@@ -3,7 +3,7 @@
   "name": "Spotify - 音樂和 Podcast",
   "developer": "Spotify",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/31/5a/05315af8-03be-c4fe-dc90-1b3378e81907/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-15T14:35:44.458Z",
+  "fetchedAt": "2026-12-16T08:54:10.662Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -59,7 +59,8 @@
       },
       "source": null,
       "noIap": true,
-      "error": null
+      "error": null,
+      "stale": true
     },
     "jp": {
       "country": "jp",

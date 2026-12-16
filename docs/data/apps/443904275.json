@@ -2,14 +2,22 @@
   "appId": "443904275",
   "name": "LINE",
   "developer": "LY Corporation",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/3b/e3/133be33d-39ce-9ea3-8bd7-a9d91f608121/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-15T14:36:25.024Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/f1/e6/aef1e6cc-6396-7ef0-4cab-c6d2390ab503/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-16T08:54:53.436Z",
   "countries": {
     "tw": {
       "country": "tw",
       "currency": "TWD",
       "unavailable": false,
       "inApps": [
+        {
+          "name": "Agent i+",
+          "offerName": null,
+          "price": 90,
+          "priceFormatted": "$90.00",
+          "currency": "TWD",
+          "period": null
+        },
         {
           "name": "130 LINE Coin",
           "offerName": null,
@@ -81,14 +89,6 @@
           "priceFormatted": "$9,890.00",
           "currency": "TWD",
           "period": null
-        },
-        {
-          "name": "LINE應用程式內購買",
-          "offerName": null,
-          "price": 9880,
-          "priceFormatted": "$9,880.00",
-          "currency": "TWD",
-          "period": null
         }
       ],
       "appPrice": {
@@ -104,6 +104,14 @@
       "currency": "TRY",
       "unavailable": false,
       "inApps": [
+        {
+          "name": "Agent i+",
+          "offerName": null,
+          "price": 149.99,
+          "priceFormatted": "₺149,99",
+          "currency": "TRY",
+          "period": null
+        },
         {
           "name": "130 LINE Coin",
           "offerName": null,
@@ -174,6 +182,14 @@
       "currency": "INR",
       "unavailable": false,
       "inApps": [
+        {
+          "name": "Agent i+",
+          "offerName": null,
+          "price": 299,
+          "priceFormatted": "₹ 299",
+          "currency": "INR",
+          "period": null
+        },
         {
           "name": "130 LINE Coin",
           "offerName": null,
@@ -253,6 +269,14 @@
       "unavailable": false,
       "inApps": [
         {
+          "name": "Agent i+",
+          "offerName": null,
+          "price": 2.99,
+          "priceFormatted": "$2.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
           "name": "130 LINE Coin",
           "offerName": null,
           "price": 2.59,
@@ -323,14 +347,6 @@
           "priceFormatted": "$394.99",
           "currency": "USD",
           "period": null
-        },
-        {
-          "name": "LINE In-App Purchase",
-          "offerName": null,
-          "price": 390,
-          "priceFormatted": "$390.00",
-          "currency": "USD",
-          "period": null
         }
       ],
       "appPrice": {
@@ -346,6 +362,14 @@
       "currency": "JPY",
       "unavailable": false,
       "inApps": [
+        {
+          "name": "Agent i+",
+          "offerName": null,
+          "price": 480,
+          "priceFormatted": "¥480",
+          "currency": "JPY",
+          "period": null
+        },
         {
           "name": "130 LINE Coin",
           "offerName": null,
@@ -415,14 +439,6 @@
           "offerName": null,
           "price": 57800,
           "priceFormatted": "¥57,800",
-          "currency": "JPY",
-          "period": null
-        },
-        {
-          "name": "LINEアプリ内課金",
-          "offerName": null,
-          "price": 57000,
-          "priceFormatted": "¥57,000",
           "currency": "JPY",
           "period": null
         }
