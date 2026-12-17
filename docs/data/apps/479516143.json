@@ -3,7 +3,7 @@
   "name": "Minecraft",
   "developer": "Mojang AB",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/0b/21/790b2150-3619-9597-4b7b-9fd0aee0ae7b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-16T08:54:33.751Z",
+  "fetchedAt": "2026-12-17T00:47:45.726Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -231,18 +231,18 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 10",
-          "offerName": null,
-          "price": 1129,
-          "priceFormatted": "₹ 1,129",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Marketplace Pass Trial",
           "offerName": null,
           "price": 399,
           "priceFormatted": "₹ 399",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Minecraft Store Item 10",
+          "offerName": null,
+          "price": 1129,
+          "priceFormatted": "₹ 1,129",
           "currency": "INR",
           "period": null
         },

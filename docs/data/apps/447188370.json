@@ -2,8 +2,8 @@
   "appId": "447188370",
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/bd/a4/33bda426-c27e-3da0-b837-22e18c277b56/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-16T08:56:01.018Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/a4/64/73a464d5-6e1b-c96e-eb5a-7b3b9c04ae0e/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-17T00:48:53.451Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -61,6 +61,22 @@
         {
           "name": "Snapstreak Restore",
           "offerName": null,
+          "price": 290,
+          "priceFormatted": "$290.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Lens+",
+          "offerName": null,
+          "price": 290,
+          "priceFormatted": "$290.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Snapstreak Restore",
+          "offerName": null,
           "price": 60,
           "priceFormatted": "$60.00",
           "currency": "TWD",
@@ -71,14 +87,6 @@
           "offerName": null,
           "price": 210,
           "priceFormatted": "$210.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
-          "name": "Lens+",
-          "offerName": null,
-          "price": 290,
-          "priceFormatted": "$290.00",
           "currency": "TWD",
           "period": null
         }
@@ -167,7 +175,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "in": {
       "country": "in",
@@ -261,7 +270,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "us": {
       "country": "us",
@@ -393,7 +403,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     }
   }
 }

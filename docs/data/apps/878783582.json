@@ -2,8 +2,8 @@
   "appId": "878783582",
   "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
   "developer": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/f5/18/ccf51860-63ae-92c8-b065-0f477db780cb/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-16T08:55:33.708Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/8e/a4/798ea4a8-dc26-2225-297f-1412f47041dc/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-17T00:48:35.280Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,12 +67,12 @@
           "period": null
         },
         {
-          "name": "Lightroom plan 1TB",
+          "name": "高級版每週 100GB",
           "offerName": null,
-          "price": 320,
-          "priceFormatted": "$320.00",
+          "price": 120,
+          "priceFormatted": "$120.00",
           "currency": "TWD",
-          "period": null
+          "period": "weekly"
         }
       ],
       "appPrice": {
@@ -167,7 +167,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "in": {
       "country": "in",
@@ -261,7 +262,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "us": {
       "country": "us",

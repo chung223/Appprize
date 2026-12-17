@@ -2,8 +2,8 @@
   "appId": "570060128",
   "name": "多鄰國 - 極速學外語",
   "developer": "Duolingo, Inc",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/e6/1a/56e61afe-0b13-d69b-40ce-923490b11db2/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-16T08:54:15.206Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/b4/5c/3db45c7b-8b84-45a6-ba4e-d2ae7c750f49/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-17T00:47:31.397Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -49,14 +49,6 @@
           "priceFormatted": "$3,590.00",
           "currency": "TWD",
           "period": null
-        },
-        {
-          "name": "一桶宝石 (1200)",
-          "offerName": null,
-          "price": 150,
-          "priceFormatted": "$150.00",
-          "currency": "TWD",
-          "period": null
         }
       ],
       "appPrice": {
@@ -83,16 +75,16 @@
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 329.99,
-          "priceFormatted": "₺329,99",
+          "price": 969.99,
+          "priceFormatted": "₺969,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 969.99,
-          "priceFormatted": "₺969,99",
+          "price": 329.99,
+          "priceFormatted": "₺329,99",
           "currency": "TRY",
           "period": null
         },
@@ -259,14 +251,6 @@
           "priceFormatted": "$95.99",
           "currency": "USD",
           "period": null
-        },
-        {
-          "name": "Super Duolingo",
-          "offerName": null,
-          "price": 79.99,
-          "priceFormatted": "$79.99",
-          "currency": "USD",
-          "period": null
         }
       ],
       "appPrice": {
@@ -319,14 +303,6 @@
           "offerName": null,
           "price": 1500,
           "priceFormatted": "¥1,500",
-          "currency": "JPY",
-          "period": null
-        },
-        {
-          "name": "ジェムの荷車 (6500)",
-          "offerName": null,
-          "price": 3000,
-          "priceFormatted": "¥3,000",
           "currency": "JPY",
           "period": null
         }
