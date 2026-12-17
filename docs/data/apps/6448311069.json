@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/fe/82/9afe82db-b957-bf9f-0276-94b09d81fc83/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T00:47:18.161Z",
+  "fetchedAt": "2026-12-17T22:41:35.152Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -35,18 +35,18 @@
           "period": null
         },
         {
-          "name": "ChatGPT Pro 200",
-          "offerName": null,
-          "price": 6990,
-          "priceFormatted": "$6,990.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "125 Credits",
           "offerName": null,
           "price": 168,
           "priceFormatted": "$168.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "ChatGPT Pro 200",
+          "offerName": null,
+          "price": 6990,
+          "priceFormatted": "$6,990.00",
           "currency": "TWD",
           "period": null
         },
@@ -223,18 +223,18 @@
           "period": null
         },
         {
-          "name": "ChatGPT Pro 200",
-          "offerName": null,
-          "price": 19900,
-          "priceFormatted": "₹ 19,900",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "125 Credits",
           "offerName": null,
           "price": 509,
           "priceFormatted": "₹ 509",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "ChatGPT Pro 200",
+          "offerName": null,
+          "price": 19900,
+          "priceFormatted": "₹ 19,900",
           "currency": "INR",
           "period": null
         },

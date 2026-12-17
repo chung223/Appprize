@@ -3,7 +3,7 @@
   "name": "Rain Radar Live RainViewer",
   "developer": "MeteoLab Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/2e/1a/922e1a46-6287-9ba6-5257-e5569b0c4aa8/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T00:49:13.751Z",
+  "fetchedAt": "2026-12-17T22:44:05.540Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -105,20 +105,20 @@
           "period": "yearly"
         },
         {
-          "name": "RainViewer Pro: 1 Year",
-          "offerName": null,
-          "price": 659,
-          "priceFormatted": "₺659,00",
-          "currency": "TRY",
-          "period": "yearly"
-        },
-        {
           "name": "Rain Viewer Essential: 1 Month",
           "offerName": null,
           "price": 82.99,
           "priceFormatted": "₺82,99",
           "currency": "TRY",
           "period": "monthly"
+        },
+        {
+          "name": "RainViewer Pro: 1 Year",
+          "offerName": null,
+          "price": 659,
+          "priceFormatted": "₺659,00",
+          "currency": "TRY",
+          "period": "yearly"
         },
         {
           "name": "Rain Viewer Premium: Yearly",
@@ -175,20 +175,20 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Rain Viewer Essential: 1 Month",
-          "offerName": null,
-          "price": 139,
-          "priceFormatted": "₹ 139",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
           "name": "RainViewer Essential: 1 Year",
           "offerName": null,
           "price": 550,
           "priceFormatted": "₹ 550",
           "currency": "INR",
           "period": "yearly"
+        },
+        {
+          "name": "Rain Viewer Essential: 1 Month",
+          "offerName": null,
+          "price": 139,
+          "priceFormatted": "₹ 139",
+          "currency": "INR",
+          "period": "monthly"
         },
         {
           "name": "RainViewer Premium: Monthly",
@@ -347,12 +347,12 @@
           "period": "monthly"
         },
         {
-          "name": "RainViewer Essential: 1年",
+          "name": "Rain Viewer Essential: 1ヶ月",
           "offerName": null,
-          "price": 1770,
-          "priceFormatted": "¥1,770",
+          "price": 440,
+          "priceFormatted": "¥440",
           "currency": "JPY",
-          "period": "yearly"
+          "period": "monthly"
         },
         {
           "name": "Rain Viewer Premium: Yearly",
@@ -363,12 +363,12 @@
           "period": "yearly"
         },
         {
-          "name": "Rain Viewer Essential: 1ヶ月",
+          "name": "RainViewer Essential: 1年",
           "offerName": null,
-          "price": 440,
-          "priceFormatted": "¥440",
+          "price": 1770,
+          "priceFormatted": "¥1,770",
           "currency": "JPY",
-          "period": "monthly"
+          "period": "yearly"
         },
         {
           "name": "RainViewer Pro: 1年",

@@ -2,8 +2,8 @@
   "appId": "985746746",
   "name": "Discord - 聊天、玩遊戲、消磨時間",
   "developer": "Discord Inc.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/94/50/b3945023-25f3-5f09-9248-401849fd3e5c/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T00:48:26.076Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/46/5c/18465c4d-b894-f873-15d6-ddb2eeed9033/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-17T22:43:00.258Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -340,18 +340,18 @@
           "period": "monthly"
         },
         {
-          "name": "1 Server Boost Monthly",
-          "offerName": null,
-          "price": 500,
-          "priceFormatted": "¥500",
-          "currency": "JPY",
-          "period": "monthly"
-        },
-        {
           "name": "Nitro + 2 Boosts (Monthly)",
           "offerName": null,
           "price": 1750,
           "priceFormatted": "¥1,750",
+          "currency": "JPY",
+          "period": "monthly"
+        },
+        {
+          "name": "1 Server Boost Monthly",
+          "offerName": null,
+          "price": 500,
+          "priceFormatted": "¥500",
           "currency": "JPY",
           "period": "monthly"
         },
@@ -386,8 +386,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     }
   }
 }

@@ -3,7 +3,7 @@
   "name": "Minecraft",
   "developer": "Mojang AB",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/0b/21/790b2150-3619-9597-4b7b-9fd0aee0ae7b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T00:47:45.726Z",
+  "fetchedAt": "2026-12-17T22:42:11.300Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -153,18 +153,18 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 4",
-          "offerName": null,
-          "price": 224.99,
-          "priceFormatted": "₺224,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "Minecraft Store Item 3",
           "offerName": null,
           "price": 169.99,
           "priceFormatted": "₺169,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Minecraft Store Item 4",
+          "offerName": null,
+          "price": 224.99,
+          "priceFormatted": "₺224,99",
           "currency": "TRY",
           "period": null
         },

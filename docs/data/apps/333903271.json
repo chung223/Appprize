@@ -2,8 +2,8 @@
   "appId": "333903271",
   "name": "X（前身為Twitter）",
   "developer": "X Corp.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/ed/f7/79edf7fb-404e-d9af-df7d-73643cdd6b00/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T00:48:31.396Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/85/10/33/85103382-6226-4f21-167c-cf38f9263068/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-17T22:43:05.452Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -191,8 +191,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "in": {
       "country": "in",
@@ -474,8 +473,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     }
   }
 }

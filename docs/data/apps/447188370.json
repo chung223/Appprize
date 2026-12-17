@@ -3,7 +3,7 @@
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/a4/64/73a464d5-6e1b-c96e-eb5a-7b3b9c04ae0e/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T00:48:53.451Z",
+  "fetchedAt": "2026-12-17T22:43:35.915Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -35,14 +35,6 @@
           "period": null
         },
         {
-          "name": "Snapstreak Restore",
-          "offerName": null,
-          "price": 40,
-          "priceFormatted": "$40.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Snapchat+ Monthly Plan",
           "offerName": null,
           "price": 120,
@@ -51,10 +43,10 @@
           "period": "monthly"
         },
         {
-          "name": "Memories Storage",
+          "name": "Snapstreak Restore",
           "offerName": null,
-          "price": 60,
-          "priceFormatted": "$60.00",
+          "price": 40,
+          "priceFormatted": "$40.00",
           "currency": "TWD",
           "period": null
         },
@@ -63,6 +55,14 @@
           "offerName": null,
           "price": 290,
           "priceFormatted": "$290.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Memories Storage",
+          "offerName": null,
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         },
@@ -145,20 +145,20 @@
           "period": "monthly"
         },
         {
-          "name": "Snapchat+ 6 Month Gift",
-          "offerName": null,
-          "price": 999.99,
-          "priceFormatted": "₺999,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
           "name": "Lens+",
           "offerName": null,
           "price": 349.99,
           "priceFormatted": "₺349,99",
           "currency": "TRY",
           "period": null
+        },
+        {
+          "name": "Snapchat+ 6 Month Gift",
+          "offerName": null,
+          "price": 999.99,
+          "priceFormatted": "₺999,99",
+          "currency": "TRY",
+          "period": "monthly"
         },
         {
           "name": "Snapchat+ Annual Plan",
@@ -175,8 +175,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "in": {
       "country": "in",
@@ -270,8 +269,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "us": {
       "country": "us",
@@ -389,10 +387,10 @@
           "period": null
         },
         {
-          "name": "Memories Storage",
+          "name": "Lens+",
           "offerName": null,
-          "price": 300,
-          "priceFormatted": "¥300",
+          "price": 1280,
+          "priceFormatted": "¥1,280",
           "currency": "JPY",
           "period": null
         }
@@ -403,8 +401,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     }
   }
 }

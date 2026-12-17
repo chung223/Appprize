@@ -3,7 +3,7 @@
   "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
   "developer": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/8e/a4/798ea4a8-dc26-2225-297f-1412f47041dc/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T00:48:35.280Z",
+  "fetchedAt": "2026-12-17T22:43:10.832Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -145,20 +145,20 @@
           "period": "monthly"
         },
         {
-          "name": "AI Credit Plan",
-          "offerName": null,
-          "price": 249.99,
-          "priceFormatted": "₺249,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "Premium Yearly 40GB",
           "offerName": null,
           "price": 214.99,
           "priceFormatted": "₺214,99",
           "currency": "TRY",
           "period": "yearly"
+        },
+        {
+          "name": "AI Credit Plan",
+          "offerName": null,
+          "price": 249.99,
+          "priceFormatted": "₺249,99",
+          "currency": "TRY",
+          "period": null
         }
       ],
       "appPrice": {
@@ -167,8 +167,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "in": {
       "country": "in",
@@ -262,8 +261,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "us": {
       "country": "us",
@@ -279,30 +277,6 @@
           "period": "monthly"
         },
         {
-          "name": "Premium yearly 100GB",
-          "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "$49.99",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
-          "name": "Premium Weekly 100GB",
-          "offerName": null,
-          "price": 3.99,
-          "priceFormatted": "$3.99",
-          "currency": "USD",
-          "period": "weekly"
-        },
-        {
-          "name": "Premium Monthly 100GB",
-          "offerName": null,
-          "price": 7.99,
-          "priceFormatted": "$7.99",
-          "currency": "USD",
-          "period": "monthly"
-        },
-        {
           "name": "Lightroom plan 1TB",
           "offerName": null,
           "price": 9.99,
@@ -311,18 +285,50 @@
           "period": null
         },
         {
-          "name": "AI Photo Enhancer & Blur",
+          "name": "Premium",
           "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "$49.99",
+          "price": 4.99,
+          "priceFormatted": "$4.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Premium Yearly 100GB",
+          "name": "Premium Monthly 100GB",
+          "offerName": null,
+          "price": 4.99,
+          "priceFormatted": "$4.99",
+          "currency": "USD",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium yearly 100GB",
           "offerName": null,
           "price": 49.99,
           "priceFormatted": "$49.99",
+          "currency": "USD",
+          "period": "yearly"
+        },
+        {
+          "name": "Premium Monthly 0GB",
+          "offerName": null,
+          "price": 3.99,
+          "priceFormatted": "$3.99",
+          "currency": "USD",
+          "period": "monthly"
+        },
+        {
+          "name": "Premium Yearly 0GB",
+          "offerName": null,
+          "price": 7.99,
+          "priceFormatted": "$7.99",
+          "currency": "USD",
+          "period": "yearly"
+        },
+        {
+          "name": "Premium Yearly 0GB",
+          "offerName": null,
+          "price": 19.99,
+          "priceFormatted": "$19.99",
           "currency": "USD",
           "period": "yearly"
         },
@@ -335,7 +341,7 @@
           "period": "monthly"
         },
         {
-          "name": "Premium Yearly 40GB",
+          "name": "Premium yearly 40GB",
           "offerName": null,
           "price": 19.99,
           "priceFormatted": "$19.99",
