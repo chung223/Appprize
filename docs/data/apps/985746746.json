@@ -3,7 +3,7 @@
   "name": "Discord - 聊天、玩遊戲、消磨時間",
   "developer": "Discord Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/46/5c/18465c4d-b894-f873-15d6-ddb2eeed9033/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T22:43:00.258Z",
+  "fetchedAt": "2026-12-18T22:41:06.166Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,20 +67,20 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro Yearly",
-          "offerName": null,
-          "price": 3090,
-          "priceFormatted": "$3,090.00",
-          "currency": "TWD",
-          "period": "yearly"
-        },
-        {
           "name": "Nitro + 2 Boosts (Monthly)",
           "offerName": null,
           "price": 520,
           "priceFormatted": "$520.00",
           "currency": "TWD",
           "period": "monthly"
+        },
+        {
+          "name": "Nitro Yearly",
+          "offerName": null,
+          "price": 3090,
+          "priceFormatted": "$3,090.00",
+          "currency": "TWD",
+          "period": "yearly"
         },
         {
           "name": "Nitro + 3 Boosts (Monthly)",
@@ -120,18 +120,18 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro (1 Month)",
-          "offerName": null,
-          "price": 999,
-          "priceFormatted": "₹ 999",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
           "name": "Nitro Basic Monthly",
           "offerName": null,
           "price": 289,
           "priceFormatted": "₹ 289",
+          "currency": "INR",
+          "period": "monthly"
+        },
+        {
+          "name": "Nitro (1 Month)",
+          "offerName": null,
+          "price": 999,
+          "priceFormatted": "₹ 999",
           "currency": "INR",
           "period": "monthly"
         },

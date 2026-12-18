@@ -2,8 +2,8 @@
   "appId": "329913454",
   "name": "Crunchyroll",
   "developer": "Crunchyroll, LLC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/5d/45/c65d45c4-0084-73dd-9560-cf35d0222b40/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T22:43:17.877Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4a/64/894a64ec-f4c3-e0d7-5d98-3ed36c958006/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-18T22:41:21.777Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -51,6 +51,14 @@
           "period": null
         },
         {
+          "name": "Crunchyroll Premium Membership",
+          "offerName": null,
+          "price": 1000,
+          "priceFormatted": "$1,000.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
           "name": "Ultimate Fan",
           "offerName": null,
           "price": 470,
@@ -65,14 +73,6 @@
           "priceFormatted": "$360.00",
           "currency": "TWD",
           "period": "monthly"
-        },
-        {
-          "name": "Crunchyroll Premium Membership",
-          "offerName": null,
-          "price": 1000,
-          "priceFormatted": "$1,000.00",
-          "currency": "TWD",
-          "period": null
         }
       ],
       "appPrice": {

@@ -3,7 +3,7 @@
   "name": "Telegram Messenger",
   "developer": "Telegram FZ-LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/2a/6e/5d2a6e9c-0cfa-f7ca-4d53-1aa5e8704312/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T22:42:54.458Z",
+  "fetchedAt": "2026-12-18T22:41:01.500Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -357,20 +357,20 @@
           "period": null
         },
         {
-          "name": "Telegram Premium Annual",
-          "offerName": null,
-          "price": 35.99,
-          "priceFormatted": "$35.99",
-          "currency": "USD",
-          "period": "yearly"
-        },
-        {
           "name": "1500 Telegram Stars",
           "offerName": null,
           "price": 29.99,
           "priceFormatted": "$29.99",
           "currency": "USD",
           "period": null
+        },
+        {
+          "name": "Telegram Premium Annual",
+          "offerName": null,
+          "price": 35.99,
+          "priceFormatted": "$35.99",
+          "currency": "USD",
+          "period": "yearly"
         }
       ],
       "appPrice": {
@@ -403,18 +403,18 @@
           "period": null
         },
         {
-          "name": "500 Telegram Stars",
-          "offerName": null,
-          "price": 1580,
-          "priceFormatted": "¥1,580",
-          "currency": "JPY",
-          "period": null
-        },
-        {
           "name": "250 Telegram Stars",
           "offerName": null,
           "price": 790,
           "priceFormatted": "¥790",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "500 Telegram Stars",
+          "offerName": null,
+          "price": 1580,
+          "priceFormatted": "¥1,580",
           "currency": "JPY",
           "period": null
         },
@@ -443,20 +443,20 @@
           "period": null
         },
         {
-          "name": "1x Telegram Premium (One Week)",
-          "offerName": null,
-          "price": 200,
-          "priceFormatted": "¥200",
-          "currency": "JPY",
-          "period": "weekly"
-        },
-        {
           "name": "350 Telegram Stars",
           "offerName": null,
           "price": 1100,
           "priceFormatted": "¥1,100",
           "currency": "JPY",
           "period": null
+        },
+        {
+          "name": "1x Telegram Premium (One Week)",
+          "offerName": null,
+          "price": 200,
+          "priceFormatted": "¥200",
+          "currency": "JPY",
+          "period": "weekly"
         },
         {
           "name": "150 Telegram Stars",

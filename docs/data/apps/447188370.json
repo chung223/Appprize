@@ -3,7 +3,7 @@
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/a4/64/73a464d5-6e1b-c96e-eb5a-7b3b9c04ae0e/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T22:43:35.915Z",
+  "fetchedAt": "2026-12-18T22:41:38.422Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -59,14 +59,6 @@
           "period": null
         },
         {
-          "name": "Memories Storage",
-          "offerName": null,
-          "price": 60,
-          "priceFormatted": "$60.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Lens+",
           "offerName": null,
           "price": 290,
@@ -75,7 +67,7 @@
           "period": null
         },
         {
-          "name": "Snapstreak Restore",
+          "name": "Memories Storage",
           "offerName": null,
           "price": 60,
           "priceFormatted": "$60.00",
@@ -85,8 +77,8 @@
         {
           "name": "Snapstreak Restore",
           "offerName": null,
-          "price": 210,
-          "priceFormatted": "$210.00",
+          "price": 60,
+          "priceFormatted": "$60.00",
           "currency": "TWD",
           "period": null
         }
@@ -387,10 +379,10 @@
           "period": null
         },
         {
-          "name": "Lens+",
+          "name": "Snapstreak Restore",
           "offerName": null,
-          "price": 1280,
-          "priceFormatted": "¥1,280",
+          "price": 400,
+          "priceFormatted": "¥400",
           "currency": "JPY",
           "period": null
         }
