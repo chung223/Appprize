@@ -3,7 +3,7 @@
   "name": "YouTube",
   "developer": "Google LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bc/92/e3/bc92e3a6-f0e1-2854-1e6e-e5970df40031/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-18T22:39:58.726Z",
+  "fetchedAt": "2026-12-19T21:56:24.160Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -57,8 +57,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "tr": {
       "country": "tr",
@@ -112,8 +111,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "in": {
       "country": "in",
@@ -167,8 +165,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "us": {
       "country": "us",

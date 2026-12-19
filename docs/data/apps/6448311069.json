@@ -2,8 +2,8 @@
   "appId": "6448311069",
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/fe/82/9afe82db-b957-bf9f-0276-94b09d81fc83/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-17T22:41:35.152Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/11/83/291183ba-deec-00f6-9fdf-00cb1a8e53ac/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-19T21:56:19.939Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -75,18 +75,18 @@
           "period": null
         },
         {
-          "name": "ChatGPT Pro 500",
+          "name": "2500 Credits",
           "offerName": null,
-          "price": 16500,
-          "priceFormatted": "$16,500.00",
+          "price": 2980,
+          "priceFormatted": "$2,980.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "1250 Credits",
+          "name": "ChatGPT Pro 500",
           "offerName": null,
-          "price": 1660,
-          "priceFormatted": "$1,660.00",
+          "price": 16500,
+          "priceFormatted": "$16,500.00",
           "currency": "TWD",
           "period": null
         }
@@ -271,10 +271,10 @@
           "period": null
         },
         {
-          "name": "1250 Credits",
+          "name": "2500 Credits",
           "offerName": null,
-          "price": 5099,
-          "priceFormatted": "₹ 5,099",
+          "price": 9099,
+          "priceFormatted": "₹ 9,099",
           "currency": "INR",
           "period": null
         }

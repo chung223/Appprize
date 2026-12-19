@@ -3,7 +3,7 @@
   "name": "Telegram Messenger",
   "developer": "Telegram FZ-LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/2a/6e/5d2a6e9c-0cfa-f7ca-4d53-1aa5e8704312/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-18T22:41:01.500Z",
+  "fetchedAt": "2026-12-19T21:57:33.078Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -403,18 +403,18 @@
           "period": null
         },
         {
-          "name": "250 Telegram Stars",
-          "offerName": null,
-          "price": 790,
-          "priceFormatted": "¥790",
-          "currency": "JPY",
-          "period": null
-        },
-        {
           "name": "500 Telegram Stars",
           "offerName": null,
           "price": 1580,
           "priceFormatted": "¥1,580",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "250 Telegram Stars",
+          "offerName": null,
+          "price": 790,
+          "priceFormatted": "¥790",
           "currency": "JPY",
           "period": null
         },

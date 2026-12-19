@@ -3,7 +3,7 @@
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/97/c9/0997c94e-d672-38a8-f828-e2e6451ba08b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-18T22:40:13.165Z",
+  "fetchedAt": "2026-12-19T21:56:42.699Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -169,18 +169,18 @@
           "period": null
         },
         {
-          "name": "Usage Credits (250)",
-          "offerName": null,
-          "price": 12999.99,
-          "priceFormatted": "₺12.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "Usage Credits (50)",
           "offerName": null,
           "price": 2999.99,
           "priceFormatted": "₺2.999,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Usage Credits (250)",
+          "offerName": null,
+          "price": 12999.99,
+          "priceFormatted": "₺12.999,99",
           "currency": "TRY",
           "period": null
         }

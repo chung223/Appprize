@@ -3,7 +3,7 @@
   "name": "Dazz相機 - 復古拍照軟體和影片後製",
   "developer": "DAZZ PTE. LTD.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/21/84/8c2184b7-1b1d-94e1-d9f5-67092498843f/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-18T22:41:54.572Z",
+  "fetchedAt": "2026-12-19T21:58:28.768Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -191,8 +191,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "in": {
       "country": "in",
@@ -286,8 +285,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "us": {
       "country": "us",
@@ -475,8 +473,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     }
   }
 }

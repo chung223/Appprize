@@ -3,7 +3,7 @@
   "name": "Headspace: Sleep & Meditation",
   "developer": "Headspace Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/7b/56/b17b5600-124d-2264-33fd-d1d37d8586b1/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-18T22:41:49.478Z",
+  "fetchedAt": "2026-12-19T21:58:23.194Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -159,20 +159,20 @@
           "period": "yearly"
         },
         {
-          "name": "Annual Subscription",
-          "offerName": null,
-          "price": 1499,
-          "priceFormatted": "₹ 1,499",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
           "name": "Monthly Subscription",
           "offerName": null,
           "price": 159,
           "priceFormatted": "₹ 159",
           "currency": "INR",
           "period": "monthly"
+        },
+        {
+          "name": "Annual Subscription",
+          "offerName": null,
+          "price": 1499,
+          "priceFormatted": "₹ 1,499",
+          "currency": "INR",
+          "period": "yearly"
         },
         {
           "name": "Headspace",
