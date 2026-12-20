@@ -3,7 +3,7 @@
   "name": "Crunchyroll",
   "developer": "Crunchyroll, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4a/64/894a64ec-f4c3-e0d7-5d98-3ed36c958006/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-19T21:57:55.289Z",
+  "fetchedAt": "2026-12-20T22:13:14.943Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -199,20 +199,20 @@
           "period": null
         },
         {
-          "name": "Ultimate Fan Annual",
-          "offerName": null,
-          "price": 999,
-          "priceFormatted": "₹ 999",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
           "name": "Ultimate Fan",
           "offerName": null,
           "price": 299,
           "priceFormatted": "₹ 299",
           "currency": "INR",
           "period": null
+        },
+        {
+          "name": "Ultimate Fan Annual",
+          "offerName": null,
+          "price": 999,
+          "priceFormatted": "₹ 999",
+          "currency": "INR",
+          "period": "yearly"
         },
         {
           "name": "Anime Membership",

@@ -3,7 +3,7 @@
   "name": "Grammarly: AI Keyboard & Voice",
   "developer": "Superhuman Platform Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/39/1a/34391afe-d25e-3206-4515-e1da6ed14ae2/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-19T21:58:18.492Z",
+  "fetchedAt": "2026-12-20T22:13:36.206Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -11,20 +11,20 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Annual Plan",
-          "offerName": null,
-          "price": 4490,
-          "priceFormatted": "$4,490.00",
-          "currency": "TWD",
-          "period": "yearly"
-        },
-        {
           "name": "Monthly Plan",
           "offerName": null,
           "price": 970,
           "priceFormatted": "$970.00",
           "currency": "TWD",
           "period": "monthly"
+        },
+        {
+          "name": "Annual Plan",
+          "offerName": null,
+          "price": 4490,
+          "priceFormatted": "$4,490.00",
+          "currency": "TWD",
+          "period": "yearly"
         },
         {
           "name": "Quarterly Plan",
