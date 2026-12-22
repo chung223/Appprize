@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/11/83/291183ba-deec-00f6-9fdf-00cb1a8e53ac/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-22T01:13:59.684Z",
+  "fetchedAt": "2026-12-22T23:44:00.019Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -59,14 +59,6 @@
           "period": null
         },
         {
-          "name": "100 Credits",
-          "offerName": null,
-          "price": 135,
-          "priceFormatted": "$135.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "500 Credits",
           "offerName": null,
           "price": 670,
@@ -75,18 +67,26 @@
           "period": null
         },
         {
-          "name": "1250 Credits",
+          "name": "100 Credits",
           "offerName": null,
-          "price": 1660,
-          "priceFormatted": "$1,660.00",
+          "price": 135,
+          "priceFormatted": "$135.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "ChatGPT Pro 500",
+          "name": "2500 Credits",
           "offerName": null,
-          "price": 16500,
-          "priceFormatted": "$16,500.00",
+          "price": 2980,
+          "priceFormatted": "$2,980.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "1250 Credits",
+          "offerName": null,
+          "price": 1660,
+          "priceFormatted": "$1,660.00",
           "currency": "TWD",
           "period": null
         }
@@ -271,10 +271,10 @@
           "period": null
         },
         {
-          "name": "1250 Credits",
+          "name": "2500 Credits",
           "offerName": null,
-          "price": 5099,
-          "priceFormatted": "₹ 5,099",
+          "price": 9099,
+          "priceFormatted": "₹ 9,099",
           "currency": "INR",
           "period": null
         }

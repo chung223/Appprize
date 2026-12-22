@@ -3,7 +3,7 @@
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/a4/64/73a464d5-6e1b-c96e-eb5a-7b3b9c04ae0e/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-22T01:15:59.187Z",
+  "fetchedAt": "2026-12-22T23:45:51.605Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -27,14 +27,6 @@
           "period": "monthly"
         },
         {
-          "name": "Snapchat+ Monthly Plan",
-          "offerName": null,
-          "price": 120,
-          "priceFormatted": "$120.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
           "name": "Lens+",
           "offerName": null,
           "price": 270,
@@ -43,10 +35,26 @@
           "period": null
         },
         {
+          "name": "Snapchat+ Monthly Plan",
+          "offerName": null,
+          "price": 120,
+          "priceFormatted": "$120.00",
+          "currency": "TWD",
+          "period": "monthly"
+        },
+        {
           "name": "Snapstreak Restore",
           "offerName": null,
           "price": 40,
           "priceFormatted": "$40.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Lens+",
+          "offerName": null,
+          "price": 290,
+          "priceFormatted": "$290.00",
           "currency": "TWD",
           "period": null
         },
@@ -59,26 +67,18 @@
           "period": null
         },
         {
-          "name": "Lens+",
-          "offerName": null,
-          "price": 290,
-          "priceFormatted": "$290.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
-          "name": "Snapstreak Restore",
-          "offerName": null,
-          "price": 290,
-          "priceFormatted": "$290.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Snapstreak Restore",
           "offerName": null,
           "price": 60,
           "priceFormatted": "$60.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Snapstreak Restore",
+          "offerName": null,
+          "price": 290,
+          "priceFormatted": "$290.00",
           "currency": "TWD",
           "period": null
         }

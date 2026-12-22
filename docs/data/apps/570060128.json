@@ -3,7 +3,7 @@
   "name": "多鄰國 - 極速學外語",
   "developer": "Duolingo, Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/2b/f2/302bf288-e09c-74ef-5c8a-d2a88db696a5/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-22T01:14:18.836Z",
+  "fetchedAt": "2026-12-22T23:44:18.240Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -189,15 +189,7 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Streak Repair",
-          "offerName": null,
-          "price": 2.99,
-          "priceFormatted": "$2.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Streak Repair",
+          "name": "Barrel of Gems (1200)",
           "offerName": null,
           "price": 4.99,
           "priceFormatted": "$4.99",
@@ -205,7 +197,7 @@
           "period": null
         },
         {
-          "name": "Streak Repair",
+          "name": "Super Duolingo",
           "offerName": null,
           "price": 9.99,
           "priceFormatted": "$9.99",
@@ -213,7 +205,47 @@
           "period": null
         },
         {
-          "name": "Basket of Gems",
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 119.99,
+          "priceFormatted": "$119.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 83.99,
+          "priceFormatted": "$83.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Cart of Gems (3000)",
+          "offerName": null,
+          "price": 9.99,
+          "priceFormatted": "$9.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Cart of Gems (6500)",
+          "offerName": null,
+          "price": 19.99,
+          "priceFormatted": "$19.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 12.99,
+          "priceFormatted": "$12.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Chest of Gems",
           "offerName": null,
           "price": 0.99,
           "priceFormatted": "$0.99",
@@ -221,50 +253,10 @@
           "period": null
         },
         {
-          "name": "Chest of Gems",
+          "name": "Super Duolingo",
           "offerName": null,
-          "price": 3.99,
-          "priceFormatted": "$3.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Basket of Gems",
-          "offerName": null,
-          "price": 1.99,
-          "priceFormatted": "$1.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Chest of Gems",
-          "offerName": null,
-          "price": 7.99,
-          "priceFormatted": "$7.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Barrel of Gems",
-          "offerName": null,
-          "price": 13.99,
-          "priceFormatted": "$13.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Holiday Avatar Bundle",
-          "offerName": null,
-          "price": 7.99,
-          "priceFormatted": "$7.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Basket of Gems",
-          "offerName": null,
-          "price": 4.99,
-          "priceFormatted": "$4.99",
+          "price": 95.99,
+          "priceFormatted": "$95.99",
           "currency": "USD",
           "period": null
         }
