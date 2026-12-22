@@ -21,7 +21,16 @@
     "chest of gems 1200#0": "Chest of Gems (1200)",
     "赠送 super duolingo 会员套餐#0": "赠送 Super Duolingo 会员套餐",
     "一桶宝石 1200#0": "一桶宝石 (1200)",
-    "一堆寶石 3000#0": "一堆寶石 (3000)"
+    "一堆寶石 3000#0": "一堆寶石 (3000)",
+    "streak repair#0": "Streak Repair",
+    "streak repair#1": "Streak Repair",
+    "streak repair#2": "Streak Repair",
+    "basket of gems#0": "Basket of Gems",
+    "basket of gems#1": "Basket of Gems",
+    "basket of gems#2": "Basket of Gems",
+    "chest of gems#1": "Chest of Gems",
+    "barrel of gems#0": "Barrel of Gems",
+    "holiday avatar bundle#0": "Holiday Avatar Bundle"
   },
   "entries": [
     {
@@ -4489,6 +4498,68 @@
             "cart of gems 3000#0": 9.99,
             "cart of gems 6500#0": 19.99,
             "chest of gems#0": 0.99
+          }
+        },
+        "jp": {
+          "app": null,
+          "plans": {
+            "super duolingo#0": 9900,
+            "super duolingo#1": 11400,
+            "super duolingo#2": 14200,
+            "ジェムいっぱいのタル 1200#0": 800,
+            "ジェムの荷車 3000#0": 1500
+          }
+        }
+      }
+    },
+    {
+      "d": "2026-12-22",
+      "c": {
+        "tw": {
+          "app": null,
+          "plans": {
+            "super duolingo#0": 1530,
+            "super duolingo#1": 1760,
+            "super duolingo#2": 2650,
+            "super duolingo#3": 3300,
+            "super duolingo family plan#0": 3590,
+            "一桶宝石 1200#0": 150
+          }
+        },
+        "tr": {
+          "app": null,
+          "plans": {
+            "super duolingo#0": 139.99,
+            "super duolingo#1": 169.99,
+            "super duolingo#2": 329.99,
+            "super duolingo#3": 969.99,
+            "super duolingo#4": 1209.99,
+            "super duolingo family plan#0": 1439.99
+          }
+        },
+        "in": {
+          "app": null,
+          "plans": {
+            "super duolingo#0": 199,
+            "super duolingo#1": 215,
+            "super duolingo#2": 1199,
+            "super duolingo#3": 1379,
+            "super duolingo#4": 1749
+          }
+        },
+        "us": {
+          "app": null,
+          "plans": {
+            "streak repair#0": 2.99,
+            "streak repair#1": 4.99,
+            "streak repair#2": 9.99,
+            "basket of gems#0": 0.99,
+            "basket of gems#1": 1.99,
+            "basket of gems#2": 4.99,
+            "chest of gems#0": 3.99,
+            "chest of gems#1": 7.99,
+            "barrel of gems#0": 13.99,
+            "holiday avatar bundle#0": 7.99
           }
         },
         "jp": {

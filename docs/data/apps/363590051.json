@@ -3,7 +3,7 @@
   "name": "Netflix",
   "developer": "Netflix, Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/13/fc/bd13fc72-08cf-7bab-d447-b7cceaa36cff/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-20T22:12:07.903Z",
+  "fetchedAt": "2026-12-22T01:14:29.681Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -19,26 +19,10 @@
           "period": null
         },
         {
-          "name": "Netflix 雙螢幕無限串流方案",
-          "offerName": null,
-          "price": 380,
-          "priceFormatted": "$380.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Netflix 標準",
           "offerName": null,
           "price": 380,
           "priceFormatted": "$380.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
-          "name": "Netflix 四螢幕無限串流方案",
-          "offerName": null,
-          "price": 460,
-          "priceFormatted": "$460.00",
           "currency": "TWD",
           "period": null
         },
@@ -51,10 +35,34 @@
           "period": null
         },
         {
+          "name": "Netflix 四螢幕無限串流方案",
+          "offerName": null,
+          "price": 460,
+          "priceFormatted": "$460.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Netflix 雙螢幕無限串流方案",
+          "offerName": null,
+          "price": 380,
+          "priceFormatted": "$380.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
           "name": "Netflix 單螢幕無限串流方案",
           "offerName": null,
           "price": 290,
           "priceFormatted": "$290.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Netflix 2S Streaming",
+          "offerName": null,
+          "price": 380,
+          "priceFormatted": "$380.00",
           "currency": "TWD",
           "period": null
         }

@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/11/83/291183ba-deec-00f6-9fdf-00cb1a8e53ac/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-20T22:11:40.074Z",
+  "fetchedAt": "2026-12-22T01:13:59.684Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -83,10 +83,10 @@
           "period": null
         },
         {
-          "name": "2500 Credits",
+          "name": "ChatGPT Pro 500",
           "offerName": null,
-          "price": 2980,
-          "priceFormatted": "$2,980.00",
+          "price": 16500,
+          "priceFormatted": "$16,500.00",
           "currency": "TWD",
           "period": null
         }

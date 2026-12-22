@@ -3,7 +3,7 @@
   "name": "Surge 6",
   "developer": "Surge Networks Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/78/02/1378029c-ee27-2379-2454-1f67438fd1c0/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-20T22:12:23.255Z",
+  "fetchedAt": "2026-12-22T01:14:46.817Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -11,18 +11,18 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Surge Pro",
-          "offerName": null,
-          "price": 1490,
-          "priceFormatted": "$1,490.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "Feature Subscription",
           "offerName": null,
           "price": 490,
           "priceFormatted": "$490.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Surge Pro",
+          "offerName": null,
+          "price": 1490,
+          "priceFormatted": "$1,490.00",
           "currency": "TWD",
           "period": null
         }

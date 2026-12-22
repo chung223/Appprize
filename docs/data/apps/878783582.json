@@ -3,7 +3,7 @@
   "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
   "developer": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/8e/a4/798ea4a8-dc26-2225-297f-1412f47041dc/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-20T22:13:08.281Z",
+  "fetchedAt": "2026-12-22T01:15:33.826Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -159,14 +159,6 @@
           "priceFormatted": "₺249,99",
           "currency": "TRY",
           "period": null
-        },
-        {
-          "name": "Premium Monthly 100GB",
-          "offerName": null,
-          "price": 84.99,
-          "priceFormatted": "₺84,99",
-          "currency": "TRY",
-          "period": "monthly"
         }
       ],
       "appPrice": {
@@ -255,10 +247,10 @@
           "period": "monthly"
         },
         {
-          "name": "Premium Yearly 100GB",
+          "name": "Premium Yearly 40GB",
           "offerName": null,
-          "price": 4999,
-          "priceFormatted": "₹ 4,999",
+          "price": 999,
+          "priceFormatted": "₹ 999",
           "currency": "INR",
           "period": "yearly"
         }
