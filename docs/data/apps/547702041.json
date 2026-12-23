@@ -2,8 +2,8 @@
   "appId": "547702041",
   "name": "Tinder - 配對、交友、聊天",
   "developer": "Tinder LLC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/00/7d/c2007d0f-42b2-15b2-f9a8-5c5b9e559460/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-22T23:45:09.149Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/d6/ea/55d6eaf6-ec5e-b42c-536f-42fd689cd5de/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-23T23:42:04.834Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -13,16 +13,16 @@
         {
           "name": "Tinder Gold",
           "offerName": null,
-          "price": 465,
-          "priceFormatted": "$465.00",
+          "price": 470,
+          "priceFormatted": "$470.00",
           "currency": "TWD",
           "period": null
         },
         {
           "name": "Tinder Gold",
           "offerName": null,
-          "price": 470,
-          "priceFormatted": "$470.00",
+          "price": 465,
+          "priceFormatted": "$465.00",
           "currency": "TWD",
           "period": null
         },

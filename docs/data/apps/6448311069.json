@@ -3,7 +3,7 @@
   "name": "ChatGPT",
   "developer": "OpenAI OpCo, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/11/83/291183ba-deec-00f6-9fdf-00cb1a8e53ac/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-22T23:44:00.019Z",
+  "fetchedAt": "2026-12-23T23:40:55.284Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -129,18 +129,18 @@
           "period": null
         },
         {
-          "name": "ChatGPT Pro 200",
-          "offerName": null,
-          "price": 9999.99,
-          "priceFormatted": "₺9.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "125 Credits",
           "offerName": null,
           "price": 309,
           "priceFormatted": "₺309,00",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "ChatGPT Pro 200",
+          "offerName": null,
+          "price": 9999.99,
+          "priceFormatted": "₺9.999,99",
           "currency": "TRY",
           "period": null
         },
@@ -169,18 +169,18 @@
           "period": null
         },
         {
-          "name": "ChatGPT Plus",
-          "offerName": null,
-          "price": 9999.99,
-          "priceFormatted": "₺9.999,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "2500 Credits",
           "offerName": null,
           "price": 5499,
           "priceFormatted": "₺5.499,00",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "ChatGPT Plus",
+          "offerName": null,
+          "price": 9999.99,
+          "priceFormatted": "₺9.999,99",
           "currency": "TRY",
           "period": null
         }
@@ -239,18 +239,18 @@
           "period": null
         },
         {
-          "name": "100 Credits",
-          "offerName": null,
-          "price": 405,
-          "priceFormatted": "₹ 405",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "500 Credits",
           "offerName": null,
           "price": 2049,
           "priceFormatted": "₹ 2,049",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "100 Credits",
+          "offerName": null,
+          "price": 405,
+          "priceFormatted": "₹ 405",
           "currency": "INR",
           "period": null
         },

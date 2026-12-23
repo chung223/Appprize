@@ -3,7 +3,7 @@
   "name": "YouTube",
   "developer": "Google LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/f3/2f/d9f32f63-d84f-90f1-056b-ee99c98c96d6/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-22T23:44:06.350Z",
+  "fetchedAt": "2026-12-23T23:41:01.425Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -11,42 +11,58 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "YESHIVA IVRA KADISHA",
+          "name": "YouTube Premium",
           "offerName": null,
-          "price": 1000,
-          "priceFormatted": "$1,000.00",
+          "price": 260,
+          "priceFormatted": "$260.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "APOYO A IVRA KADISHA",
+          "name": "Youtube Premium Family",
           "offerName": null,
-          "price": 150,
-          "priceFormatted": "$150.00",
+          "price": 630,
+          "priceFormatted": "$630.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "King Gorilla!!!",
+          "name": "YouTube Premium Family",
           "offerName": null,
-          "price": 800,
-          "priceFormatted": "$800.00",
+          "price": 630,
+          "priceFormatted": "$630.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "Professional Monkey!",
+          "name": "五歲抬頭基礎加持團",
           "offerName": null,
-          "price": 250,
-          "priceFormatted": "$250.00",
+          "price": 100,
+          "priceFormatted": "$100.00",
           "currency": "TWD",
           "period": null
         },
         {
-          "name": "Amateur Monkey!",
+          "name": "Super Chat",
           "offerName": null,
-          "price": 50,
-          "priceFormatted": "$50.00",
+          "price": 70,
+          "priceFormatted": "$70.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "YouTube Premium Two-person",
+          "offerName": null,
+          "price": 390,
+          "priceFormatted": "$390.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Premium Lite",
+          "offerName": null,
+          "price": 160,
+          "priceFormatted": "$160.00",
           "currency": "TWD",
           "period": null
         }
@@ -65,23 +81,7 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "YESHIVA IVRA KADISHA",
-          "offerName": null,
-          "price": 199.99,
-          "priceFormatted": "₺199,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "APOYO A IVRA KADISHA",
-          "offerName": null,
-          "price": 29.99,
-          "priceFormatted": "₺29,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "King Gorilla!!!",
+          "name": "YouTube Premium",
           "offerName": null,
           "price": 159.99,
           "priceFormatted": "₺159,99",
@@ -89,18 +89,34 @@
           "period": null
         },
         {
-          "name": "Professional Monkey!",
+          "name": "YouTube Premium Family",
           "offerName": null,
-          "price": 49.99,
-          "priceFormatted": "₺49,99",
+          "price": 319.99,
+          "priceFormatted": "₺319,99",
           "currency": "TRY",
           "period": null
         },
         {
-          "name": "Amateur Monkey!",
+          "name": "Youtube Premium Family",
           "offerName": null,
-          "price": 9.99,
-          "priceFormatted": "₺9,99",
+          "price": 319.99,
+          "priceFormatted": "₺319,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Premium Lite",
+          "offerName": null,
+          "price": 99.99,
+          "priceFormatted": "₺99,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Aslan Paketi",
+          "offerName": null,
+          "price": 39.99,
+          "priceFormatted": "₺39,99",
           "currency": "TRY",
           "period": null
         }
@@ -119,42 +135,42 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "YESHIVA IVRA KADISHA",
+          "name": "YouTube Premium",
           "offerName": null,
-          "price": 2499,
-          "priceFormatted": "₹ 2,499",
+          "price": 195,
+          "priceFormatted": "₹ 195",
           "currency": "INR",
           "period": null
         },
         {
-          "name": "APOYO A IVRA KADISHA",
+          "name": "YouTube Premium Family",
           "offerName": null,
-          "price": 249,
-          "priceFormatted": "₹ 249",
+          "price": 389,
+          "priceFormatted": "₹ 389",
           "currency": "INR",
           "period": null
         },
         {
-          "name": "King Gorilla!!!",
+          "name": "Youtube Premium Family",
           "offerName": null,
-          "price": 1999,
-          "priceFormatted": "₹ 1,999",
+          "price": 389,
+          "priceFormatted": "₹ 389",
           "currency": "INR",
           "period": null
         },
         {
-          "name": "Professional Monkey!",
+          "name": "YouTube Premium Two-person",
           "offerName": null,
-          "price": 549,
-          "priceFormatted": "₹ 549",
+          "price": 289,
+          "priceFormatted": "₹ 289",
           "currency": "INR",
           "period": null
         },
         {
-          "name": "Amateur Monkey!",
+          "name": "Premium Lite",
           "offerName": null,
-          "price": 99,
-          "priceFormatted": "₹ 99",
+          "price": 119,
+          "priceFormatted": "₹ 119",
           "currency": "INR",
           "period": null
         }
@@ -173,74 +189,58 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Looke",
+          "name": "YouTube Premium",
           "offerName": null,
-          "price": 6.49,
-          "priceFormatted": "$6.49",
+          "price": 20.99,
+          "priceFormatted": "$20.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "AWE",
+          "name": "Movies & Shows",
           "offerName": null,
-          "price": 2.99,
-          "priceFormatted": "$2.99",
+          "price": 3.99,
+          "priceFormatted": "$3.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "YESHIVA IVRA KADISHA",
+          "name": "Youtube Premium Family",
           "offerName": null,
-          "price": 29.99,
-          "priceFormatted": "$29.99",
+          "price": 34.99,
+          "priceFormatted": "$34.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "APOYO A IVRA KADISHA",
+          "name": "YouTube Premium Family",
           "offerName": null,
-          "price": 7.99,
-          "priceFormatted": "$7.99",
+          "price": 34.99,
+          "priceFormatted": "$34.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "NFL Sunday Ticket+NFL RedZone",
+          "name": "Super Chat",
           "offerName": null,
-          "price": 6.99,
-          "priceFormatted": "$6.99",
+          "price": 1.99,
+          "priceFormatted": "$1.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "NFL Sunday Ticket 2026 season",
+          "name": "Super Chat",
           "offerName": null,
-          "price": 6.99,
-          "priceFormatted": "$6.99",
+          "price": 4.99,
+          "priceFormatted": "$4.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "NFL Sunday Ticket+NFL RedZone",
+          "name": "Premium Lite",
           "offerName": null,
-          "price": 159.99,
-          "priceFormatted": "$159.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "NFL Sunday Ticket 2026 season",
-          "offerName": null,
-          "price": 149.99,
-          "priceFormatted": "$149.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "King Gorilla!!!",
-          "offerName": null,
-          "price": 24.99,
-          "priceFormatted": "$24.99",
+          "price": 11.99,
+          "priceFormatted": "$11.99",
           "currency": "USD",
           "period": null
         }
@@ -259,15 +259,23 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "YESHIVA IVRA KADISHA",
+          "name": "YouTube Premium",
           "offerName": null,
-          "price": 4000,
-          "priceFormatted": "¥4,000",
+          "price": 1680,
+          "priceFormatted": "¥1,680",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "APOYO A IVRA KADISHA",
+          "name": "Super Chat",
+          "offerName": null,
+          "price": 320,
+          "priceFormatted": "¥320",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Super Chat",
           "offerName": null,
           "price": 800,
           "priceFormatted": "¥800",
@@ -275,34 +283,34 @@
           "period": null
         },
         {
-          "name": "King Gorilla!!!",
+          "name": "Youtube Premium Family",
           "offerName": null,
-          "price": 3400,
-          "priceFormatted": "¥3,400",
+          "price": 2900,
+          "priceFormatted": "¥2,900",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "Professional Monkey!",
+          "name": "Super Chat",
           "offerName": null,
-          "price": 1150,
-          "priceFormatted": "¥1,150",
+          "price": 1600,
+          "priceFormatted": "¥1,600",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "Amateur Monkey!",
+          "name": "YouTube Premium Family",
           "offerName": null,
-          "price": 400,
-          "priceFormatted": "¥400",
+          "price": 2900,
+          "priceFormatted": "¥2,900",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "Anime Times",
+          "name": "Premium Lite",
           "offerName": null,
-          "price": 500,
-          "priceFormatted": "¥500",
+          "price": 980,
+          "priceFormatted": "¥980",
           "currency": "JPY",
           "period": null
         }

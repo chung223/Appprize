@@ -3,7 +3,7 @@
   "name": "Minecraft",
   "developer": "Mojang AB",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/0b/21/790b2150-3619-9597-4b7b-9fd0aee0ae7b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-22T23:44:35.387Z",
+  "fetchedAt": "2026-12-23T23:41:29.972Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -263,18 +263,18 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 5",
-          "offerName": null,
-          "price": 569,
-          "priceFormatted": "₹ 569",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Minecraft Store Item 3",
           "offerName": null,
           "price": 339,
           "priceFormatted": "₹ 339",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Minecraft Store Item 1",
+          "offerName": null,
+          "price": 119,
+          "priceFormatted": "₹ 119",
           "currency": "INR",
           "period": null
         }

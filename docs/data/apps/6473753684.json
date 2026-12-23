@@ -2,8 +2,8 @@
   "appId": "6473753684",
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/87/b6/8387b60f-42e2-1a16-192a-1747194ca864/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-22T23:44:23.861Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/25/af/9725af2c-d78b-8a8b-a2b7-e2a0c5ef323b/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-23T23:41:19.026Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -255,14 +255,6 @@
           "period": null
         },
         {
-          "name": "250 Credits",
-          "offerName": null,
-          "price": 19900,
-          "priceFormatted": "₹ 19,900",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Usage Credits (50)",
           "offerName": null,
           "price": 4999,
@@ -272,6 +264,14 @@
         },
         {
           "name": "Usage Credits (250)",
+          "offerName": null,
+          "price": 19900,
+          "priceFormatted": "₹ 19,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "250 Credits",
           "offerName": null,
           "price": 19900,
           "priceFormatted": "₹ 19,900",
