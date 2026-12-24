@@ -3,7 +3,7 @@
   "name": "Crunchyroll",
   "developer": "Crunchyroll, LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4a/64/894a64ec-f4c3-e0d7-5d98-3ed36c958006/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-23T23:42:31.554Z",
+  "fetchedAt": "2026-12-24T23:23:36.097Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -301,20 +301,20 @@
           "period": null
         },
         {
-          "name": "Monthly Premium+ Membership",
-          "offerName": null,
-          "price": 11.99,
-          "priceFormatted": "$11.99",
-          "currency": "USD",
-          "period": "monthly"
-        },
-        {
           "name": "Mega Fan [Annual]",
           "offerName": null,
           "price": 139.99,
           "priceFormatted": "$139.99",
           "currency": "USD",
           "period": "yearly"
+        },
+        {
+          "name": "Monthly Premium+ Membership",
+          "offerName": null,
+          "price": 11.99,
+          "priceFormatted": "$11.99",
+          "currency": "USD",
+          "period": "monthly"
         },
         {
           "name": "Crunchyroll Premium Membership",
