@@ -3,7 +3,7 @@
   "name": "Minecraft",
   "developer": "Mojang AB",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/0b/21/790b2150-3619-9597-4b7b-9fd0aee0ae7b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-24T23:22:45.736Z",
+  "fetchedAt": "2026-12-25T23:22:00.927Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -247,18 +247,18 @@
           "period": null
         },
         {
-          "name": "Realms Plus: You + 10 Friends",
-          "offerName": null,
-          "price": 489,
-          "priceFormatted": "₹ 489",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Minecraft Store Item 4",
           "offerName": null,
           "price": 459,
           "priceFormatted": "₹ 459",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Realms Plus: You + 10 Friends",
+          "offerName": null,
+          "price": 489,
+          "priceFormatted": "₹ 489",
           "currency": "INR",
           "period": null
         },
@@ -271,10 +271,10 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 1",
+          "name": "Minecraft Store Item 5",
           "offerName": null,
-          "price": 119,
-          "priceFormatted": "₹ 119",
+          "price": 569,
+          "priceFormatted": "₹ 569",
           "currency": "INR",
           "period": null
         }

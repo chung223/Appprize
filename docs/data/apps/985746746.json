@@ -3,7 +3,7 @@
   "name": "Discord - 聊天、玩遊戲、消磨時間",
   "developer": "Discord Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/95/05/b1950531-ac31-ab75-92c7-ab224eb49f25/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-24T23:23:23.369Z",
+  "fetchedAt": "2026-12-25T23:22:44.316Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,20 +67,20 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro + 2 Boosts (Monthly)",
-          "offerName": null,
-          "price": 520,
-          "priceFormatted": "$520.00",
-          "currency": "TWD",
-          "period": "monthly"
-        },
-        {
           "name": "Nitro Yearly",
           "offerName": null,
           "price": 3090,
           "priceFormatted": "$3,090.00",
           "currency": "TWD",
           "period": "yearly"
+        },
+        {
+          "name": "Nitro + 2 Boosts (Monthly)",
+          "offerName": null,
+          "price": 520,
+          "priceFormatted": "$520.00",
+          "currency": "TWD",
+          "period": "monthly"
         },
         {
           "name": "Nitro + 3 Boosts (Monthly)",
@@ -198,8 +198,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "us": {
       "country": "us",
@@ -341,18 +340,18 @@
           "period": "monthly"
         },
         {
-          "name": "1 Server Boost Monthly",
-          "offerName": null,
-          "price": 500,
-          "priceFormatted": "¥500",
-          "currency": "JPY",
-          "period": "monthly"
-        },
-        {
           "name": "Nitro + 2 Boosts (Monthly)",
           "offerName": null,
           "price": 1750,
           "priceFormatted": "¥1,750",
+          "currency": "JPY",
+          "period": "monthly"
+        },
+        {
+          "name": "1 Server Boost Monthly",
+          "offerName": null,
+          "price": 500,
+          "priceFormatted": "¥500",
           "currency": "JPY",
           "period": "monthly"
         },
@@ -387,8 +386,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     }
   }
 }

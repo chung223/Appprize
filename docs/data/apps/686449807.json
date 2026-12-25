@@ -3,7 +3,7 @@
   "name": "Telegram Messenger",
   "developer": "Telegram FZ-LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/2a/6e/5d2a6e9c-0cfa-f7ca-4d53-1aa5e8704312/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-24T23:23:19.139Z",
+  "fetchedAt": "2026-12-25T23:22:39.910Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -43,18 +43,18 @@
           "period": "yearly"
         },
         {
-          "name": "500 Telegram Stars",
-          "offerName": null,
-          "price": 355,
-          "priceFormatted": "$355.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "250 Telegram Stars",
           "offerName": null,
           "price": 180,
           "priceFormatted": "$180.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "500 Telegram Stars",
+          "offerName": null,
+          "price": 355,
+          "priceFormatted": "$355.00",
           "currency": "TWD",
           "period": null
         },
@@ -207,28 +207,44 @@
           "period": null
         },
         {
-          "name": "Telegram Premium (3 Months)",
+          "name": "100 Telegram Stars",
           "offerName": null,
-          "price": 1499,
-          "priceFormatted": "₹ 1,499",
+          "price": 205,
+          "priceFormatted": "₹ 205",
           "currency": "INR",
-          "period": "monthly"
+          "period": null
         },
         {
-          "name": "Telegram Premium (1 Year)",
+          "name": "250 Telegram Stars",
           "offerName": null,
-          "price": 3999,
-          "priceFormatted": "₹ 3,999",
+          "price": 509,
+          "priceFormatted": "₹ 509",
           "currency": "INR",
-          "period": "yearly"
+          "period": null
         },
         {
-          "name": "Telegram Premium (6 Months)",
+          "name": "500 Telegram Stars",
           "offerName": null,
-          "price": 1999,
-          "priceFormatted": "₹ 1,999",
+          "price": 1019,
+          "priceFormatted": "₹ 1,019",
           "currency": "INR",
-          "period": "monthly"
+          "period": null
+        },
+        {
+          "name": "150 Telegram Stars",
+          "offerName": null,
+          "price": 305,
+          "priceFormatted": "₹ 305",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "1000 Telegram Stars",
+          "offerName": null,
+          "price": 2049,
+          "priceFormatted": "₹ 2,049",
+          "currency": "INR",
+          "period": null
         },
         {
           "name": "Telegram Premium Annual",
@@ -239,44 +255,28 @@
           "period": "yearly"
         },
         {
-          "name": "1x Premium (3 Months)",
+          "name": "1x Telegram Premium (One Week)",
           "offerName": null,
-          "price": 1499,
-          "priceFormatted": "₹ 1,499",
+          "price": 99,
+          "priceFormatted": "₹ 99",
           "currency": "INR",
-          "period": "monthly"
+          "period": "weekly"
         },
         {
-          "name": "1x Premium (6 Months)",
+          "name": "750 Telegram Stars",
           "offerName": null,
-          "price": 1999,
-          "priceFormatted": "₹ 1,999",
+          "price": 1549,
+          "priceFormatted": "₹ 1,549",
           "currency": "INR",
-          "period": "monthly"
+          "period": null
         },
         {
-          "name": "1x Premium (1 Year)",
+          "name": "350 Telegram Stars",
           "offerName": null,
-          "price": 3999,
-          "priceFormatted": "₹ 3,999",
+          "price": 709,
+          "priceFormatted": "₹ 709",
           "currency": "INR",
-          "period": "yearly"
-        },
-        {
-          "name": "5x Premium (3 Months Each)",
-          "offerName": null,
-          "price": 7900,
-          "priceFormatted": "₹ 7,900",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
-          "name": "5x Premium (6 Months Each)",
-          "offerName": null,
-          "price": 9900,
-          "priceFormatted": "₹ 9,900",
-          "currency": "INR",
-          "period": "monthly"
+          "period": null
         }
       ],
       "appPrice": {
@@ -451,20 +451,20 @@
           "period": null
         },
         {
-          "name": "1x Telegram Premium (One Week)",
-          "offerName": null,
-          "price": 200,
-          "priceFormatted": "¥200",
-          "currency": "JPY",
-          "period": "weekly"
-        },
-        {
           "name": "150 Telegram Stars",
           "offerName": null,
           "price": 480,
           "priceFormatted": "¥480",
           "currency": "JPY",
           "period": null
+        },
+        {
+          "name": "1x Telegram Premium (One Week)",
+          "offerName": null,
+          "price": 200,
+          "priceFormatted": "¥200",
+          "currency": "JPY",
+          "period": "weekly"
         }
       ],
       "appPrice": {

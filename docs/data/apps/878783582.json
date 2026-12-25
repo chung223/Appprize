@@ -3,7 +3,7 @@
   "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
   "developer": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/8e/a4/798ea4a8-dc26-2225-297f-1412f47041dc/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-24T23:23:30.139Z",
+  "fetchedAt": "2026-12-25T23:22:54.047Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -137,14 +137,6 @@
           "period": null
         },
         {
-          "name": "Premium Monthly 40GB",
-          "offerName": null,
-          "price": 42.99,
-          "priceFormatted": "₺42,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
           "name": "AI Credit Plan",
           "offerName": null,
           "price": 249.99,
@@ -153,12 +145,28 @@
           "period": null
         },
         {
+          "name": "Premium Monthly 40GB",
+          "offerName": null,
+          "price": 42.99,
+          "priceFormatted": "₺42,99",
+          "currency": "TRY",
+          "period": "monthly"
+        },
+        {
           "name": "Premium Yearly 40GB",
           "offerName": null,
           "price": 214.99,
           "priceFormatted": "₺214,99",
           "currency": "TRY",
           "period": "yearly"
+        },
+        {
+          "name": "Premium Monthly 100GB",
+          "offerName": null,
+          "price": 84.99,
+          "priceFormatted": "₺84,99",
+          "currency": "TRY",
+          "period": "monthly"
         }
       ],
       "appPrice": {
@@ -247,12 +255,12 @@
           "period": "monthly"
         },
         {
-          "name": "Premium Yearly 40GB",
+          "name": "Photo enhancer & erase objects",
           "offerName": null,
-          "price": 999,
-          "priceFormatted": "₹ 999",
+          "price": 4499,
+          "priceFormatted": "₹ 4,499",
           "currency": "INR",
-          "period": "yearly"
+          "period": null
         }
       ],
       "appPrice": {
