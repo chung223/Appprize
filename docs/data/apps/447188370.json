@@ -2,8 +2,8 @@
   "appId": "447188370",
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/a4/64/73a464d5-6e1b-c96e-eb5a-7b3b9c04ae0e/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-25T23:23:16.290Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/c9/c4/b7c9c49e-66f1-84ba-e033-3ed56a98e283/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2026-12-26T22:41:26.301Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -153,12 +153,12 @@
           "period": "monthly"
         },
         {
-          "name": "Snapchat+ Annual Plan",
+          "name": "Snapstreak Restore",
           "offerName": null,
-          "price": 699.99,
-          "priceFormatted": "₺699,99",
+          "price": 99.99,
+          "priceFormatted": "₺99,99",
           "currency": "TRY",
-          "period": "yearly"
+          "period": null
         }
       ],
       "appPrice": {

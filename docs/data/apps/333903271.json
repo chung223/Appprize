@@ -3,7 +3,7 @@
   "name": "X（前身為Twitter）",
   "developer": "X Corp.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/5d/91/ed5d9182-c8a1-bd9a-5ea5-9b081bfc6c42/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-25T23:22:49.449Z",
+  "fetchedAt": "2026-12-26T22:40:55.818Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -403,20 +403,20 @@
           "period": "monthly"
         },
         {
-          "name": "投稿を1,500円でプロモーションする",
-          "offerName": null,
-          "price": 1500,
-          "priceFormatted": "¥1,500",
-          "currency": "JPY",
-          "period": null
-        },
-        {
           "name": "X Premium (Annual)",
           "offerName": null,
           "price": 12700,
           "priceFormatted": "¥12,700",
           "currency": "JPY",
           "period": "yearly"
+        },
+        {
+          "name": "投稿を1,500円でプロモーションする",
+          "offerName": null,
+          "price": 1500,
+          "priceFormatted": "¥1,500",
+          "currency": "JPY",
+          "period": null
         },
         {
           "name": "X Premium Plus (Monthly)",

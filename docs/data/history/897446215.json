@@ -44,7 +44,12 @@
     "母の日の画像パック#0": "母の日の画像パック",
     "ai project pack#0": "AI Project Pack",
     "ai project pack#1": "AI Project Pack",
-    "ai project pack#2": "AI Project Pack"
+    "ai project pack#2": "AI Project Pack",
+    "ai top up#1": "AI Top-up",
+    "ai top up#2": "AI Top-up",
+    "ai top up#3": "AI Top-up",
+    "canva可畫高級版 按月付費#0": "Canva可畫高級版 - 按月付費",
+    "canva可畫團隊版 按月付費#0": "Canva可畫團隊版-按月付費"
   },
   "entries": [
     {
@@ -1573,6 +1578,78 @@
             "canva credit#0": 60,
             "canva 商用版 年繳#0": 6300,
             "canva 團隊版 月繳#0": 780
+          }
+        },
+        "tr": {
+          "app": null,
+          "plans": {
+            "canva pro monthly#0": 99.99,
+            "canva pro monthly#1": 239.99,
+            "canva business monthly#0": 339.99,
+            "canva pro yearly#0": 849.99,
+            "canva pro yearly#1": 1919.99,
+            "canva teams monthly#0": 239.99,
+            "canva business yearly#0": 3399.99,
+            "canva credit#0": 119.99
+          }
+        },
+        "in": {
+          "app": null,
+          "plans": {
+            "canva pro monthly#0": 499,
+            "canva pro monthly#1": 500,
+            "canva business monthly#0": 650,
+            "canva business monthly#1": 679,
+            "canva pro yearly#0": 3999,
+            "canva pro yearly#1": 4000,
+            "canva credit#0": 199,
+            "canva business yearly#0": 6800
+          }
+        },
+        "us": {
+          "app": null,
+          "plans": {
+            "canva pro monthly#0": 14.99,
+            "canva pro monthly#1": 15,
+            "canva pro monthly#2": 18,
+            "canva business monthly#0": 25,
+            "canva credit#0": 1.99,
+            "canva pro yearly#0": 119.99,
+            "canva pro yearly#1": 143.99,
+            "canva credit 2 pack#0": 2.99,
+            "canva teams monthly#0": 30
+          }
+        },
+        "jp": {
+          "app": null,
+          "plans": {
+            "canva pro 月ごと#0": 1180,
+            "canvaビジネス 月額#0": 1880,
+            "canva pro 年間#0": 8300,
+            "canva pro 年間#1": 11800,
+            "canva credit#0": 300,
+            "canvaビジネス 年額#0": 18800,
+            "canva credit 2 pack#0": 500
+          }
+        }
+      }
+    },
+    {
+      "d": "2026-12-26",
+      "c": {
+        "tw": {
+          "app": null,
+          "plans": {
+            "ai top up#0": 320,
+            "ai top up#1": 930,
+            "ai top up#2": 2300,
+            "ai top up#3": 4650,
+            "canva可画团队版 按月付费#0": 220,
+            "canva可畫高級版 按月付費#0": 120,
+            "canva可畫團隊版 按月付費#0": 120,
+            "canva 商用版 年繳#0": 6000,
+            "canva pro 年約方案#0": 3600,
+            "canva 商用版 月繳#0": 630
           }
         },
         "tr": {

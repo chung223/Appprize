@@ -3,7 +3,7 @@
   "name": "LINE",
   "developer": "LY Corporation",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/8b/b6/348bb60b-73ed-3b8f-66df-801d278bb9e9/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-25T23:22:19.850Z",
+  "fetchedAt": "2026-12-26T22:40:21.334Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -129,18 +129,18 @@
           "period": null
         },
         {
-          "name": "500 LINE Coin",
-          "offerName": null,
-          "price": 359.99,
-          "priceFormatted": "₺359,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "150 LINE Coin",
           "offerName": null,
           "price": 139.99,
           "priceFormatted": "₺139,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "500 LINE Coin",
+          "offerName": null,
+          "price": 359.99,
+          "priceFormatted": "₺359,99",
           "currency": "TRY",
           "period": null
         },
@@ -169,18 +169,18 @@
           "period": "monthly"
         },
         {
-          "name": "Monthly Plan",
-          "offerName": null,
-          "price": 249.99,
-          "priceFormatted": "₺249,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
           "name": "800 LINE Coin",
           "offerName": null,
           "price": 559.99,
           "priceFormatted": "₺559,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "70 LINE Coin",
+          "offerName": null,
+          "price": 61.99,
+          "priceFormatted": "₺61,99",
           "currency": "TRY",
           "period": null
         }
@@ -231,20 +231,20 @@
           "period": null
         },
         {
-          "name": "Monthly Plan",
-          "offerName": null,
-          "price": 499,
-          "priceFormatted": "₹ 499",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
           "name": "150 LINE Coin",
           "offerName": null,
           "price": 269,
           "priceFormatted": "₹ 269",
           "currency": "INR",
           "period": null
+        },
+        {
+          "name": "Monthly Plan",
+          "offerName": null,
+          "price": 499,
+          "priceFormatted": "₹ 499",
+          "currency": "INR",
+          "period": "monthly"
         },
         {
           "name": "70 LINE Coin",

@@ -3,7 +3,7 @@
   "name": "Canva: AI設計與創作、照片 編輯、影片 編輯",
   "developer": "Canva Pty Ltd",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/70/da/d770da8d-aa59-6792-cb1a-485f4446458c/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-25T23:23:11.257Z",
+  "fetchedAt": "2026-12-26T22:41:19.587Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -11,42 +11,66 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Canva Pro - 月繳",
+          "name": "AI Top-up",
           "offerName": null,
-          "price": 340,
-          "priceFormatted": "$340.00",
+          "price": 4650,
+          "priceFormatted": "$4,650.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "AI Top-up",
+          "offerName": null,
+          "price": 2300,
+          "priceFormatted": "$2,300.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "AI Top-up",
+          "offerName": null,
+          "price": 930,
+          "priceFormatted": "$930.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Canva可画团队版-按月付费",
+          "offerName": null,
+          "price": 220,
+          "priceFormatted": "$220.00",
           "currency": "TWD",
           "period": "monthly"
         },
         {
-          "name": "Canva Pro - 月繳",
+          "name": "Canva可畫高級版 - 按月付費",
           "offerName": null,
-          "price": 450,
-          "priceFormatted": "$450.00",
+          "price": 120,
+          "priceFormatted": "$120.00",
           "currency": "TWD",
           "period": "monthly"
         },
         {
-          "name": "Canva - 商用版：月繳",
+          "name": "Canva可畫團隊版-按月付費",
           "offerName": null,
-          "price": 630,
-          "priceFormatted": "$630.00",
+          "price": 120,
+          "priceFormatted": "$120.00",
           "currency": "TWD",
           "period": "monthly"
         },
         {
-          "name": "Canva Pro - 年約方案",
+          "name": "AI Top-up",
           "offerName": null,
-          "price": 3190,
-          "priceFormatted": "$3,190.00",
+          "price": 320,
+          "priceFormatted": "$320.00",
           "currency": "TWD",
-          "period": "yearly"
+          "period": null
         },
         {
-          "name": "Canva Pro - 年約方案",
+          "name": "Canva - 商用版：年繳",
           "offerName": null,
-          "price": 3200,
-          "priceFormatted": "$3,200.00",
+          "price": 6000,
+          "priceFormatted": "$6,000.00",
           "currency": "TWD",
           "period": "yearly"
         },
@@ -59,26 +83,10 @@
           "period": "yearly"
         },
         {
-          "name": "Canva Credit",
+          "name": "Canva - 商用版：月繳",
           "offerName": null,
-          "price": 60,
-          "priceFormatted": "$60.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
-          "name": "Canva - 商用版：年繳",
-          "offerName": null,
-          "price": 6300,
-          "priceFormatted": "$6,300.00",
-          "currency": "TWD",
-          "period": "yearly"
-        },
-        {
-          "name": "Canva 團隊版 - 月繳",
-          "offerName": null,
-          "price": 780,
-          "priceFormatted": "$780.00",
+          "price": 630,
+          "priceFormatted": "$630.00",
           "currency": "TWD",
           "period": "monthly"
         }

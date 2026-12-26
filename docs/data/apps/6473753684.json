@@ -3,7 +3,7 @@
   "name": "Claude by Anthropic",
   "developer": "Anthropic PBC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/96/30/169630d9-7d71-d0f6-66f4-7883a3257dd8/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-25T23:21:51.743Z",
+  "fetchedAt": "2026-12-26T22:39:47.690Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -309,20 +309,20 @@
           "period": "monthly"
         },
         {
-          "name": "20 Credits",
-          "offerName": null,
-          "price": 20,
-          "priceFormatted": "$20.00",
-          "currency": "USD",
-          "period": null
-        },
-        {
           "name": "Claude Ultra - Monthly",
           "offerName": null,
           "price": 249.99,
           "priceFormatted": "$249.99",
           "currency": "USD",
           "period": "monthly"
+        },
+        {
+          "name": "20 Credits",
+          "offerName": null,
+          "price": 20,
+          "priceFormatted": "$20.00",
+          "currency": "USD",
+          "period": null
         },
         {
           "name": "Claude Pro - Annual",
