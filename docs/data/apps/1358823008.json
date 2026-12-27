@@ -3,7 +3,7 @@
   "name": "Flighty – Live Flight Tracker",
   "developer": "Flighty LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/22/9c/3e229c35-6d18-a15a-2c9a-a42613d1dce5/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-26T22:41:50.478Z",
+  "fetchedAt": "2026-12-27T22:50:23.003Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -97,46 +97,6 @@
           "period": null
         },
         {
-          "name": "Pro Annual Savings",
-          "offerName": null,
-          "price": 999,
-          "priceFormatted": "₺999,00",
-          "currency": "TRY",
-          "period": "yearly"
-        },
-        {
-          "name": "Flexible Monthly",
-          "offerName": null,
-          "price": 449.99,
-          "priceFormatted": "₺449,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
-          "name": "Annual Savings (Family)",
-          "offerName": null,
-          "price": 1999.99,
-          "priceFormatted": "₺1.999,99",
-          "currency": "TRY",
-          "period": "yearly"
-        },
-        {
-          "name": "Lifetime",
-          "offerName": null,
-          "price": 4999.99,
-          "priceFormatted": "₺4.999,99",
-          "currency": "TRY",
-          "period": "lifetime"
-        },
-        {
-          "name": "Flexible Monthly (Family)",
-          "offerName": null,
-          "price": 699.99,
-          "priceFormatted": "₺699,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
           "name": "Add Family to Lifetime",
           "offerName": null,
           "price": 11999.99,
@@ -151,6 +111,46 @@
           "priceFormatted": "₺29.999,99",
           "currency": "TRY",
           "period": "lifetime"
+        },
+        {
+          "name": "Annual Savings (Family)",
+          "offerName": null,
+          "price": 1999.99,
+          "priceFormatted": "₺1.999,99",
+          "currency": "TRY",
+          "period": "yearly"
+        },
+        {
+          "name": "Flexible Monthly (Family)",
+          "offerName": null,
+          "price": 699.99,
+          "priceFormatted": "₺699,99",
+          "currency": "TRY",
+          "period": "monthly"
+        },
+        {
+          "name": "Lifetime",
+          "offerName": null,
+          "price": 4999.99,
+          "priceFormatted": "₺4.999,99",
+          "currency": "TRY",
+          "period": "lifetime"
+        },
+        {
+          "name": "Pro Annual Savings",
+          "offerName": null,
+          "price": 999,
+          "priceFormatted": "₺999,00",
+          "currency": "TRY",
+          "period": "yearly"
+        },
+        {
+          "name": "Flexible Monthly",
+          "offerName": null,
+          "price": 449.99,
+          "priceFormatted": "₺449,99",
+          "currency": "TRY",
+          "period": "monthly"
         }
       ],
       "appPrice": {

@@ -30,7 +30,8 @@
     "basket of gems#2": "Basket of Gems",
     "chest of gems#1": "Chest of Gems",
     "barrel of gems#0": "Barrel of Gems",
-    "holiday avatar bundle#0": "Holiday Avatar Bundle"
+    "holiday avatar bundle#0": "Holiday Avatar Bundle",
+    "super duolingo#6": "Super Duolingo"
   },
   "entries": [
     {
@@ -4690,6 +4691,74 @@
             "super duolingo#0": 9900,
             "super duolingo#1": 11400,
             "super duolingo#2": 14200,
+            "ジェムいっぱいのタル 1200#0": 800,
+            "ジェムの荷車 3000#0": 1500
+          }
+        }
+      }
+    },
+    {
+      "d": "2026-12-27",
+      "c": {
+        "tw": {
+          "app": null,
+          "plans": {
+            "super duolingo#0": 1530,
+            "super duolingo#1": 1760,
+            "super duolingo#2": 1800,
+            "super duolingo#3": 2650,
+            "super duolingo#4": 3300,
+            "一桶宝石 1200#0": 150
+          }
+        },
+        "tr": {
+          "app": null,
+          "plans": {
+            "super duolingo#0": 139.99,
+            "super duolingo#1": 169.99,
+            "super duolingo#2": 329.99,
+            "super duolingo#3": 609.99,
+            "super duolingo#4": 619,
+            "super duolingo#5": 969.99,
+            "super duolingo#6": 1209.99,
+            "super duolingo family plan#0": 1439.99
+          }
+        },
+        "in": {
+          "app": null,
+          "plans": {
+            "super duolingo#0": 199,
+            "super duolingo#1": 215,
+            "super duolingo#2": 929,
+            "super duolingo#3": 950,
+            "super duolingo#4": 1199,
+            "super duolingo#5": 1379,
+            "super duolingo#6": 1749
+          }
+        },
+        "us": {
+          "app": null,
+          "plans": {
+            "barrel of gems 1200#0": 4.99,
+            "super duolingo#0": 9.99,
+            "super duolingo#1": 12.99,
+            "super duolingo#2": 59.99,
+            "super duolingo#3": 83.99,
+            "super duolingo#4": 95.99,
+            "super duolingo#5": 119.99,
+            "cart of gems 3000#0": 9.99,
+            "cart of gems 6500#0": 19.99,
+            "chest of gems#0": 0.99
+          }
+        },
+        "jp": {
+          "app": null,
+          "plans": {
+            "super duolingo#0": 7890,
+            "super duolingo#1": 9600,
+            "super duolingo#2": 9900,
+            "super duolingo#3": 11400,
+            "super duolingo#4": 14200,
             "ジェムいっぱいのタル 1200#0": 800,
             "ジェムの荷車 3000#0": 1500
           }

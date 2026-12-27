@@ -3,7 +3,7 @@
   "name": "多鄰國 - 極速學外語",
   "developer": "Duolingo, Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/2b/f2/302bf288-e09c-74ef-5c8a-d2a88db696a5/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-26T22:39:40.044Z",
+  "fetchedAt": "2026-12-27T22:48:22.764Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -37,6 +37,14 @@
         {
           "name": "Super Duolingo",
           "offerName": null,
+          "price": 1800,
+          "priceFormatted": "$1,800.00",
+          "currency": "TWD",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
           "price": 1760,
           "priceFormatted": "$1,760.00",
           "currency": "TWD",
@@ -47,14 +55,6 @@
           "offerName": null,
           "price": 150,
           "priceFormatted": "$150.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
-          "name": "Super Duolingo - Family Plan",
-          "offerName": null,
-          "price": 3590,
-          "priceFormatted": "$3,590.00",
           "currency": "TWD",
           "period": null
         }
@@ -77,6 +77,14 @@
           "offerName": null,
           "price": 1209.99,
           "priceFormatted": "₺1.209,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 609.99,
+          "priceFormatted": "₺609,99",
           "currency": "TRY",
           "period": null
         },
@@ -113,6 +121,14 @@
           "period": null
         },
         {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 619,
+          "priceFormatted": "₺619,00",
+          "currency": "TRY",
+          "period": null
+        },
+        {
           "name": "Super Duolingo - Family Plan",
           "offerName": null,
           "price": 1439.99,
@@ -134,6 +150,14 @@
       "currency": "INR",
       "unavailable": false,
       "inApps": [
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 929,
+          "priceFormatted": "₹ 929",
+          "currency": "INR",
+          "period": null
+        },
         {
           "name": "Super Duolingo",
           "offerName": null,
@@ -163,6 +187,14 @@
           "offerName": null,
           "price": 215,
           "priceFormatted": "₹ 215",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 950,
+          "priceFormatted": "₹ 950",
           "currency": "INR",
           "period": null
         },
@@ -207,16 +239,16 @@
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 119.99,
-          "priceFormatted": "$119.99",
+          "price": 83.99,
+          "priceFormatted": "$83.99",
           "currency": "USD",
           "period": null
         },
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 83.99,
-          "priceFormatted": "$83.99",
+          "price": 119.99,
+          "priceFormatted": "$119.99",
           "currency": "USD",
           "period": null
         },
@@ -233,6 +265,14 @@
           "offerName": null,
           "price": 19.99,
           "priceFormatted": "$19.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 59.99,
+          "priceFormatted": "$59.99",
           "currency": "USD",
           "period": null
         },
@@ -299,10 +339,26 @@
           "period": null
         },
         {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 9600,
+          "priceFormatted": "¥9,600",
+          "currency": "JPY",
+          "period": null
+        },
+        {
           "name": "ジェムいっぱいのタル (1200)",
           "offerName": null,
           "price": 800,
           "priceFormatted": "¥800",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 7890,
+          "priceFormatted": "¥7,890",
           "currency": "JPY",
           "period": null
         },
