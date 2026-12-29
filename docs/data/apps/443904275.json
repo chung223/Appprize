@@ -3,7 +3,7 @@
   "name": "LINE",
   "developer": "LY Corporation",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/8b/b6/348bb60b-73ed-3b8f-66df-801d278bb9e9/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-27T22:48:59.584Z",
+  "fetchedAt": "2026-12-29T02:15:35.138Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -67,20 +67,20 @@
           "period": null
         },
         {
-          "name": "70 LINE Coin",
-          "offerName": null,
-          "price": 49,
-          "priceFormatted": "$49.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
           "name": "月租方案（進階型）LINE 10.21.0+",
           "offerName": null,
           "price": 120,
           "priceFormatted": "$120.00",
           "currency": "TWD",
           "period": "monthly"
+        },
+        {
+          "name": "70 LINE Coin",
+          "offerName": null,
+          "price": 49,
+          "priceFormatted": "$49.00",
+          "currency": "TWD",
+          "period": null
         },
         {
           "name": "學生方案（進階型）LINE 10.21.0+",
@@ -247,18 +247,18 @@
           "period": null
         },
         {
-          "name": "70 LINE Coin",
-          "offerName": null,
-          "price": 99,
-          "priceFormatted": "₹ 99",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "800 LINE Coin",
           "offerName": null,
           "price": 1099,
           "priceFormatted": "₹ 1,099",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "70 LINE Coin",
+          "offerName": null,
+          "price": 99,
+          "priceFormatted": "₹ 99",
           "currency": "INR",
           "period": null
         },
