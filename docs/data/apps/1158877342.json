@@ -3,7 +3,7 @@
   "name": "Grammarly: AI Keyboard & Voice",
   "developer": "Superhuman Platform Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/39/1a/34391afe-d25e-3206-4515-e1da6ed14ae2/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-29T02:16:48.273Z",
+  "fetchedAt": "2026-12-30T00:17:26.113Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -165,7 +165,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "us": {
       "country": "us",

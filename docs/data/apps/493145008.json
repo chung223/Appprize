@@ -3,7 +3,7 @@
   "name": "Headspace: Sleep & Meditation",
   "developer": "Headspace Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b1/7b/56/b17b5600-124d-2264-33fd-d1d37d8586b1/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-29T02:16:53.826Z",
+  "fetchedAt": "2026-12-30T00:17:31.494Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -73,22 +73,6 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Monthly Subscription",
-          "offerName": null,
-          "price": 34.99,
-          "priceFormatted": "₺34,99",
-          "currency": "TRY",
-          "period": "monthly"
-        },
-        {
-          "name": "Annual Subscription",
-          "offerName": null,
-          "price": 249.99,
-          "priceFormatted": "₺249,99",
-          "currency": "TRY",
-          "period": "yearly"
-        },
-        {
           "name": "Headspace",
           "offerName": null,
           "price": 34.99,
@@ -105,20 +89,12 @@
           "period": null
         },
         {
-          "name": "Headspace Plus",
+          "name": "Lifetime Subscription",
           "offerName": null,
-          "price": 34.99,
-          "priceFormatted": "₺34,99",
+          "price": 24999.99,
+          "priceFormatted": "₺24.999,99",
           "currency": "TRY",
-          "period": null
-        },
-        {
-          "name": "Monthly Subscription",
-          "offerName": null,
-          "price": 142.99,
-          "priceFormatted": "₺142,99",
-          "currency": "TRY",
-          "period": "monthly"
+          "period": "lifetime"
         },
         {
           "name": "Headspace",
@@ -129,10 +105,26 @@
           "period": null
         },
         {
-          "name": "Headspace Plus",
+          "name": "Headspace",
           "offerName": null,
-          "price": 244.99,
-          "priceFormatted": "₺244,99",
+          "price": 329.99,
+          "priceFormatted": "₺329,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Headspace",
+          "offerName": null,
+          "price": 254.99,
+          "priceFormatted": "₺254,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "Headspace",
+          "offerName": null,
+          "price": 45.99,
+          "priceFormatted": "₺45,99",
           "currency": "TRY",
           "period": null
         }

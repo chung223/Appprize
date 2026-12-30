@@ -3,7 +3,7 @@
   "name": "Canva: AI設計與創作、照片 編輯、影片 編輯",
   "developer": "Canva Pty Ltd",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/70/da/d770da8d-aa59-6792-cb1a-485f4446458c/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-29T02:16:35.022Z",
+  "fetchedAt": "2026-12-30T00:17:13.035Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -175,46 +175,6 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Canva Pro - Monthly",
-          "offerName": null,
-          "price": 500,
-          "priceFormatted": "₹ 500",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
-          "name": "Canva Pro - Monthly",
-          "offerName": null,
-          "price": 499,
-          "priceFormatted": "₹ 499",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
-          "name": "Canva Business - Monthly",
-          "offerName": null,
-          "price": 679,
-          "priceFormatted": "₹ 679",
-          "currency": "INR",
-          "period": "monthly"
-        },
-        {
-          "name": "Canva Pro - Yearly",
-          "offerName": null,
-          "price": 4000,
-          "priceFormatted": "₹ 4,000",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
-          "name": "Canva Pro - Yearly",
-          "offerName": null,
-          "price": 3999,
-          "priceFormatted": "₹ 3,999",
-          "currency": "INR",
-          "period": "yearly"
-        },
-        {
           "name": "Canva Credit",
           "offerName": null,
           "price": 199,
@@ -223,20 +183,76 @@
           "period": null
         },
         {
-          "name": "Canva Business - Yearly",
+          "name": "Canva Credit 2 Pack",
           "offerName": null,
-          "price": 6800,
-          "priceFormatted": "₹ 6,800",
+          "price": 299,
+          "priceFormatted": "₹ 299",
           "currency": "INR",
-          "period": "yearly"
+          "period": null
         },
         {
-          "name": "Canva Business - Monthly",
+          "name": "Canva Credit 3 Pack",
           "offerName": null,
-          "price": 650,
-          "priceFormatted": "₹ 650",
+          "price": 399,
+          "priceFormatted": "₹ 399",
           "currency": "INR",
-          "period": "monthly"
+          "period": null
+        },
+        {
+          "name": "Canva Credit 5 Pack",
+          "offerName": null,
+          "price": 599,
+          "priceFormatted": "₹ 599",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Canva Credit 10 Pack",
+          "offerName": null,
+          "price": 999,
+          "priceFormatted": "₹ 999",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Canva Credit 20 Pack",
+          "offerName": null,
+          "price": 2299,
+          "priceFormatted": "₹ 2,299",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Canva Credit 50 Pack",
+          "offerName": null,
+          "price": 5900,
+          "priceFormatted": "₹ 5,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Canva Credit 100 Pack",
+          "offerName": null,
+          "price": 9900,
+          "priceFormatted": "₹ 9,900",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Wedding Invitation Image Pack",
+          "offerName": null,
+          "price": 99,
+          "priceFormatted": "₹ 99",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Mother's Day Pack",
+          "offerName": null,
+          "price": 99,
+          "priceFormatted": "₹ 99",
+          "currency": "INR",
+          "period": null
         }
       ],
       "appPrice": {
@@ -357,16 +373,16 @@
         {
           "name": "Canva Pro - 年間",
           "offerName": null,
-          "price": 8300,
-          "priceFormatted": "¥8,300",
+          "price": 11800,
+          "priceFormatted": "¥11,800",
           "currency": "JPY",
           "period": "yearly"
         },
         {
           "name": "Canva Pro - 年間",
           "offerName": null,
-          "price": 11800,
-          "priceFormatted": "¥11,800",
+          "price": 8300,
+          "priceFormatted": "¥8,300",
           "currency": "JPY",
           "period": "yearly"
         },

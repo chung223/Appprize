@@ -3,7 +3,7 @@
   "name": "YouTube",
   "developer": "Google LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/f3/2f/d9f32f63-d84f-90f1-056b-ee99c98c96d6/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-29T02:14:40.587Z",
+  "fetchedAt": "2026-12-30T00:15:21.937Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -59,10 +59,10 @@
           "period": null
         },
         {
-          "name": "Premium Lite",
+          "name": "Super Chat",
           "offerName": null,
-          "price": 160,
-          "priceFormatted": "$160.00",
+          "price": 170,
+          "priceFormatted": "$170.00",
           "currency": "TWD",
           "period": null
         }

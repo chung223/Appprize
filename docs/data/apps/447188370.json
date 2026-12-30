@@ -3,7 +3,7 @@
   "name": "Snapchat：與好友聊天",
   "developer": "Snap, Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/c9/c4/b7c9c49e-66f1-84ba-e033-3ed56a98e283/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-29T02:16:41.470Z",
+  "fetchedAt": "2026-12-30T00:17:19.662Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -51,7 +51,7 @@
           "period": null
         },
         {
-          "name": "Lens+",
+          "name": "Snapstreak Restore",
           "offerName": null,
           "price": 290,
           "priceFormatted": "$290.00",
@@ -67,18 +67,18 @@
           "period": null
         },
         {
-          "name": "Snapstreak Restore",
+          "name": "Lens+",
           "offerName": null,
-          "price": 210,
-          "priceFormatted": "$210.00",
+          "price": 290,
+          "priceFormatted": "$290.00",
           "currency": "TWD",
           "period": null
         },
         {
           "name": "Snapstreak Restore",
           "offerName": null,
-          "price": 290,
-          "priceFormatted": "$290.00",
+          "price": 210,
+          "priceFormatted": "$210.00",
           "currency": "TWD",
           "period": null
         }
