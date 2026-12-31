@@ -3,7 +3,7 @@
   "name": "LINE",
   "developer": "LY Corporation",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/8b/b6/348bb60b-73ed-3b8f-66df-801d278bb9e9/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-30T00:16:14.343Z",
+  "fetchedAt": "2026-12-31T00:23:42.080Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -129,18 +129,18 @@
           "period": null
         },
         {
-          "name": "500 LINE Coin",
-          "offerName": null,
-          "price": 359.99,
-          "priceFormatted": "₺359,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "150 LINE Coin",
           "offerName": null,
           "price": 139.99,
           "priceFormatted": "₺139,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "500 LINE Coin",
+          "offerName": null,
+          "price": 359.99,
+          "priceFormatted": "₺359,99",
           "currency": "TRY",
           "period": null
         },
@@ -263,10 +263,10 @@
           "period": null
         },
         {
-          "name": "1600 LINE Coin",
+          "name": "スタンダード",
           "offerName": null,
-          "price": 1999,
-          "priceFormatted": "₹ 1,999",
+          "price": 399,
+          "priceFormatted": "₹ 399",
           "currency": "INR",
           "period": null
         }

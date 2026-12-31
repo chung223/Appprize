@@ -31,7 +31,14 @@
     "redstone specialists skin pack#0": "Redstone Specialists - Skin Pack",
     "journey to the west skin pack#0": "Journey to the West - Skin Pack",
     "story mode skin pack#0": "Story Mode - Skin Pack",
-    "biome settlers skin pack 2#0": "Biome Settlers - Skin Pack 2"
+    "biome settlers skin pack 2#0": "Biome Settlers - Skin Pack 2",
+    "marketplace pass full#0": "Marketplace Pass Full",
+    "the incredibles#0": "The Incredibles",
+    "marketplace pass w trial#0": "Marketplace Pass w/trial",
+    "minecraft store item 49#0": "Minecraft Store Item 49",
+    "minecraft store item 47#0": "Minecraft Store Item 47",
+    "minecraft store item 48#0": "Minecraft Store Item 48",
+    "minecraft store item 46#0": "Minecraft Store Item 46"
   },
   "entries": [
     {
@@ -8288,6 +8295,85 @@
             "minecraft store item 3#0": 2.99,
             "realms plus you + 10 friends#0": 7.99,
             "minecraft store item 8#0": 7.99
+          }
+        },
+        "jp": {
+          "app": 1300,
+          "plans": {
+            "realms plus 10 friends w trial#0": 960,
+            "realms monthly subscription you + 2 friends#0": 480,
+            "minecraft store item 2#0": 330,
+            "realms plus you + 10 friends#0": 960,
+            "minecraft store item 6#0": 990,
+            "minecraft store item 3#0": 550,
+            "minecraft store item 4#0": 660,
+            "minecraft store item 10#0": 1650,
+            "minecraft store item 5#0": 880
+          }
+        }
+      }
+    },
+    {
+      "d": "2026-12-31",
+      "c": {
+        "tw": {
+          "app": 235,
+          "plans": {
+            "minecraft store item 2#0": 70,
+            "realms plus 10 friends w trial#0": 240,
+            "minecraft store item 6#0": 205,
+            "realms monthly subscription you + 2 friends#0": 120,
+            "minecraft store item 3#0": 105,
+            "realms plus you + 10 friends#0": 240,
+            "minecraft store item 10#0": 335,
+            "minecraft store item 4#0": 135,
+            "minecraft store item 5#0": 170,
+            "marketplace pass trial#0": 120
+          }
+        },
+        "tr": {
+          "app": 114.99,
+          "plans": {
+            "realms plus 10 friends w trial#0": 20.99,
+            "realms monthly subscription you + 2 friends#0": 10.49,
+            "realms plus you + 10 friends#0": 20.99,
+            "minecraft store item 2#0": 114.99,
+            "minecraft store item 6#0": 339.99,
+            "marketplace pass trial#0": 129.99,
+            "minecraft store item 3#0": 169.99,
+            "minecraft store item 4#0": 224.99,
+            "minecraft store item 10#0": 559.99,
+            "minecraft store item 1#0": 56.99
+          }
+        },
+        "in": {
+          "app": 40,
+          "plans": {
+            "realms plus 10 friends w trial#0": 489,
+            "minecraft store item 2#0": 229,
+            "realms monthly subscription you + 2 friends#0": 249,
+            "minecraft store item 6#0": 679,
+            "minecraft store item 10#0": 1129,
+            "marketplace pass trial#0": 399,
+            "realms plus you + 10 friends#0": 489,
+            "minecraft store item 4#0": 459,
+            "minecraft store item 5#0": 569,
+            "minecraft store item 3#0": 339
+          }
+        },
+        "us": {
+          "app": 6.99,
+          "plans": {
+            "explorer starter pack#0": 9.99,
+            "farming starter pack#0": 5.99,
+            "marketplace pass full#0": 3.99,
+            "marketplace pass trial#0": 3.99,
+            "the incredibles#0": 7.99,
+            "marketplace pass w trial#0": 3.99,
+            "minecraft store item 49#0": 48.99,
+            "minecraft store item 47#0": 46.99,
+            "minecraft store item 48#0": 47.99,
+            "minecraft store item 46#0": 45.99
           }
         },
         "jp": {

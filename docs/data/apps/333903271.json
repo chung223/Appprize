@@ -3,7 +3,7 @@
   "name": "X（前身為Twitter）",
   "developer": "X Corp.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/5d/91/ed5d9182-c8a1-bd9a-5ea5-9b081bfc6c42/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-30T00:16:49.399Z",
+  "fetchedAt": "2026-12-31T00:24:21.224Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -473,8 +473,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     }
   }
 }

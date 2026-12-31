@@ -3,7 +3,7 @@
   "name": "Minecraft",
   "developer": "Mojang AB",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/0b/21/790b2150-3619-9597-4b7b-9fd0aee0ae7b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-30T00:15:53.767Z",
+  "fetchedAt": "2026-12-31T00:23:19.677Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -247,18 +247,18 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 4",
-          "offerName": null,
-          "price": 459,
-          "priceFormatted": "₹ 459",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "Realms Plus: You + 10 Friends",
           "offerName": null,
           "price": 489,
           "priceFormatted": "₹ 489",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "Minecraft Store Item 4",
+          "offerName": null,
+          "price": 459,
+          "priceFormatted": "₹ 459",
           "currency": "INR",
           "period": null
         },
@@ -293,47 +293,7 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "Minecraft Store Item 2",
-          "offerName": null,
-          "price": 1.99,
-          "priceFormatted": "$1.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Realms Plus:10 Friends w/trial",
-          "offerName": null,
-          "price": 7.99,
-          "priceFormatted": "$7.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Minecraft Store Item 6",
-          "offerName": null,
-          "price": 5.99,
-          "priceFormatted": "$5.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Realms Monthly Subscription: You + 2 Friends",
-          "offerName": null,
-          "price": 3.99,
-          "priceFormatted": "$3.99",
-          "currency": "USD",
-          "period": "monthly"
-        },
-        {
-          "name": "Minecraft Store Item 5",
-          "offerName": null,
-          "price": 4.99,
-          "priceFormatted": "$4.99",
-          "currency": "USD",
-          "period": null
-        },
-        {
-          "name": "Minecraft Store Item 10",
+          "name": "Explorer Starter Pack",
           "offerName": null,
           "price": 9.99,
           "priceFormatted": "$9.99",
@@ -341,7 +301,15 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 4",
+          "name": "Farming Starter Pack",
+          "offerName": null,
+          "price": 5.99,
+          "priceFormatted": "$5.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Marketplace Pass Full",
           "offerName": null,
           "price": 3.99,
           "priceFormatted": "$3.99",
@@ -349,15 +317,15 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 3",
+          "name": "Marketplace Pass Trial",
           "offerName": null,
-          "price": 2.99,
-          "priceFormatted": "$2.99",
+          "price": 3.99,
+          "priceFormatted": "$3.99",
           "currency": "USD",
           "period": null
         },
         {
-          "name": "Realms Plus: You + 10 Friends",
+          "name": "The Incredibles",
           "offerName": null,
           "price": 7.99,
           "priceFormatted": "$7.99",
@@ -365,10 +333,42 @@
           "period": null
         },
         {
-          "name": "Minecraft Store Item 8",
+          "name": "Marketplace Pass w/trial",
           "offerName": null,
-          "price": 7.99,
-          "priceFormatted": "$7.99",
+          "price": 3.99,
+          "priceFormatted": "$3.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Minecraft Store Item 49",
+          "offerName": null,
+          "price": 48.99,
+          "priceFormatted": "$48.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Minecraft Store Item 47",
+          "offerName": null,
+          "price": 46.99,
+          "priceFormatted": "$46.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Minecraft Store Item 48",
+          "offerName": null,
+          "price": 47.99,
+          "priceFormatted": "$47.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Minecraft Store Item 46",
+          "offerName": null,
+          "price": 45.99,
+          "priceFormatted": "$45.99",
           "currency": "USD",
           "period": null
         }
