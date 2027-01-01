@@ -2,8 +2,8 @@
   "appId": "686449807",
   "name": "Telegram Messenger",
   "developer": "Telegram FZ-LLC",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/2a/6e/5d2a6e9c-0cfa-f7ca-4d53-1aa5e8704312/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-31T00:24:09.642Z",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/12/39/ce12393c-526f-d7fc-e4a5-d35d27143c8b/Placeholder.mill/1200x630wa.jpg",
+  "fetchedAt": "2027-01-01T00:07:34.804Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -443,18 +443,18 @@
           "period": null
         },
         {
-          "name": "350 Telegram Stars",
-          "offerName": null,
-          "price": 1100,
-          "priceFormatted": "¥1,100",
-          "currency": "JPY",
-          "period": null
-        },
-        {
           "name": "150 Telegram Stars",
           "offerName": null,
           "price": 480,
           "priceFormatted": "¥480",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "350 Telegram Stars",
+          "offerName": null,
+          "price": 1100,
+          "priceFormatted": "¥1,100",
           "currency": "JPY",
           "period": null
         },

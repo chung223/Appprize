@@ -4901,7 +4901,26 @@
           }
         }
       }
+    },
+    {
+      "d": "2027-01-01",
+      "c": {
+        "us": {
+          "app": null,
+          "plans": {
+            "barrel of gems 1200#0": 4.99,
+            "super duolingo#0": 9.99,
+            "super duolingo#1": 12.99,
+            "super duolingo#2": 59.99,
+            "super duolingo#3": 83.99,
+            "super duolingo#4": 119.99,
+            "cart of gems 6500#0": 19.99,
+            "cart of gems 3000#0": 9.99,
+            "chest of gems#0": 0.99
+          }
+        }
+      }
     }
   ],
-  "name": "多鄰國 - 極速學外語"
+  "name": "Duolingo: Learn Languages"
 }

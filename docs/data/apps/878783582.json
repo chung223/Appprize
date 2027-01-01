@@ -3,7 +3,7 @@
   "name": "Lightroom 攝影和照片編輯 | 影片編輯和調色",
   "developer": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/8e/a4/798ea4a8-dc26-2225-297f-1412f47041dc/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-31T00:24:28.073Z",
+  "fetchedAt": "2027-01-01T00:07:47.232Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -277,20 +277,20 @@
           "period": "monthly"
         },
         {
-          "name": "Premium Weekly 100GB",
-          "offerName": null,
-          "price": 3.99,
-          "priceFormatted": "$3.99",
-          "currency": "USD",
-          "period": "weekly"
-        },
-        {
           "name": "Premium yearly 100GB",
           "offerName": null,
           "price": 49.99,
           "priceFormatted": "$49.99",
           "currency": "USD",
           "period": "yearly"
+        },
+        {
+          "name": "Premium Weekly 100GB",
+          "offerName": null,
+          "price": 3.99,
+          "priceFormatted": "$3.99",
+          "currency": "USD",
+          "period": "weekly"
         },
         {
           "name": "Premium Monthly 100GB",

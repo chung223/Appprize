@@ -1,9 +1,9 @@
 {
   "appId": "570060128",
-  "name": "多鄰國 - 極速學外語",
+  "name": "Duolingo: Learn Languages",
   "developer": "Duolingo, Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/2b/f2/302bf288-e09c-74ef-5c8a-d2a88db696a5/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2026-12-31T00:22:54.848Z",
+  "fetchedAt": "2027-01-01T00:06:53.906Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -73,7 +73,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "tr": {
       "country": "tr",
@@ -151,7 +152,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "in": {
       "country": "in",
@@ -221,7 +223,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     },
     "us": {
       "country": "us",
@@ -385,7 +388,8 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null
+      "error": null,
+      "stale": true
     }
   }
 }
