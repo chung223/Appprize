@@ -3,7 +3,7 @@
   "name": "LINE",
   "developer": "LY Corporation",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/8b/b6/348bb60b-73ed-3b8f-66df-801d278bb9e9/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2027-01-01T00:07:16.143Z",
+  "fetchedAt": "2027-01-02T00:31:31.249Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -129,18 +129,18 @@
           "period": null
         },
         {
-          "name": "150 LINE Coin",
-          "offerName": null,
-          "price": 139.99,
-          "priceFormatted": "₺139,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "500 LINE Coin",
           "offerName": null,
           "price": 359.99,
           "priceFormatted": "₺359,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "150 LINE Coin",
+          "offerName": null,
+          "price": 139.99,
+          "priceFormatted": "₺139,99",
           "currency": "TRY",
           "period": null
         },
@@ -169,18 +169,18 @@
           "period": "monthly"
         },
         {
-          "name": "800 LINE Coin",
-          "offerName": null,
-          "price": 559.99,
-          "priceFormatted": "₺559,99",
-          "currency": "TRY",
-          "period": null
-        },
-        {
           "name": "スタンダード",
           "offerName": null,
           "price": 129.99,
           "priceFormatted": "₺129,99",
+          "currency": "TRY",
+          "period": null
+        },
+        {
+          "name": "800 LINE Coin",
+          "offerName": null,
+          "price": 559.99,
+          "priceFormatted": "₺559,99",
           "currency": "TRY",
           "period": null
         }
@@ -247,18 +247,18 @@
           "period": "monthly"
         },
         {
-          "name": "800 LINE Coin",
-          "offerName": null,
-          "price": 1099,
-          "priceFormatted": "₹ 1,099",
-          "currency": "INR",
-          "period": null
-        },
-        {
           "name": "70 LINE Coin",
           "offerName": null,
           "price": 99,
           "priceFormatted": "₹ 99",
+          "currency": "INR",
+          "period": null
+        },
+        {
+          "name": "800 LINE Coin",
+          "offerName": null,
+          "price": 1099,
+          "priceFormatted": "₹ 1,099",
           "currency": "INR",
           "period": null
         },
@@ -371,18 +371,18 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "50 LINE Coin",
-          "offerName": null,
-          "price": 150,
-          "priceFormatted": "¥150",
-          "currency": "JPY",
-          "period": null
-        },
-        {
           "name": "100 LINE Coin",
           "offerName": null,
           "price": 300,
           "priceFormatted": "¥300",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "50 LINE Coin",
+          "offerName": null,
+          "price": 150,
+          "priceFormatted": "¥150",
           "currency": "JPY",
           "period": null
         },
@@ -419,6 +419,14 @@
           "period": null
         },
         {
+          "name": "70 LINE Coin",
+          "offerName": null,
+          "price": 210,
+          "priceFormatted": "¥210",
+          "currency": "JPY",
+          "period": null
+        },
+        {
           "name": "500 LINE Coin",
           "offerName": null,
           "price": 1200,
@@ -427,10 +435,10 @@
           "period": null
         },
         {
-          "name": "70 LINE Coin",
+          "name": "120 LINE Coin",
           "offerName": null,
-          "price": 210,
-          "priceFormatted": "¥210",
+          "price": 360,
+          "priceFormatted": "¥360",
           "currency": "JPY",
           "period": null
         },
@@ -441,14 +449,6 @@
           "priceFormatted": "¥650",
           "currency": "JPY",
           "period": "monthly"
-        },
-        {
-          "name": "70 LINE Coin",
-          "offerName": null,
-          "price": 160,
-          "priceFormatted": "¥160",
-          "currency": "JPY",
-          "period": null
         }
       ],
       "appPrice": {

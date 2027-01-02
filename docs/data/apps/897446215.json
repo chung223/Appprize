@@ -3,7 +3,7 @@
   "name": "Canva: AI設計與創作、照片 編輯、影片 編輯",
   "developer": "Canva Pty Ltd",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/70/da/d770da8d-aa59-6792-cb1a-485f4446458c/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2027-01-01T00:08:01.885Z",
+  "fetchedAt": "2027-01-02T00:32:31.717Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -357,16 +357,16 @@
         {
           "name": "Canva Pro - 年間",
           "offerName": null,
-          "price": 11800,
-          "priceFormatted": "¥11,800",
+          "price": 8300,
+          "priceFormatted": "¥8,300",
           "currency": "JPY",
           "period": "yearly"
         },
         {
           "name": "Canva Pro - 年間",
           "offerName": null,
-          "price": 8300,
-          "priceFormatted": "¥8,300",
+          "price": 11800,
+          "priceFormatted": "¥11,800",
           "currency": "JPY",
           "period": "yearly"
         },

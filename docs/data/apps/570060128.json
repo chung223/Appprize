@@ -1,9 +1,9 @@
 {
   "appId": "570060128",
-  "name": "Duolingo: Learn Languages",
+  "name": "多鄰國 - 極速學外語",
   "developer": "Duolingo, Inc",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/2b/f2/302bf288-e09c-74ef-5c8a-d2a88db696a5/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2027-01-01T00:06:53.906Z",
+  "fetchedAt": "2027-01-02T00:30:51.660Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -37,14 +37,6 @@
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 1199,
-          "priceFormatted": "$1,199.00",
-          "currency": "TWD",
-          "period": null
-        },
-        {
-          "name": "Super Duolingo",
-          "offerName": null,
           "price": 1530,
           "priceFormatted": "$1,530.00",
           "currency": "TWD",
@@ -53,8 +45,8 @@
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 1760,
-          "priceFormatted": "$1,760.00",
+          "price": 1199,
+          "priceFormatted": "$1,199.00",
           "currency": "TWD",
           "period": null
         },
@@ -65,6 +57,14 @@
           "priceFormatted": "$150.00",
           "currency": "TWD",
           "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 1760,
+          "priceFormatted": "$1,760.00",
+          "currency": "TWD",
+          "period": null
         }
       ],
       "appPrice": {
@@ -73,8 +73,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "tr": {
       "country": "tr",
@@ -92,16 +91,16 @@
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 1209.99,
-          "priceFormatted": "₺1.209,99",
+          "price": 329.99,
+          "priceFormatted": "₺329,99",
           "currency": "TRY",
           "period": null
         },
         {
           "name": "Super Duolingo",
           "offerName": null,
-          "price": 329.99,
-          "priceFormatted": "₺329,99",
+          "price": 1209.99,
+          "priceFormatted": "₺1.209,99",
           "currency": "TRY",
           "period": null
         },
@@ -152,8 +151,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "in": {
       "country": "in",
@@ -223,8 +221,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     },
     "us": {
       "country": "us",
@@ -300,6 +297,14 @@
           "offerName": null,
           "price": 0.99,
           "priceFormatted": "$0.99",
+          "currency": "USD",
+          "period": null
+        },
+        {
+          "name": "Super Duolingo",
+          "offerName": null,
+          "price": 95.99,
+          "priceFormatted": "$95.99",
           "currency": "USD",
           "period": null
         }
@@ -388,8 +393,7 @@
         "priceFormatted": null
       },
       "source": "server-data-pairs",
-      "error": null,
-      "stale": true
+      "error": null
     }
   }
 }

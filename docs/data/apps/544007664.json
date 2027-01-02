@@ -3,7 +3,7 @@
   "name": "YouTube",
   "developer": "Google LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/f3/2f/d9f32f63-d84f-90f1-056b-ee99c98c96d6/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2027-01-01T00:06:44.095Z",
+  "fetchedAt": "2027-01-02T00:30:38.175Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -259,58 +259,74 @@
       "unavailable": false,
       "inApps": [
         {
-          "name": "YouTube Premium",
+          "name": "50 Jewels",
           "offerName": null,
-          "price": 1680,
-          "priceFormatted": "¥1,680",
+          "price": 160,
+          "priceFormatted": "¥160",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "Super Chat",
+          "name": "300 Jewels",
           "offerName": null,
-          "price": 320,
-          "priceFormatted": "¥320",
+          "price": 780,
+          "priceFormatted": "¥780",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "Super Chat",
+          "name": "叢雲観察所",
           "offerName": null,
-          "price": 800,
-          "priceFormatted": "¥800",
+          "price": 700,
+          "priceFormatted": "¥700",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "Youtube Premium Family",
+          "name": "超同士",
           "offerName": null,
-          "price": 2900,
-          "priceFormatted": "¥2,900",
+          "price": 700,
+          "priceFormatted": "¥700",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "Super Chat",
+          "name": "真相",
           "offerName": null,
-          "price": 1600,
-          "priceFormatted": "¥1,600",
+          "price": 120,
+          "priceFormatted": "¥120",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "YouTube Premium Family",
+          "name": "YouTube Channel Memberships:",
           "offerName": null,
-          "price": 2900,
-          "priceFormatted": "¥2,900",
+          "price": 700,
+          "priceFormatted": "¥700",
           "currency": "JPY",
           "period": null
         },
         {
-          "name": "Premium Lite",
+          "name": "700 Jewels",
           "offerName": null,
-          "price": 980,
-          "priceFormatted": "¥980",
+          "price": 1580,
+          "priceFormatted": "¥1,580",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "会員",
+          "offerName": null,
+          "price": 120,
+          "priceFormatted": "¥120",
+          "currency": "JPY",
+          "period": null
+        },
+        {
+          "name": "永遠",
+          "offerName": null,
+          "price": 700,
+          "priceFormatted": "¥700",
           "currency": "JPY",
           "period": null
         }

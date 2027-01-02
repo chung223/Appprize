@@ -3,7 +3,7 @@
   "name": "Discord - 聊天、玩遊戲、消磨時間",
   "developer": "Discord Inc.",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/95/05/b1950531-ac31-ab75-92c7-ab224eb49f25/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2027-01-01T00:07:38.766Z",
+  "fetchedAt": "2027-01-02T00:32:01.754Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -59,6 +59,14 @@
           "period": "monthly"
         },
         {
+          "name": "Nitro + 2 Boosts (Monthly)",
+          "offerName": null,
+          "price": 520,
+          "priceFormatted": "$520.00",
+          "currency": "TWD",
+          "period": "monthly"
+        },
+        {
           "name": "1 Server Boost Monthly",
           "offerName": null,
           "price": 150,
@@ -73,14 +81,6 @@
           "priceFormatted": "$3,090.00",
           "currency": "TWD",
           "period": "yearly"
-        },
-        {
-          "name": "Nitro + 2 Boosts (Monthly)",
-          "offerName": null,
-          "price": 520,
-          "priceFormatted": "$520.00",
-          "currency": "TWD",
-          "period": "monthly"
         },
         {
           "name": "Nitro + 5 Boosts (Monthly)",
@@ -324,14 +324,6 @@
           "period": "monthly"
         },
         {
-          "name": "Nitro (1 Month)",
-          "offerName": null,
-          "price": 1500,
-          "priceFormatted": "¥1,500",
-          "currency": "JPY",
-          "period": "monthly"
-        },
-        {
           "name": "Nitro + 1 Boost (Monthly)",
           "offerName": null,
           "price": 1400,
@@ -340,10 +332,10 @@
           "period": "monthly"
         },
         {
-          "name": "1 Server Boost Monthly",
+          "name": "Nitro (1 Month)",
           "offerName": null,
-          "price": 500,
-          "priceFormatted": "¥500",
+          "price": 1500,
+          "priceFormatted": "¥1,500",
           "currency": "JPY",
           "period": "monthly"
         },
@@ -360,6 +352,14 @@
           "offerName": null,
           "price": 2800,
           "priceFormatted": "¥2,800",
+          "currency": "JPY",
+          "period": "monthly"
+        },
+        {
+          "name": "1 Server Boost Monthly",
+          "offerName": null,
+          "price": 500,
+          "priceFormatted": "¥500",
           "currency": "JPY",
           "period": "monthly"
         },

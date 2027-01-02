@@ -3,7 +3,7 @@
   "name": "Telegram Messenger",
   "developer": "Telegram FZ-LLC",
   "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/12/39/ce12393c-526f-d7fc-e4a5-d35d27143c8b/Placeholder.mill/1200x630wa.jpg",
-  "fetchedAt": "2027-01-01T00:07:34.804Z",
+  "fetchedAt": "2027-01-02T00:31:56.575Z",
   "countries": {
     "tw": {
       "country": "tw",
@@ -83,10 +83,10 @@
           "period": "monthly"
         },
         {
-          "name": "350 Telegram Stars",
+          "name": "2500 Telegram Stars",
           "offerName": null,
-          "price": 249,
-          "priceFormatted": "$249.00",
+          "price": 1770,
+          "priceFormatted": "$1,770.00",
           "currency": "TWD",
           "period": null
         }
@@ -255,20 +255,20 @@
           "period": "yearly"
         },
         {
-          "name": "1x Telegram Premium (One Week)",
-          "offerName": null,
-          "price": 99,
-          "priceFormatted": "₹ 99",
-          "currency": "INR",
-          "period": "weekly"
-        },
-        {
           "name": "750 Telegram Stars",
           "offerName": null,
           "price": 1549,
           "priceFormatted": "₹ 1,549",
           "currency": "INR",
           "period": null
+        },
+        {
+          "name": "1x Telegram Premium (One Week)",
+          "offerName": null,
+          "price": 99,
+          "priceFormatted": "₹ 99",
+          "currency": "INR",
+          "period": "weekly"
         },
         {
           "name": "350 Telegram Stars",
